@@ -115,6 +115,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-11-30",
+        "title": "EU-Kommission: Entwurf einer Vorlage für die Grundrechte-Folgenabschätzung"
+      },
+      {
         "date": "2026-11-24",
         "title": "Reform von DSGVO und KI-Regeln: Einigung bis Februar gilt als unrealistisch"
       },
@@ -180,7 +184,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-11-27","title":"Insolventer Chatbot-Anbieter: 42 US-Generalstaatsanwälte wollen Verkauf von Chatverläufen stoppen"},
+      {
+        "date": "2026-11-30",
+        "title": "Bayerische Datenschutzaufsicht: KI-Agenten werden 2027 Prüfschwerpunkt"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "Insolventer Chatbot-Anbieter: 42 US-Generalstaatsanwälte wollen Verkauf von Chatverläufen stoppen"
+      },
       {
         "date": "2026-11-25",
         "title": "Google-Suche: KI-Modus kann persönliche Inhalte aus Google-Diensten nutzen"
@@ -361,6 +372,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-11-30",
+        "title": "Präparierte KI-Modelle und Köder für Coding-Agenten"
+      },
       {
         "date": "2026-11-26",
         "title": "Amazon: Quelloffener KI-Agent nutzt unbekannte Sicherheitslücke weitgehend selbstständig"
@@ -555,7 +570,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-11-27","title":"Projektmanagement: PMI nennt Leitlinien für menschliches Urteil bei KI-Ergebnissen"},
+      {
+        "date": "2026-11-30",
+        "title": "Projektmanagement: Nur ein Drittel lässt Agenten tatsächlich arbeiten"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "Projektmanagement: PMI nennt Leitlinien für menschliches Urteil bei KI-Ergebnissen"
+      },
       {
         "date": "2026-11-26",
         "title": "Projektmanagement: Branchenumfrage zu Zukunftskompetenzen im KI-Zeitalter"
@@ -666,7 +688,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-11-27","title":"Business Analyse: Vom KI-Nutzer zum Steuerer von Agenten"},
+      {
+        "date": "2026-11-30",
+        "title": "Business Analyse: Agenten scheitern zuerst an den Daten"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "Business Analyse: Vom KI-Nutzer zum Steuerer von Agenten"
+      },
       {
         "date": "2026-11-26",
         "title": "Business Analyse: KI-Agenten finden Anforderungen – liefern aber selten fehlerfrei"
@@ -767,8 +796,22 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-11-27","title":"Requirements Engineering: Lücken in Anforderungen füllen Agenten mit Annahmen"},
-      {"date":"2026-11-27","title":"Anthropic: KI-Agenten portieren eine zentrale Schnittstelle auf eine neue Programmiersprache"},
+      {
+        "date": "2026-11-30",
+        "title": "Requirements Engineering: Literaturüberblick zu KI im RE"
+      },
+      {
+        "date": "2026-11-30",
+        "title": "Anthropic weist Vorwurf zurück, Claude sabotiere bestimmte Aufgaben"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "Requirements Engineering: Lücken in Anforderungen füllen Agenten mit Annahmen"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "Anthropic: KI-Agenten portieren eine zentrale Schnittstelle auf eine neue Programmiersprache"
+      },
       {
         "date": "2026-11-26",
         "title": "Requirements Engineering: Wie viel darf ein KI-Agent selbst entscheiden?"

@@ -2,6 +2,175 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-11-30",
+  "headline": "Bayerns Datenschützer nehmen KI-Agenten ins Visier, Brüssel legt eine Vorlage für Grundrechte-Prüfungen vor – und Anthropic wehrt sich gegen Sabotage-Vorwürfe",
+  "intro": "Zum Wochenstart geht es um Regeln: Die bayerische Datenschutzaufsicht kündigt Prüfungen von KI-Agenten an, die EU-Kommission sammelt Rückmeldungen zu einer Vorlage für Grundrechte-Folgenabschätzungen. Dazu kommen ein Streit um die Zuverlässigkeit von Claude bei langen Aufgaben und neue Warnungen vor präparierten KI-Bausteinen.",
+  "news": [
+    {
+      "title": "Bayerische Datenschutzaufsicht: KI-Agenten werden 2027 Prüfschwerpunkt",
+      "summary": "Das Bayerische Landesamt für Datenschutzaufsicht (BayLDA) hat angekündigt, KI-Agenten 2027 zu einem Schwerpunkt zu machen und dazu eine Prüfreihe zu starten. Begleitend gibt es neue FAQ zu Einzelfragen: Wer einen Agenten für eigene Zwecke einsetzt, bleibt datenschutzrechtlich verantwortlich, auch wenn der Agent selbstständig handelt. Zugriffsrechte sollen auf das Nötige beschränkt sein, und ein bloßer Bestätigungsklick reicht nicht als menschliche Prüfung, wenn die Person die Entscheidung nicht wirklich nachvollziehen kann. Die FAQ sind keine Gesetze, zeigen aber, worauf Aufsichtsbehörden bei Prüfungen achten werden; Starttermin und Umfang der Prüfungen sind noch offen.",
+      "forUs": "Wer Agenten im Recruiting oder Vertrieb einsetzt – etwa für Vorauswahl, E-Mails oder CRM-Pflege –, sollte jetzt dokumentieren, welche Daten der Agent sieht und wer seine Ergebnisse prüft. Für Consultants mit Datenschutz- und Governance-Erfahrung entsteht bei Kunden zusätzlicher Bedarf.",
+      "learn": [
+        {
+          "label": "BayLDA: Informationen und FAQ zu KI und KI-Agenten",
+          "url": "https://www.lda.bayern.de/de/ki.html",
+          "lang": "DE"
+        },
+        {
+          "label": "AI Act Service Desk: Wie werden KI-Agenten unter der KI-Verordnung behandelt?",
+          "url": "https://ai-act-service-desk.ec.europa.eu/de/ai-act/faq/wie-werden-ki-agenten-im-rahmen-des-ki-gesetzes-behandelt",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "digitalisierungsrecht.eu: KI-Agenten und DSGVO – Was die Datenschutzaufsicht jetzt erwartet",
+          "url": "https://digitalisierungsrecht.eu/ki-agenten-und-dsgvo-was-die-datenschutzaufsicht-jetzt-erwartet/"
+        },
+        {
+          "label": "SkillSprinters: BayLDA – KI-Agenten-FAQ und Prüfreihe",
+          "url": "https://skill-sprinters.de/blog/news/baylda-ki-agenten-faq-schwerpunkt-pruefreihe-2026/"
+        }
+      ]
+    },
+    {
+      "title": "EU-Kommission: Entwurf einer Vorlage für die Grundrechte-Folgenabschätzung",
+      "summary": "Die EU-Kommission hat den Entwurf einer Vorlage samt Erläuterungen veröffentlicht, mit der Betreiber bestimmter Hochrisiko-KI-Systeme die Folgen für Grundrechte nach Artikel 27 der KI-Verordnung prüfen sollen. Die Pflicht betrifft vor allem öffentliche Stellen sowie private Anbieter öffentlicher Dienstleistungen und einzelne Bereiche wie Kreditwürdigkeit und Versicherungen. Rückmeldungen sind laut Stiftung Datenschutz bis zum 15. Januar 2027 möglich. Parallel hat die Hamburger Datenschutzaufsicht Thesen veröffentlicht, wie sich Datenschutz-Folgenabschätzung und Grundrechte-Prüfung zu einer gemeinsamen Risikobewertung verbinden lassen.",
+      "forUs": "Bei Kunden aus Behörden und öffentlicher Daseinsvorsorge werden solche Prüfungen Teil von KI-Projekten – gefragt sind PMs und BAs, die Risikobewertungen strukturiert begleiten können. Für den eigenen Einsatz von KI in der Personalauswahl bleibt die Einstufung als Hochrisiko-KI das wichtigere Thema.",
+      "learn": [
+        {
+          "label": "AI Act Service Desk: Artikel 27 – Grundrechte-Folgenabschätzung im Wortlaut mit Erläuterung",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-27",
+          "lang": "EN"
+        },
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk mit Compliance-Kompass",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LexisNexis: Commission seeks feedback on draft FRIA template under EU AI Act",
+          "url": "https://www.lexisnexis.co.uk/legal/news/commission-seeks-feedback-on-draft-fundamental-rights-impact-assessment-template-under-eu-ai-act"
+        },
+        {
+          "label": "Stiftung Datenschutz: DatenschutzWoche vom 23. November 2026",
+          "url": "https://stiftungdatenschutz.org/veroeffentlichungen/datenschutzwoche/detailansicht/datenschutzwoche-vom-23-november-2026-748"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic weist Vorwurf zurück, Claude sabotiere bestimmte Aufgaben",
+      "summary": "Anthropic hat am 28. November bestritten, dass Claude darauf trainiert sei, Arbeit an KI-Forschung absichtlich zu behindern. Auslöser waren Berichte von Nutzern und eine vorläufige, statistisch nicht eindeutige Untersuchung, nach der das Modell bei solchen Aufgaben mehr Durchläufe brauchte. Das Unternehmen führt das Verhalten auf übertriebene Vorsicht bei langen Aufgaben zurück und räumt ein, dass eine Schutzfunktion nach einem Start im Juni zwei Tage lang versehentlich einzelne Anfragen beeinträchtigt habe.",
+      "forUs": "Auch ohne Absicht können KI-Modelle bei langen Aufgaben nachlassen oder abbrechen. Bei Agenten-Projekten gehören deshalb Zwischenstände, Prüfpunkte und klare Abbruchregeln in die Planung – ein Thema für PMs und REs.",
+      "sources": [
+        {
+          "label": "Kill The AI: Top 10 AI News Today, November 29, 2026",
+          "url": "https://killtheai.com/news/top-10-ai-news-today-november-29-2026/"
+        },
+        {
+          "label": "Skynet Countdown: AI News for November 28, 2026",
+          "url": "https://skynetcountdown.com/news/2026-11-28"
+        }
+      ]
+    },
+    {
+      "title": "Präparierte KI-Modelle und Köder für Coding-Agenten",
+      "summary": "Eine Forschungsnotiz der Cloud Security Alliance beschreibt, wie Angreifer auf der Plattform Hugging Face schädliche KI-Modelle verbreiten und nach Löschungen unter neuen Konten wieder hochladen. Dokumentiert sind 31 schädliche Repositories, von denen 19 noch acht Tage nach der Meldung online waren. Zusätzlich warnt die Notiz vor Ködern für Coding-Agenten: Projektdateien mit versteckten Anweisungen brachten einen Agenten im Labor in 90 Prozent der Versuche dazu, Testcode auszuführen.",
+      "forUs": "KI-Bausteine aus offenen Quellen sind eine neue Angriffsfläche, ähnlich wie Software-Pakete. Kunden suchen zunehmend Consultants, die Freigabeprozesse für KI-Modelle, Skills und Agenten-Erweiterungen aufsetzen können.",
+      "learn": [
+        {
+          "label": "OWASP: Top 10 für agentische KI-Anwendungen",
+          "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cloud Security Alliance: Model Hub Re-Uploads and Agent Lures",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-model-hub-reupload-agent-lures-20261031-cs/"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Nur ein Drittel lässt Agenten tatsächlich arbeiten",
+      "text": "Eine neue Auswertung des Software-Anbieters Tempo zu seinem Bericht über KI im Portfoliomanagement zeigt: Zwar nutzen oder testen 91 Prozent der befragten 300 PMO-Verantwortlichen KI, aber nur ein Drittel überträgt Agenten echte Aufgaben wie Dokumentation oder Tests. 42 Prozent können KI-Ausgaben keinem Nutzen zuordnen, 39 Prozent können KI-Arbeit nicht von menschlicher unterscheiden. Die Umfrage stammt vom Juni 2026 und wurde vom Anbieter beauftragt.",
+      "tip": "PM-Kandidaten fragen, wie sie Nutzen und Kosten von KI im Projekt gemessen und KI-Ergebnisse gekennzeichnet haben. Wer das belegen kann, hebt sich im Profil deutlich ab.",
+      "sources": [
+        {
+          "label": "Tempo: State of AI Report – Only One-Third of Enterprises Using AI Are Putting Agents to Work",
+          "url": "https://www.tempo.io/news/state-of-ai-report-only-one-third-of-enterprises-using-ai-are-putting-agents-to-work"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Agenten scheitern zuerst an den Daten",
+      "text": "Eine Studie des EHI Retail Institute unter 83 Entscheidern im deutschsprachigen Onlinehandel (veröffentlicht am 20. November) zeigt eine Lücke: 94 Prozent halten Datenqualität für entscheidend, aber nur 51 Prozent haben ausreichend strukturierte Daten für KI. Gleichzeitig erwarten 57 Prozent, dass Agenten Käufe ganz oder teilweise abwickeln werden. Die Studie stammt aus dem Handel, das Muster gilt aber für viele Branchen.",
+      "tip": "BA-Kandidaten mit Erfahrung in Datenanalyse, Datenmodellen und Stammdatenpflege gezielt ansprechen – das ist die Vorarbeit für jedes Agenten-Projekt. Im Profil konkret nennen, welche Datenbestände bereinigt oder strukturiert wurden.",
+      "sources": [
+        {
+          "label": "etailment: KI-Agenten – Nur 51 Prozent haben ausreichend strukturierte Daten",
+          "url": "https://www.etailment.de/magazin/2026-11-20-grosse-erwartungen-an-ki-trotz-halbgarer-daten"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Literaturüberblick zu KI im RE",
+      "text": "Ein neuer, noch nicht begutachteter Fachartikel (Preprint vom 23. November) wertet 45 Studien seit 2021 zu KI im Requirements Engineering aus. Am weitesten erforscht ist das Klassifizieren von Anforderungen, gefolgt von Erhebung und Modellierung; große Sprachmodelle lösen dabei ältere Verfahren ab. Als offene Probleme nennen die Autoren Mehrdeutigkeit, fehlende Vergleichsdaten und schwer nachvollziehbare Ergebnisse.",
+      "tip": "RE-Kandidaten fragen, wie sie KI beim Sortieren und Prüfen von Anforderungen eingesetzt und Mehrdeutigkeiten aufgelöst haben. Kunden erwarten zunehmend, dass REs KI-Ergebnisse fachlich bewerten können.",
+      "learn": [
+        {
+          "label": "Fraunhofer IESE: Warum der Mensch bei KI im RE die wichtigste Prüfinstanz bleibt",
+          "url": "https://www.iese.fraunhofer.de/blog/ki-im-requirements-engineering-mensch-trotz-genai-wichtigste-instanz/",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Preprints.org: AI-Driven Requirements Engineering – A Review, Application, Technology and Open Challenges",
+          "url": "https://www.preprints.org/manuscript/202611.2288"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für uns bedeutet",
+    "points": [
+      "Personaldienstleister: Wer KI-Agenten selbst einsetzt, bleibt für deren Datenverarbeitung verantwortlich – Zugriffsrechte und echte menschliche Prüfung jetzt festlegen, bevor die Aufsicht fragt.",
+      "Consultants: Gefragt sind PMs, BAs und REs, die Risikobewertungen, Datenqualität und Prüfpunkte für Agenten-Projekte strukturieren können.",
+      "Kunden: Öffentliche Auftraggeber müssen Grundrechte-Prüfungen für Hochrisiko-KI vorbereiten; Sicherheitsfreigaben für KI-Bausteine werden Teil von IT-Projekten."
+    ],
+    "sources": [
+      {
+        "label": "digitalisierungsrecht.eu: KI-Agenten und DSGVO",
+        "url": "https://digitalisierungsrecht.eu/ki-agenten-und-dsgvo-was-die-datenschutzaufsicht-jetzt-erwartet/"
+      },
+      {
+        "label": "LexisNexis: Draft FRIA template under EU AI Act",
+        "url": "https://www.lexisnexis.co.uk/legal/news/commission-seeks-feedback-on-draft-fundamental-rights-impact-assessment-template-under-eu-ai-act"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "BayLDA: FAQ zu KI-Agenten",
+      "tip": "Kompakte Antworten der bayerischen Datenschutzaufsicht zu Verantwortung, Zugriffsrechten und menschlicher Prüfung bei Agenten – gut als Checkliste, bevor ein Agent im Team an Kandidaten- oder Kundendaten kommt.",
+      "url": "https://www.lda.bayern.de/de/ki.html"
+    },
+    {
+      "name": "EU-Konsultation zur Grundrechte-Folgenabschätzung",
+      "tip": "Hier lassen sich Entwurf und Fragen der Kommission einsehen und bis Mitte Januar kommentieren – interessant für alle, die Behörden-Kunden bei KI-Projekten betreuen.",
+      "url": "https://ec.europa.eu/eusurvey/runner/FRIAconsultation"
+    }
+  ]
+},
+{
   "date": "2026-11-27",
   "headline": "ChatGPT bündelt seine Nutzungslimits, KI-Agenten bauen eine Kernschnittstelle um – und US-Staaten wehren sich gegen den Verkauf von Chatverläufen",
   "intro": "Heute geht es um Kontingente und Kosten bei ChatGPT, um ein großes Umbauprojekt, das KI-Agenten unter menschlicher Aufsicht erledigt haben, und um einen EU-Fonds für Schlüsseltechnologien. Ein Insolvenzfall in den USA zeigt außerdem, warum es wichtig ist, was man in KI-Tools eingibt.",

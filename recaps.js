@@ -2,6 +2,123 @@
 // type "week": jeden Freitag aus den Ausgaben der Woche. type "month": am letzten Werktag des Monats.
 window.KI_BRIEFING_RECAPS = [
 {
+  "type": "month",
+  "id": "2026-11",
+  "label": "November 2026",
+  "headline": "November 2026: KI-Agenten bekommen Geld, Zugänge und Aufseher",
+  "summary": "Im November rückten KI-Agenten endgültig in den Arbeitsalltag: als Teilnehmer in Meetings, als Teammitglieder in Jira und als Prüfer von Code. Gleichzeitig zeigten Lecks, gekaperte Bausteine und offene Datenbanken, wie verwundbar die neue KI-Lieferkette ist. Datenschutzbehörden und Gesetzgeber reagieren mit Prüfschwerpunkten und Vorlagen – die Regeln für Agenten werden 2027 konkret.",
+  "top": [
+    {
+      "title": "Agenten werden Teammitglieder",
+      "text": "Claude nimmt an Videocalls teil, Agenten erscheinen in Jira als eigene Teammitglieder, Microsoft startet einen dauerhaft arbeitenden Hintergrund-Agenten. Studien zeigen aber auch: Teams, in denen jeder mit eigenem Agenten arbeitet, schneiden nicht automatisch besser ab.",
+      "sources": [
+        {
+          "label": "TechCrunch: Anthropic launches Claude Meetings",
+          "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/"
+        },
+        {
+          "label": "Anthropic Alignment: Worse together",
+          "url": "https://alignment.anthropic.com/2026/worse-together"
+        }
+      ]
+    },
+    {
+      "title": "Die KI-Lieferkette ist angreifbar",
+      "text": "Abgefangene Prompts bei Modellanbietern, ein gekapertes Microsoft-Paket für Agenten und schädliche Modelle auf offenen Plattformen zeigten, dass KI-Bausteine dieselben Risiken haben wie Software-Pakete. Freigaben und Herkunftsprüfungen werden Pflichtprogramm.",
+      "sources": [
+        {
+          "label": "OpenRouter: Data processing incidents on inference providers",
+          "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
+        },
+        {
+          "label": "Wiz: Malicious version of Microsoft's agent framework on PyPI",
+          "url": "https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi"
+        }
+      ]
+    },
+    {
+      "title": "Agenten handeln mit Geld – und die Haftung bleibt beim Menschen",
+      "text": "Mit ChatGPT Wallet dürfen Agenten selbst einkaufen, Banken verlangen im Gegenzug Nachweise, wer Agenten Zugriff gegeben hat. Wer Agenten Befugnisse gibt, trägt die Verantwortung.",
+      "sources": [
+        {
+          "label": "CNBC: OpenAI ChatGPT Wallet",
+          "url": "https://www.cnbc.com/2026/11/13/openai-chatgpt-wallet-dot-purchases.html"
+        },
+        {
+          "label": "American Banker: Wells Fargo and AI agents",
+          "url": "https://www.americanbanker.com/news/wells-fargo-wants-customers-to-prove-theyve-revoked-ai-agents"
+        }
+      ]
+    },
+    {
+      "title": "Datenschutzaufsicht nimmt Recruiting-KI und Agenten ins Visier",
+      "text": "Europas Datenschutzbehörden prüfen 2027 koordiniert automatisierte Entscheidungen im Recruiting, die bayerische Aufsicht macht KI-Agenten zum Prüfschwerpunkt. Wer KI bei Auswahl und Ansprache nutzt, braucht dokumentierte menschliche Prüfung.",
+      "sources": [
+        {
+          "label": "IAPP: EDPB puts ADMT-based recruitment in focus",
+          "url": "https://iapp.org/news/a/edpb-puts-admt-based-recruitment-in-focus-under-coordinated-enforcement-framework"
+        },
+        {
+          "label": "digitalisierungsrecht.eu: KI-Agenten und DSGVO",
+          "url": "https://digitalisierungsrecht.eu/ki-agenten-und-dsgvo-was-die-datenschutzaufsicht-jetzt-erwartet/"
+        }
+      ]
+    },
+    {
+      "title": "Misstrauen im Bewerbungsprozess",
+      "text": "Neun von zehn Arbeitgebern glauben, wegen der Flut von KI-Bewerbungen echte Kandidaten aussortiert zu haben; eine Studie zeigt zudem, dass KI-Modelle Akzente unterschiedlich bewerten. Persönlicher Kontakt und geprüfte Profile gewinnen an Wert.",
+      "sources": [
+        {
+          "label": "PR Newswire: Employers believe they've turned away real candidates",
+          "url": "https://www.prnewswire.com/news-releases/nine-in-ten-employers-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications-302947413.html"
+        },
+        {
+          "label": "University of Washington: AI models are biased against certain accents",
+          "url": "https://www.washington.edu/news/2026/11/04/ai-models-are-biased-against-certain-accents/"
+        }
+      ]
+    },
+    {
+      "title": "Arbeitsmarkt: Wandel statt Wegfall – mit Druck auf Einstiegsjobs",
+      "text": "Laut IW haben KI-nahe Berufe bisher kein höheres Jobrisiko, gleichzeitig melden Umfragen mehr Stellenabbau mit KI-Begründung und weniger Einstiegsjobs. Erfahrene, flexibel einsetzbare Fachkräfte bleiben gefragt.",
+      "sources": [
+        {
+          "label": "IW Köln: KI-Nähe des Berufs bisher kein Nachteil",
+          "url": "https://www.iwkoeln.de/studien/stefanie-seele-ki-naehe-des-berufs-bisher-kein-nachteil-auf-dem-arbeitsmarkt.html"
+        },
+        {
+          "label": "BSI Group: Businesses rely on AI over human talent",
+          "url": "https://www.bsigroup.com/en-GB/insights-and-media/media-centre/press-releases/2026/november/job-poclaypse-deepens-as-businesses-rely-on-ai-over-human-talent/"
+        }
+      ]
+    },
+    {
+      "title": "EU-Regeln: Reform verzögert sich, Vorlagen kommen",
+      "text": "Die Reform von DSGVO und KI-Regeln über den Digital Omnibus dürfte länger dauern als geplant. Zugleich legt die Kommission eine Vorlage für Grundrechte-Folgenabschätzungen bei Hochrisiko-KI zur Konsultation vor.",
+      "sources": [
+        {
+          "label": "IAPP: One year on, Digital Omnibus may face delays",
+          "url": "https://iapp.org/news/a/one-year-on-digital-omnibus-may-face-delays"
+        },
+        {
+          "label": "LexisNexis: Draft FRIA template under EU AI Act",
+          "url": "https://www.lexisnexis.co.uk/legal/news/commission-seeks-feedback-on-draft-fundamental-rights-impact-assessment-template-under-eu-ai-act"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "KI-Agenten arbeiten dauerhaft und mit eigenen Rechten – in Meetings, Tickets, Code und beim Bezahlen.",
+    "Sicherheit verschiebt sich auf die KI-Lieferkette: Modelle, Erweiterungen, Skills und Zugangsschlüssel.",
+    "Aufsicht wird konkret: Prüfschwerpunkte, FAQ und Vorlagen ersetzen allgemeine Leitlinien."
+  ],
+  "forUs": [
+    "Eigene KI-Nutzung im Recruiting dokumentieren: welche Tools, welche Daten, wer prüft Ergebnisse.",
+    "PM-, BA- und RE-Profile mit Erfahrung in Agenten-Steuerung, Prüfpunkten und Datenqualität gezielt hervorheben.",
+    "Bei Kundenprojekten auf Governance-, Sicherheits- und Datenschutzbedarf rund um Agenten achten – hier entsteht neue Nachfrage."
+  ]
+},
+{
   "type": "week",
   "id": "2026-W48",
   "label": "KW 48 · 23.–27. November 2026",

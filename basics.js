@@ -1,6 +1,6 @@
 // KI-Briefing – Grundwissen (fester Tab). Wird nur bei Bedarf von Hand aktualisiert.
 window.KI_BRIEFING_BASICS = {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "rules": [
     {"title": "KI macht Fehler – immer prüfen", "text": "KI-Antworten klingen überzeugend, können aber falsch oder erfunden sein. Zahlen, Namen, Fakten und Quellen vor der Weitergabe immer kontrollieren."},
     {"title": "Keine Kunden- oder Personendaten in fremde Tools", "text": "Kundennamen, Lebensläufe, Kontaktdaten oder Vertragsdetails nur in Tools eingeben, die intern freigegeben sind. Im Zweifel vorher anonymisieren."},
@@ -147,6 +147,16 @@ window.KI_BRIEFING_BASICS = {
     }
   ],
   "glossary": [
+{
+  "term": "Datenschutz-Folgenabschätzung (DSFA)",
+  "def": "Eine nach der DSGVO vorgeschriebene Prüfung, bevor eine Datenverarbeitung mit hohem Risiko für Personen startet: Welche Risiken gibt es und wie werden sie verringert? Bei KI-Agenten ist sie nicht automatisch Pflicht, aber oft nötig.",
+  "added": "2026-11-30"
+},
+{
+  "term": "Grundrechte-Folgenabschätzung (FRIA)",
+  "def": "Eine Prüfung nach Artikel 27 der KI-Verordnung, mit der bestimmte Betreiber von Hochrisiko-KI – vor allem öffentliche Stellen – vor dem Einsatz bewerten, wie sich das System auf Grundrechte betroffener Menschen auswirken kann.",
+  "added": "2026-11-30"
+},
 {
   "term": "Orchestrierung (von KI-Agenten)",
   "def": "Ein Mensch oder ein übergeordnetes Programm verteilt Aufgaben an mehrere KI-Agenten, gibt Ziele und Grenzen vor und prüft die Ergebnisse. Die Agenten arbeiten, die Orchestrierung sorgt für Reihenfolge und Kontrolle.",
