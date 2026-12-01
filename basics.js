@@ -1,6 +1,6 @@
 // KI-Briefing – Grundwissen (fester Tab). Wird nur bei Bedarf von Hand aktualisiert.
 window.KI_BRIEFING_BASICS = {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "rules": [
     {"title": "KI macht Fehler – immer prüfen", "text": "KI-Antworten klingen überzeugend, können aber falsch oder erfunden sein. Zahlen, Namen, Fakten und Quellen vor der Weitergabe immer kontrollieren."},
     {"title": "Keine Kunden- oder Personendaten in fremde Tools", "text": "Kundennamen, Lebensläufe, Kontaktdaten oder Vertragsdetails nur in Tools eingeben, die intern freigegeben sind. Im Zweifel vorher anonymisieren."},
@@ -147,6 +147,11 @@ window.KI_BRIEFING_BASICS = {
     }
   ],
   "glossary": [
+{
+  "term": "Alignment (Ausrichtung)",
+  "def": "Die Arbeit daran, dass ein KI-Modell das tut, was Menschen beabsichtigen, und sich an vorgegebene Werte und Regeln hält. Dazu gehören Training, Tests und Kontrollen, die unerwünschtes Verhalten verhindern sollen.",
+  "added": "2026-12-01"
+},
 {
   "term": "Datenschutz-Folgenabschätzung (DSFA)",
   "def": "Eine nach der DSGVO vorgeschriebene Prüfung, bevor eine Datenverarbeitung mit hohem Risiko für Personen startet: Welche Risiken gibt es und wie werden sie verringert? Bei KI-Agenten ist sie nicht automatisch Pflicht, aber oft nötig.",

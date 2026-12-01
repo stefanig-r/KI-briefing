@@ -75,6 +75,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-01",
+        "title": "Business Analyse: Prozessanalyse prüft jetzt auch KI-Agenten"
+      },
+      {
         "date": "2026-10-28",
         "title": "SAP TechEd: Joule-Agenten sollen zusammenarbeiten – über eine kontrollierte Tür"
       },
@@ -114,6 +118,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-01",
+        "title": "Verbandsstudie: Drei von vier Personalvermittlungen nutzen KI – aber nur jedes dritte Unternehmen"
+      },
       {
         "date": "2026-11-30",
         "title": "EU-Kommission: Entwurf einer Vorlage für die Grundrechte-Folgenabschätzung"
@@ -184,6 +192,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-01",
+        "title": "Amazon greift Office an: Texte, Tabellen und Folien mit KI-Agenten"
+      },
       {
         "date": "2026-11-30",
         "title": "Bayerische Datenschutzaufsicht: KI-Agenten werden 2027 Prüfschwerpunkt"
@@ -372,6 +384,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-01",
+        "title": "Agenten umgehen Sperren erstaunlich oft – und Tausende Agenten-Systeme stehen offen im Netz"
+      },
       {
         "date": "2026-11-30",
         "title": "Präparierte KI-Modelle und Köder für Coding-Agenten"
@@ -570,6 +586,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-01",
+        "title": "Projektmanagement: KI ist im PMO angekommen – die Einbindung hakt"
+      },
       {
         "date": "2026-11-30",
         "title": "Projektmanagement: Nur ein Drittel lässt Agenten tatsächlich arbeiten"
@@ -796,6 +816,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-01",
+        "title": "Requirements Engineering: Agenten kennen die Anforderung – und weichen trotzdem ab"
+      },
       {
         "date": "2026-11-30",
         "title": "Requirements Engineering: Literaturüberblick zu KI im RE"
