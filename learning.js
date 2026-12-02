@@ -32,6 +32,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-02",
+        "title": "Stepstone-Umfrage: Vier von zehn Recruitern erleben KI-Täuschung – auch versteckte Befehle in Bewerbungen"
+      },
+      {
         "date": "2026-11-24",
         "title": "Umfrage: Neun von zehn Arbeitgebern glauben, echte Kandidaten aussortiert zu haben"
       },
@@ -119,6 +123,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-02",
+        "title": "EU AI Act: Ab heute gelten neue Verbote und Kennzeichnungspflichten für ältere KI-Systeme"
+      },
+      {
         "date": "2026-12-01",
         "title": "Verbandsstudie: Drei von vier Personalvermittlungen nutzen KI – aber nur jedes dritte Unternehmen"
       },
@@ -192,6 +200,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-02",
+        "title": "Google trennt Suchverlauf und KI-Training"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Studie: KI-Modelle „vergessen“ gelöschte Informationen oft nicht wirklich"
+      },
       {
         "date": "2026-12-01",
         "title": "Amazon greift Office an: Texte, Tabellen und Folien mit KI-Agenten"
@@ -587,6 +603,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-02",
+        "title": "Projektmanagement: PMI erwartet 2027 Wirkungsnachweise statt Nutzungszahlen"
+      },
+      {
         "date": "2026-12-01",
         "title": "Projektmanagement: KI ist im PMO angekommen – die Einbindung hakt"
       },
@@ -816,6 +836,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-02",
+        "title": "Requirements Engineering: Anforderungen an KI-Agenten entstehen im Kreislauf"
+      },
       {
         "date": "2026-12-01",
         "title": "Requirements Engineering: Agenten kennen die Anforderung – und weichen trotzdem ab"

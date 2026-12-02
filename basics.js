@@ -1,6 +1,6 @@
 // KI-Briefing – Grundwissen (fester Tab). Wird nur bei Bedarf von Hand aktualisiert.
 window.KI_BRIEFING_BASICS = {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "rules": [
     {"title": "KI macht Fehler – immer prüfen", "text": "KI-Antworten klingen überzeugend, können aber falsch oder erfunden sein. Zahlen, Namen, Fakten und Quellen vor der Weitergabe immer kontrollieren."},
     {"title": "Keine Kunden- oder Personendaten in fremde Tools", "text": "Kundennamen, Lebensläufe, Kontaktdaten oder Vertragsdetails nur in Tools eingeben, die intern freigegeben sind. Im Zweifel vorher anonymisieren."},
@@ -147,6 +147,11 @@ window.KI_BRIEFING_BASICS = {
     }
   ],
   "glossary": [
+{
+  "term": "Machine Unlearning (maschinelles Verlernen)",
+  "def": "Verfahren, mit denen bestimmtes Wissen nachträglich aus einem trainierten KI-Modell entfernt werden soll, etwa personenbezogene Daten. Studien zeigen, dass die Informationen danach oft nur verdeckt sind und sich mit geschickten Fragen wieder abrufen lassen.",
+  "added": "2026-12-02"
+},
 {
   "term": "Alignment (Ausrichtung)",
   "def": "Die Arbeit daran, dass ein KI-Modell das tut, was Menschen beabsichtigen, und sich an vorgegebene Werte und Regeln hält. Dazu gehören Training, Tests und Kontrollen, die unerwünschtes Verhalten verhindern sollen.",

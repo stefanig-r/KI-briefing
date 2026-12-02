@@ -2,6 +2,197 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-02",
+  "headline": "Ab heute neue KI-Verbote in der EU, Recruiter stoßen auf versteckte Befehle in Bewerbungen – und KI-Modelle vergessen schlechter als gedacht",
+  "intro": "Heute greift die nächste Stufe des EU AI Act mit neuen Verboten und Kennzeichnungspflichten für ältere KI-Systeme. Für das Recruiting zeigt eine Stepstone-Umfrage, wie oft KI inzwischen zum Schummeln in Bewerbungen genutzt wird – bis hin zu versteckten Anweisungen an Auswahl-Tools.",
+  "news": [
+    {
+      "title": "EU AI Act: Ab heute gelten neue Verbote und Kennzeichnungspflichten für ältere KI-Systeme",
+      "summary": "Mit dem 2. Dezember 2026 greift die nächste Stufe des EU AI Act, wie sie das Digital-Omnibus-Paket festgelegt hat. Verboten sind ab heute KI-Systeme, die sexualisierte Deepfakes realer Personen ohne deren Einwilligung oder Darstellungen von Kindesmissbrauch erzeugen. Zugleich endet die Übergangsfrist für Anbieter generativer KI, deren Systeme schon vor dem 2. August 2026 auf dem Markt waren: Auch sie müssen erzeugte Texte, Bilder, Audio- und Videoinhalte nun maschinenlesbar als KI-generiert markieren. Die Pflichten für Hochrisiko-KI im Personalbereich, etwa bei der Bewerberauswahl, bleiben auf Dezember 2027 verschoben.",
+      "forUs": "Die technische Markierung ist Sache der Tool-Anbieter – wer aber KI-Bilder oder -Videos etwa für Stellenanzeigen oder Social Media nutzt, sollte realistisch wirkende Personen offen als KI-erzeugt kennzeichnen. Bei Kunden bleibt der Bedarf an Consultants hoch, die AI-Act-Pflichten in Projekte übersetzen können.",
+      "learn": [
+        {
+          "label": "EU AI Act Service Desk: Zeitplan der Umsetzung (alle Fristen auf einen Blick)",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+          "lang": "EN"
+        },
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk mit Compliance-Kompass",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "EU AI Act Service Desk: Timeline for the Implementation of the EU AI Act",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+        },
+        {
+          "label": "BornCity: KI-Verordnung – Kennzeichnungspflicht für generierte Inhalte gilt ab 2. Dezember",
+          "url": "https://borncity.com/news/ki-verordnung-kennzeichnungspflicht-fuer-generierte-inhalte-gilt-ab-2-dezember/"
+        }
+      ]
+    },
+    {
+      "title": "Stepstone-Umfrage: Vier von zehn Recruitern erleben KI-Täuschung – auch versteckte Befehle in Bewerbungen",
+      "summary": "Im Mitte November veröffentlichten „Hiring Trends Update Herbst 2026“ von Stepstone berichten 41 Prozent von 1.227 befragten Recruitern in Deutschland von KI-gestützten Täuschungsversuchen: 13 Prozent bestätigt, 28 Prozent als Verdacht. Recruiter mit bestätigten Fällen nannten am häufigsten geschönte Lebensläufe (55 Prozent) und erfundene Referenzen (43 Prozent); 26 Prozent stießen auf versteckte Anweisungen an KI-Systeme in den Unterlagen, 22 Prozent auf eine andere Person im Interview und 8 Prozent auf Deepfakes im Video-Gespräch. Rund die Hälfte der 7.652 befragten Kandidaten nutzt KI für Bewerbungen, jeder sechste nach eigenen Angaben auch, um Fähigkeiten aufzuhübschen. Zugleich würden 61 Prozent sich nicht bewerben, wenn eine KI die finale Entscheidung trifft.",
+      "forUs": "Versteckte Befehle in Lebensläufen zielen genau auf KI-gestützte Vorauswahl – wer Profile mit KI zusammenfasst oder abgleicht, sollte das Ergebnis immer mit dem Original vergleichen. Eine sorgfältige Prüfung von Identität und Referenzen durch den Vermittler wird für Kunden zum klaren Mehrwert.",
+      "learn": [
+        {
+          "label": "BSI-Experte erklärt: Was Deepfakes sind und wie man sie erkennt (Video)",
+          "url": "https://www.bsi.bund.de/SharedDocs/Videos/DE/BSI/VerbraucherInnen/deep-fake-statement.html",
+          "lang": "DE"
+        },
+        {
+          "label": "OWASP Top 10 für LLM-Anwendungen (u. a. Prompt Injection)",
+          "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "boerse.de/EQS: KI-Täuschung bei Bewerbungen – Vier von zehn Recruitern berichten von Täuschungsversuchen (Stepstone)",
+          "url": "https://www.boerse.de/nachrichten/KI-Taeuschung-bei-Bewerbungen-Vier-von-zehn-Recruitern-berichten-von-Taeuschungsversuchen-oder-Verdachtsfaellen/38723193"
+        }
+      ]
+    },
+    {
+      "title": "Google trennt Suchverlauf und KI-Training",
+      "summary": "Google führt eine neue Einstellung ein, mit der Nutzer ihren Suchverlauf behalten, aber der Verwendung künftiger Aktivitäten in Suche, Maps und Shopping für das Training generativer KI widersprechen können. Bisher ließ sich das nur verhindern, indem man den Verlauf ganz abschaltete. Die Änderung folgt auf Kritik von Verbraucherschützern an der seit dem Sommer geltenden Regel, nach der auch in die Suche hochgeladene Bilder, Dateien und Aufnahmen zur Verbesserung von KI-Modellen genutzt werden können. Die Einstellung soll in den kommenden Monaten weltweit ausgerollt werden und bezieht sich laut Google auf künftige Aktivitäten.",
+      "forUs": "Wer bei Kandidatensuche oder Recherche mit einem Google-Konto angemeldet ist, sollte die Einstellung prüfen, sobald sie erscheint – noch besser ist, dienstliche Suchen nicht über private Konten zu erledigen. Das Beispiel zeigt erneut: KI-Training ist bei vielen Diensten voreingestellt und muss aktiv abgewählt werden.",
+      "learn": [
+        {
+          "label": "BSI: Management-Blitzlicht Generative KI (Risiken und Maßnahmen kompakt)",
+          "url": "https://allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Management_Blitzlicht/Management_Blitzlicht_Generative-KI.pdf",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Blog: Opt out of AI training for Google Search history",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "label": "The Hacker News: Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+          "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI und AWS rücken zusammen: GPT-Modelle, Codex und Agenten über Amazon Bedrock",
+      "summary": "OpenAI und Amazon Web Services haben am 1. Dezember auf der Konferenz re:Invent ihre Partnerschaft ausgebaut. Unternehmen können OpenAI-Spitzenmodelle wie Astra sowie den Programmier-Agenten Codex über die AWS-Plattform Bedrock nutzen; ein Dienst für Agenten, die längere Aufgaben ohne Verlust des Kontexts bearbeiten, ist als öffentliche Vorschau gestartet. Hinzu kommen spezielle Sicherheitsmodelle, mit denen berechtigte Kunden Schwachstellen suchen und ihre Abwehr testen, sowie gemeinsame Ingenieurteams, die direkt in Kundenumgebungen arbeiten. ChatGPT Enterprise ist zudem über den AWS Marketplace erhältlich.",
+      "forUs": "Kunden mit AWS-Schwerpunkt können OpenAI-Modelle nun innerhalb ihrer bestehenden Cloud-Verträge nutzen – das senkt Hürden für KI-Projekte und erhöht den Bedarf an PMs und BAs, die solche Vorhaben aufsetzen. Gefragt sind besonders Profile, die Agenten-Einführung mit Sicherheits- und Rechtekonzepten verbinden.",
+      "sources": [
+        {
+          "label": "OpenAI: OpenAI and AWS expand partnership at re:Invent",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Studie: KI-Modelle „vergessen“ gelöschte Informationen oft nicht wirklich",
+      "summary": "Forschende von Microsoft und der University of Massachusetts Amherst haben geprüft, ob gängige Verfahren zum gezielten Entfernen von Wissen aus Sprachmodellen halten, was sie versprechen. In Standardtests wirkten die Daten gelöscht, mit geschickten Nachfragen – etwa Rollenspielen oder angeblicher Autorität – ließen sich die erfundenen Testfakten aber in 73 bis 84 Prozent der Versuche wieder hervorholen; beim unbehandelten Modell waren es 88 Prozent. Die Arbeit ist noch nicht begutachtet, getestet wurde nur ein kleines Modell mit künstlichen Daten.",
+      "forUs": "Was einmal in ein Modell trainiert wurde, lässt sich offenbar kaum verlässlich wieder entfernen – umso wichtiger ist, dass Lebensläufe und Kundendaten gar nicht erst in Tools landen, die mit Eingaben trainieren. Für Consultants in Datenschutz- und KI-Projekten ist das ein starkes Argument für Datensparsamkeit von Anfang an.",
+      "learn": [
+        {
+          "label": "BSI: Management-Blitzlicht Generative KI (Risiken und Maßnahmen kompakt)",
+          "url": "https://allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Management_Blitzlicht/Management_Blitzlicht_Generative-KI.pdf",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "arXiv: Can LLMs Truly Forget? Revealing Unlearning Gaps Through Adversarial Evaluation",
+          "url": "https://arxiv.org/pdf/2608.21606"
+        },
+        {
+          "label": "AI.info: Microsoft study finds AI unlearning may leave facts recoverable",
+          "url": "https://ai.info/news/microsoft-ai-unlearning-facts-recoverable-study"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: PMI erwartet 2027 Wirkungsnachweise statt Nutzungszahlen",
+      "text": "Der Europachef des Projektmanagement-Verbands PMI sagt in einer am 1. Dezember veröffentlichten Prognose voraus, dass europäische Organisationen KI-Fortschritt 2027 an messbaren Ergebnissen statt an der Zahl der Nutzer messen werden. Laut PMI-Erhebungen nutzen 77 Prozent der Projektfachleute KI für Recherche und Analyse, 69 Prozent für Inhalte und Projektergebnisse und 53 Prozent, um Risiken früh zu erkennen. Die größte Lücke sieht er nicht in der Technik, sondern in Abläufen, Führung und Anreizen – es handelt sich um eine Verbandsprognose, nicht um eine neue Studie.",
+      "tip": "PM-Kandidaten fragen, wie sie den Nutzen von KI in einem Projekt belegt haben – etwa gesparte Zeit, weniger Nacharbeit oder früher erkannte Risiken. Kunden dürften 2027 genau solche Nachweise erwarten.",
+      "sources": [
+        {
+          "label": "AI Brief: PMI Europe chief predicts AI impact will replace adoption as the measure in 2027",
+          "url": "https://dailyaibrief.com/news/pmi-europe-2027-ai-impact-replaces-adoption-fkbAVSjK"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Power BI stellt auf Microsoft 365 Copilot um",
+      "text": "Laut einer Microsoft-Mitteilung an Administratoren wird Microsoft 365 Copilot in Power BI und Fabric (Vorschau) am 8. Dezember weltweit standardmäßig eingeschaltet. Der bisherige eigenständige Power-BI-Copilot auf der Startseite, in den Mobil-Apps, in Teams und in Workspace-Apps wird im Januar 2027 abgeschaltet; Fragen an Berichte und Datenmodelle laufen damit künftig über den allgemeinen Microsoft-Assistenten.",
+      "tip": "BA-Kandidaten mit Power-BI-Erfahrung fragen, wie sie Datenmodelle so aufbereiten, dass KI-Fragen verlässliche Antworten liefern (klare Kennzahlen, Beschreibungen, Berechtigungen). Kunden werden bei der Umstellung Unterstützung bei Einführung und Schulung brauchen.",
+      "sources": [
+        {
+          "label": "Microsoft 365 Message Center (via mc.merill.net): MC1546429 – Power BI retiring standalone Copilot experiences",
+          "url": "https://mc.merill.net/message/MC1546429"
+        },
+        {
+          "label": "Bitmetric: Power BI and Fabric update November 2026",
+          "url": "https://bitmetric.nl/blog/power-bi-fabric-updates-november-2026"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Anforderungen an KI-Agenten entstehen im Kreislauf",
+      "text": "Ein Forschungsteam hat für eine im Oktober veröffentlichte Studie 36 Fachleute dazu befragt, wie Anforderungen an generative KI-Agenten entstehen. Ergebnis ist das Modell „BARD“: Bedarf eingrenzen, Agenten bauen, sein Verhalten beobachten und die Anforderung überarbeiten – in wiederholten Schleifen statt mit einer festen Spezifikation vorab. Anforderungen verschieben sich dabei von festen Vorgaben hin zu Verhaltens- und Bewertungskriterien; die Studie ist noch nicht begutachtet.",
+      "tip": "RE-Profile, die iteratives Arbeiten mit Prototypen und das Formulieren von Bewertungskriterien für KI-Verhalten belegen, passen gut zu Agenten-Projekten. Im Gespräch nach einem Beispiel fragen, wie eine Anforderung nach Beobachtung des Systems angepasst wurde.",
+      "learn": [
+        {
+          "label": "Fraunhofer IESE: KI im Requirements Engineering – der Mensch bleibt wichtigste Instanz",
+          "url": "https://www.iese.fraunhofer.de/blog/ki-im-requirements-engineering-mensch-trotz-genai-wichtigste-instanz/",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "arXiv: Engineering Requirements for Generative AI Agents – The BARD Process Theory",
+          "url": "https://arxiv.org/abs/2610.29741"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was heißt das für uns?",
+    "points": [
+      "Personaldienstleister: KI-Täuschung in Bewerbungen nimmt zu – sorgfältige Prüfung von Identität und Referenzen sowie die menschliche Kontrolle von KI-Zusammenfassungen werden zum Qualitätsmerkmal.",
+      "Consultants: Neue AI-Act-Pflichten, OpenAI-Modelle auf AWS und die Copilot-Umstellung in Power BI erhöhen den Bedarf an PMs, BAs und REs, die KI-Einführung mit Compliance und Datenqualität verbinden.",
+      "Kunden: Datenschutz bleibt die Kernfrage – KI-Training ist oft voreingestellt, und einmal trainierte Daten lassen sich laut neuer Studie kaum sicher wieder entfernen."
+    ],
+    "sources": [
+      {
+        "label": "boerse.de/EQS: KI-Täuschung bei Bewerbungen – Vier von zehn Recruitern berichten von Täuschungsversuchen (Stepstone)",
+        "url": "https://www.boerse.de/nachrichten/KI-Taeuschung-bei-Bewerbungen-Vier-von-zehn-Recruitern-berichten-von-Taeuschungsversuchen-oder-Verdachtsfaellen/38723193"
+      },
+      {
+        "label": "EU AI Act Service Desk: Timeline for the Implementation of the EU AI Act",
+        "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Google: KI-Training für den Suchverlauf abwählen",
+      "tip": "Neue Einstellung bei „Search Services History“ im Google-Konto: Der Verlauf bleibt erhalten, künftige Aktivitäten werden aber nicht fürs KI-Training genutzt. Wird schrittweise ausgerollt – falls noch nicht sichtbar, später erneut prüfen.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+      "name": "Microsoft 365 Copilot in Power BI (Vorschau)",
+      "tip": "Wird ab 8. Dezember standardmäßig aktiviert und ersetzt den bisherigen Power-BI-Copilot. Vorher mit IT klären, welche Lizenz nötig ist und auf welche Berichte und Daten der Assistent zugreifen darf.",
+      "url": "https://mc.merill.net/message/MC1546429"
+    }
+  ]
+},
+{
   "date": "2026-12-01",
   "headline": "Anthropic und OpenAI treten auf die Bremse, Personalvermittler sind beim KI-Einsatz weit vorn – und Amazon baut ein eigenes Büropaket mit Agenten",
   "intro": "Die beiden großen KI-Labore fordern gleichzeitig Regeln, die das Tempo der Entwicklung begrenzen, und Anthropic verschiebt das Training seines nächsten Modells. Für unsere Branche wichtiger: Eine neue Verbandsstudie zeigt, wie stark Personalvermittlungen KI bereits nutzen – und wie vorsichtig ihre Kunden noch sind.",
