@@ -200,6 +200,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-03","title":"Datenschutzkonforme KI-Entwicklung: Bundesdatenschutzbeauftragte lädt heute zum KI-Symposium"},
       {
         "date": "2026-12-02",
         "title": "Google trennt Suchverlauf und KI-Training"
@@ -339,6 +340,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-03","title":"Bitkom-Umfrage: KI im Büro ist geplant, aber selten im Einsatz – Agenten praktisch gar nicht"},
       {
         "date": "2026-11-19",
         "title": "BSI-Umfrage: Mehr Firmen bauen mit KI Stellen ab"
@@ -544,6 +546,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-03","title":"Atlassian: Ab heute wird KI in Jira und Confluence nach Verbrauch abgerechnet"},
       {
         "date": "2026-11-24",
         "title": "Business Analyse: KI-Agenten direkt in Confluence-Kommentaren"
@@ -602,6 +605,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-03","title":"Asana: KI-Agenten jetzt in allen bezahlten Tarifen"},
       {
         "date": "2026-12-02",
         "title": "Projektmanagement: PMI erwartet 2027 Wirkungsnachweise statt Nutzungszahlen"
@@ -728,6 +732,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-03","title":"Business Analyse: Dashboards und kleine Apps per Spracheingabe"},
       {
         "date": "2026-11-30",
         "title": "Business Analyse: Agenten scheitern zuerst an den Daten"
@@ -836,6 +841,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-03","title":"Requirements Engineering: Analysten als „Wissensarchitekten“ für Agenten"},
       {
         "date": "2026-12-02",
         "title": "Requirements Engineering: Anforderungen an KI-Agenten entstehen im Kreislauf"

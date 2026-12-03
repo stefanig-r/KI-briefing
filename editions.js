@@ -2,6 +2,157 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-03",
+  "headline": "Jira und Confluence rechnen KI ab heute nach Verbrauch ab, Büros nutzen KI noch zögerlich – und Asana macht Agenten zum Standard",
+  "intro": "Bei Atlassian beginnt heute die nutzungsabhängige Abrechnung der KI-Funktionen in Jira und Confluence – ein Thema für alle Kunden, deren Teams diese Tools täglich nutzen. Eine neue Bitkom-Umfrage zeigt zugleich, dass KI in deutschen Büros zwar geplant, aber erst selten im Einsatz ist.",
+  "news": [
+    {
+      "title": "Atlassian: Ab heute wird KI in Jira und Confluence nach Verbrauch abgerechnet",
+      "summary": "Seit dem 3. Dezember 2026 rechnet Atlassian seine KI-Funktionen (Rovo) über ein Guthaben an Credits ab. Jede bezahlte Lizenz bringt ein monatliches Kontingent mit, das im ganzen Unternehmen gebündelt wird und nicht in den Folgemonat übertragen werden kann. Suche und Zusammenfassungen verbrauchen nach Angaben von Fachbeobachtern keine Credits, Chat-Nachrichten, Agenten und aufwendigere Aufgaben dagegen schon. Über das Kontingent hinaus wird standardmäßig nachberechnet (1 US-Cent pro Credit), sofern Administratoren keine Obergrenze setzen oder die Zusatznutzung abschalten.",
+      "forUs": "Bei Kunden, die Jira und Confluence intensiv nutzen, kann KI-Nutzung ab jetzt Budgetfragen auslösen – Consultants sollten wissen, welche Funktionen beim Kunden freigegeben sind und was sie kosten. Erfahrung mit Atlassian-Administration und Kostenkontrolle wird für PM- und Tool-Profile ein zusätzliches Argument.",
+      "learn": [
+        {
+          "label": "Atlassian AI Trust Center: Datenverarbeitung, Modelle und Admin-Einstellungen",
+          "url": "https://www.atlassian.com/trust/ai",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Atlassian: Rovo Plans and Trial (Usage-based billing starts December 3, 2026)",
+          "url": "https://www.atlassian.com/licensing/rovo"
+        },
+        {
+          "label": "XTIVIA: Atlassian's AI Is No Longer \"Free.\" Here's What That Means for Your 2027 Budget",
+          "url": "https://www.xtivia.com/blog/atlassians-ai-no-longer-free-what-that-means-for-your-2027-budget/"
+        }
+      ]
+    },
+    {
+      "title": "Bitkom-Umfrage: KI im Büro ist geplant, aber selten im Einsatz – Agenten praktisch gar nicht",
+      "summary": "Laut einer am 2. Dezember veröffentlichten Bitkom-Befragung von 603 Unternehmen ab 20 Beschäftigten setzt erst knapp ein Viertel KI bei der Fehlersuche in der Buchhaltung ein, 18 Prozent bei der E-Mail-Bearbeitung und nur 9 Prozent für Besprechungsprotokolle. Viele weitere planen oder diskutieren den Einsatz. KI-Agenten nutzt in der Gesamtwirtschaft praktisch noch niemand; bei Firmen ab 500 Beschäftigten sind es 4 Prozent, rund ein Drittel plant sie. 61 Prozent beklagen fehlende Fachkräfte mit passenden Kenntnissen, 62 Prozent investieren in Weiterbildung.",
+      "forUs": "Die große Lücke zwischen Plan und Umsetzung ist ein Markt für Consultants, die KI-Vorhaben in Verwaltungs- und Büroprozessen begleiten können. Profile mit nachweisbarer Umsetzungserfahrung (nicht nur Tool-Kenntnis) heben sich ab.",
+      "learn": [
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk – KI-Kompetenz und kostenlose Schulungsangebote",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bitkom: KI übernimmt Büroaufgaben – Papier, Briefe und Fax bleiben",
+          "url": "https://www.bitkom.org/Presse/Presseinformation/KI-uebernimmt-Bueroaufgaben-Papier-Briefe-und-Fax-bleiben"
+        }
+      ]
+    },
+    {
+      "title": "Asana: KI-Agenten jetzt in allen bezahlten Tarifen",
+      "summary": "Mit seinen Quartalszahlen vom 1. Dezember hat Asana mitgeteilt, dass sein „Agentic Work Management“ in jedem bezahlten Tarif enthalten ist. Dazu gehören mehr als 30 vorkonfigurierte „AI Teammates“, mit denen Menschen und Agenten im selben Projektplan arbeiten, inklusive Freigaben und Leitplanken. Neue Anwendungen für Kunden- und Service-Management sind allgemein verfügbar. Außerdem ist Asana als Konnektor für Gemini in Google Workspace verfügbar.",
+      "forUs": "Agenten als Teammitglieder im Projektplan werden zum Normalfall in PM-Tools – Kunden erwarten zunehmend, dass Projektleiter solche Agenten einplanen, steuern und kontrollieren können. Im Gespräch mit Kandidaten lohnt die Frage, welche Aufgaben sie schon an Agenten übergeben haben.",
+      "sources": [
+        {
+          "label": "Asana: Asana Announces Third Quarter Fiscal 2027 Results",
+          "url": "https://investors.asana.com/news-releases/news-release-details/asana-announces-third-quarter-fiscal-2027-results"
+        }
+      ]
+    },
+    {
+      "title": "Datenschutzkonforme KI-Entwicklung: Bundesdatenschutzbeauftragte lädt heute zum KI-Symposium",
+      "summary": "Die Bundesbeauftragte für den Datenschutz und die Informationsfreiheit (BfDI) richtet heute in Berlin ein Symposium zum Thema „Wege zur datenschutzkonformen KI-Entwicklung“ aus. Vertreter aus Verwaltung, Wissenschaft und Praxis sollen dort aktuelle Datenschutzfragen beim Entwickeln von KI-Systemen diskutieren. Die Veranstaltung ist ausgebucht. Sie fällt in eine Phase, in der Aufsichtsbehörden KI-Agenten und Trainingsdaten stärker in den Blick nehmen.",
+      "forUs": "Für Kundenprojekte mit eigener KI-Entwicklung bleibt Datenschutz ein Engpass – Consultants, die DSGVO-Anforderungen früh in Anforderungen und Projektpläne einbauen, sind gefragt. Ergebnisse oder Positionspapiere aus dem Symposium lohnt es sich in den nächsten Wochen zu beobachten.",
+      "learn": [
+        {
+          "label": "BSI: Management-Blitzlicht Generative KI (Risiken und Maßnahmen kompakt)",
+          "url": "https://allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Management_Blitzlicht/Management_Blitzlicht_Generative-KI.pdf",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "BfDI: Einladung zum KI-Symposium des BfDI am 3. Dezember 2026 in Berlin",
+          "url": "https://www.bfdi.bund.de/SharedDocs/Kurzmeldungen/DE/2026/17_KI-Symposium.html"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Agenten entwerfen, Menschen geben frei",
+      "text": "Microsoft hat auf der Ignite Mitte November „Copilot Workspaces“ vorgestellt: eine gemeinsame Arbeitsfläche, auf der Agenten Abschnitte eines Dokuments entwerfen und dann einen Menschen zur Prüfung benachrichtigen. Kommentare der Prüfer werden wiederum von den Agenten abgearbeitet. Ein Termin für die breite Verfügbarkeit wurde nicht genannt.",
+      "tip": "Projektleiter werden zunehmend zu Freigabe-Instanzen für KI-Entwürfe. Fragen Sie Kandidaten, wie sie Prüfschritte und Verantwortlichkeiten für KI-erzeugte Projektunterlagen organisieren.",
+      "sources": [
+        {
+          "label": "SiliconANGLE: At Ignite 2026, Microsoft reinvents Copilot as the autonomous engine of enterprise work",
+          "url": "https://siliconangle.com/2026/11/18/at-ignite-2026-microsoft-reinvents-copilot-as-the-autonomous-engine-of-enterprise-work/"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Dashboards und kleine Apps per Spracheingabe",
+      "text": "Mit „Copilot Code“ will Microsoft Nutzern ermöglichen, interaktive Dashboards, Widgets und einfache Geschäftsanwendungen per Beschreibung in natürlicher Sprache zu erzeugen. Die Apps laufen in einer von der IT überwachbaren Umgebung; der Start war laut Bericht für die Wochen nach der Ignite angekündigt. Damit verschiebt sich BA-Arbeit weiter vom Bauen von Berichten hin zum sauberen Definieren von Kennzahlen und Anforderungen.",
+      "tip": "Bei BA-Profilen auf Erfahrung mit Kennzahlen-Definition und Daten-Governance achten, nicht nur auf Tool-Bedienung. Kunden werden fragen, wer kontrolliert, was Fachbereiche selbst per KI zusammenbauen.",
+      "learn": [
+        {
+          "label": "IIBA: Global State of Business Analysis Report 2026",
+          "url": "https://www.iiba.org/business-analysis-blogs/insight-enables-confidence-the-2026-global-state-of-business-analysis-report/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SiliconANGLE: At Ignite 2026, Microsoft reinvents Copilot as the autonomous engine of enterprise work",
+          "url": "https://siliconangle.com/2026/11/18/at-ignite-2026-microsoft-reinvents-copilot-as-the-autonomous-engine-of-enterprise-work/"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Analysten als „Wissensarchitekten“ für Agenten",
+      "text": "Tableau (Salesforce) hat im Mai seine Plattform für „Agentic Analytics“ vorgestellt, deren Bausteine schrittweise bis in den Herbst verfügbar werden sollten. Kern der Idee: Fachleute definieren Kennzahlen, Begriffe und Geschäftsregeln, auf die sich KI-Agenten bei Antworten und Folgeaktionen stützen. Das ist kein neuer Bericht, sondern ein Beispiel dafür, wie präzise fachliche Definitionen zur Voraussetzung für Agenten werden.",
+      "tip": "RE-Kandidaten mit Erfahrung in Glossaren, Datenmodellen und Geschäftsregeln sind für Agentenprojekte besonders passend. Im Profil konkret benennen, welche fachlichen Definitionen der Consultant verantwortet hat.",
+      "sources": [
+        {
+          "label": "Salesforce: Tableau agentic analytics platform announcement",
+          "url": "https://www.salesforce.com/news/stories/tableau-agentic-analytics-platform-announcement/"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für Personaldienstleister bedeutet",
+    "points": [
+      "KI in Standard-Tools wie Jira, Confluence oder Asana wird zum Kostenfaktor und zur Steuerungsaufgabe – Consultants mit Admin- und Governance-Erfahrung gewinnen an Wert.",
+      "Viele Unternehmen planen KI im Büro, setzen sie aber kaum um; gefragt sind Profile, die Umsetzung und Weiterbildung im Projekt begleiten.",
+      "Agenten arbeiten zunehmend im Projektplan mit – Kunden erwarten von PM, BA und RE, dass sie Prüfung, Freigabe und fachliche Definitionen sicherstellen."
+    ],
+    "sources": [
+      {
+        "label": "Atlassian: Rovo Plans and Trial",
+        "url": "https://www.atlassian.com/licensing/rovo"
+      },
+      {
+        "label": "Bitkom: KI übernimmt Büroaufgaben",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/KI-uebernimmt-Bueroaufgaben-Papier-Briefe-und-Fax-bleiben"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Atlassian Administration: Rovo-Verbrauch prüfen",
+      "tip": "Wer Jira oder Confluence administriert, kann dort Kontingent, aktuellen Verbrauch und Prognose einsehen und eine Ausgabengrenze setzen. Ohne Grenze wird Zusatzverbrauch automatisch berechnet.",
+      "url": "https://www.atlassian.com/licensing/rovo"
+    },
+    {
+      "name": "Asana AI Teammates",
+      "tip": "Vorkonfigurierte Agenten für wiederkehrende Projektaufgaben, jetzt in allen bezahlten Tarifen. Vor dem Einsatz mit Kundendaten klären, welche Daten die Agenten verarbeiten und ob das intern freigegeben ist.",
+      "url": "https://investors.asana.com/news-releases/news-release-details/asana-announces-third-quarter-fiscal-2027-results"
+    }
+  ]
+},
+{
   "date": "2026-12-02",
   "headline": "Ab heute neue KI-Verbote in der EU, Recruiter stoßen auf versteckte Befehle in Bewerbungen – und KI-Modelle vergessen schlechter als gedacht",
   "intro": "Heute greift die nächste Stufe des EU AI Act mit neuen Verboten und Kennzeichnungspflichten für ältere KI-Systeme. Für das Recruiting zeigt eine Stepstone-Umfrage, wie oft KI inzwischen zum Schummeln in Bewerbungen genutzt wird – bis hin zu versteckten Anweisungen an Auswahl-Tools.",
