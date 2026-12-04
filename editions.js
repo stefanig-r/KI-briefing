@@ -2,6 +2,162 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-04",
+  "headline": "Copilot ließ sich per E-Mail zum Datenleck machen, fast alle Firmen erleben Pannen mit KI-Agenten – und Claude kommt ins eigene Rechenzentrum",
+  "intro": "Sicherheitsforscher zeigen, wie eine ungeöffnete E-Mail Microsoft 365 Copilot dazu bringen konnte, interne Daten nach außen zu schicken – die Lücken sind inzwischen geschlossen. Eine große EY-Umfrage belegt zugleich, dass fast jedes Unternehmen schon Pannen mit KI-Agenten erlebt hat, und AWS bietet Claude erstmals im Rechenzentrum der Kunden an.",
+  "news": [
+    {
+      "title": "„ReLeak“: Drei Angriffe brachten Microsoft 365 Copilot dazu, Firmendaten preiszugeben",
+      "summary": "Forscher von Cato Networks haben am 3. Dezember drei inzwischen behobene Schwachstellen in Microsoft 365 Copilot veröffentlicht. In allen Fällen genügte eine präparierte E-Mail im Postfach: Wenn Copilot sie bei einer ganz normalen Anfrage mit auswertete, folgte er darin versteckten Anweisungen und schickte vertrauliche Inhalte an fremde Server – ohne dass jemand die Mail öffnen oder einen Link anklicken musste. Ein Weg lief über von Copilot erzeugte Office-Dateien, die Microsofts Systeme Minuten später im Hintergrund verarbeiteten. Microsoft hat die Lücken zwischen September und November gepatcht; betroffene Kunden sind laut den Forschern nicht bekannt.",
+      "forUs": "KI-Assistenten, die E-Mails und Dateien lesen, sind ein neues Einfallstor – auch für Bewerbungs- und Kundenpostfächer. Für Kundenprojekte mit Copilot-Einführung sind PMs und BAs gefragt, die Sicherheits- und Freigabeanforderungen von Anfang an mitdenken.",
+      "learn": [
+        {
+          "label": "OWASP: Top-10-Risiken für LLM-Anwendungen (u. a. Prompt Injection)",
+          "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+          "lang": "EN"
+        },
+        {
+          "label": "BSI: Management-Blitzlicht Generative KI (Risiken und Maßnahmen kompakt)",
+          "url": "https://allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Management_Blitzlicht/Management_Blitzlicht_Generative-KI.pdf",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cato Networks: ReLeak – Three Zero-Click Data Exfiltration Chains in Microsoft 365 Copilot",
+          "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/"
+        }
+      ]
+    },
+    {
+      "title": "EY-Umfrage: 99 Prozent der Unternehmen hatten schon Probleme mit KI-Agenten",
+      "summary": "EY hat am 3. Dezember seine erste Umfrage „Trust in Agentic AI“ unter 1.754 Führungskräften aus 25 Ländern veröffentlicht. Fast alle berichten von mindestens einem Vorfall oder Beinahe-Vorfall mit KI-Agenten in den letzten zwölf Monaten, bei dem Menschen eingreifen mussten. 41 Prozent lassen Agenten bereits wesentliche Geschäftsentscheidungen treffen, aber nur 6 Prozent haben eine durchgehende Kontrollkette aus Überwachung, Erkennung und Wiederherstellung. Unternehmen mit solchen Kontrollen berichten deutlich häufiger von echten Einsparungen.",
+      "forUs": "Kunden brauchen Menschen, die Agenten nicht nur einführen, sondern Befugnisse, Überwachung und Notfallabläufe festlegen – ein klares Profil-Argument für erfahrene PMs, BAs und Governance-Spezialisten. Die Zahlen eignen sich gut als Gesprächseinstieg im Vertrieb.",
+      "learn": [
+        {
+          "label": "OWASP: Top 10 Risiken für agentische KI-Anwendungen (Rechte, Identitäten, Werkzeuge)",
+          "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "EY via Newswire: EY survey – Organizations with connected AI agent controls more likely to report greater savings",
+          "url": "https://www.newswire.ca/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-838044219.html"
+        }
+      ]
+    },
+    {
+      "title": "Claude erstmals im eigenen Rechenzentrum: AWS bringt Anthropic-Modelle „on premises“",
+      "summary": "Auf seiner Konferenz re:Invent hat AWS angekündigt, dass Unternehmen Claude-Modelle künftig in ihren eigenen Rechenzentren nutzen können. AWS stellt dafür über das Angebot „AI Factories“ die Hardware bereit und betreibt sie, der Kunde liefert Fläche und Strom; angesprochen werden vor allem Behörden und stark regulierte Branchen. Nach Angaben von AWS werden Kundendaten nicht zum Training genutzt und Betreiber sollen keinen Zugriff darauf haben. Preise und die genaue regionale Verfügbarkeit sind noch offen; zusätzlich gibt es eine Vorschau von „Claude Managed Agents“ auf Amazon Bedrock.",
+      "forUs": "Für Kunden aus Verwaltung, Finanz- und Gesundheitswesen fällt damit ein häufiges Argument gegen moderne KI-Modelle weg – dort dürften neue KI-Projekte mit hohen Datenschutzanforderungen entstehen. Erfahrung mit Datenschutz-Folgenabschätzung und Betriebsmodellen wird in solchen Projekten wichtig.",
+      "learn": [
+        {
+          "label": "BSI: Management-Blitzlicht Generative KI (Risiken und Maßnahmen kompakt)",
+          "url": "https://allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Management_Blitzlicht/Management_Blitzlicht_Generative-KI.pdf",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Let's Data Science: AWS and Anthropic bring Claude on-premises through AI Factories",
+          "url": "https://letsdatascience.com/news/aws-and-anthropic-bring-claude-on-premises-through-ai-factor-4d72de51"
+        }
+      ]
+    },
+    {
+      "title": "Benchmark: KI-Agenten bauen fehlenden Forschungscode nach – in gut der Hälfte der Fälle",
+      "summary": "Forscher der Universität Berkeley haben mit „FrontierCS 2“ getestet, ob KI-Agenten Ergebnisse aus veröffentlichten Informatik-Arbeiten nachbauen und verbessern können. Dazu wurde aus 48 Arbeiten der entscheidende Code entfernt; die Agenten hatten jeweils fünf Stunden Zeit. Das beste System schaffte 28 der 48 Aufgaben (58 Prozent), 16 Aufgaben löste keiner der zwölf getesteten Agenten. Der Test zeigt, wie weit Agenten bei anspruchsvoller Facharbeit inzwischen kommen – und wo sie noch scheitern.",
+      "forUs": "Agenten übernehmen zunehmend anspruchsvolle Teilaufgaben, aber längst nicht zuverlässig alles – Kunden brauchen weiterhin Fachleute, die Ergebnisse prüfen. Für Gespräche mit Kunden hilft eine realistische Einordnung: viel Potenzial, aber keine Erfolgsgarantie.",
+      "sources": [
+        {
+          "label": "BAIR Blog: FrontierCS 2",
+          "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+        },
+        {
+          "label": "The Neuron: Everything That Happened in AI Today, December 3, 2026",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Dashboards zeigen Signale, Entscheidungen bleiben beim Team",
+      "text": "Der Bitkom-Arbeitskreis Projektmanagement hat im Dezember eine Kurzübersicht zum datengetriebenen Projektmanagement veröffentlicht. Kernaussage: Dashboards machen Fortschritt, Budget und Risiken schnell sichtbar, erklären aber keine Ursachen; KI kann Auswertungen, Dokumentation und Szenarien vorbereiten, Entscheidungen bleiben beim Menschen. In einer nicht repräsentativen Abfrage unter 73 Teilnehmenden war das Vertrauen gering, dass Daten ohne Dialog funktionieren.",
+      "tip": "Fragen Sie PM-Kandidaten, mit welchen wenigen Kennzahlen sie Projekte steuern und wie sie KI-Auswertungen im Team besprechen. Gefragt ist die Verbindung aus Datenkompetenz und Moderation.",
+      "sources": [
+        {
+          "label": "Bitkom: Kurzübersicht „Dashboard vs. Bauchgefühl – datengetriebenes Projektmanagement“",
+          "url": "https://www.bitkom.org/sites/main/files/2026-12/bitkom-kurzuebersicht-dashboard-vs-bauchgefuehl-datengetriebenes-projektmanagement.pdf"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Geprüfte Abfragen statt geratener Zahlen",
+      "text": "Google bietet Datenabfragen in normaler Sprache in BigQuery und Looker seit Ende Juli allgemein an; in Datenbanken wie AlloyDB, Cloud SQL und Spanner läuft eine Vorschau. Damit die KI nicht selbst rät, wie Tabellen zusammengehören, können Teams geprüfte Geschäftslogik („Golden Queries“) und abgestimmte Kennzahl-Definitionen hinterlegen. Das ist keine Neuigkeit dieser Woche, zeigt aber, wohin sich Analysewerkzeuge entwickeln.",
+      "tip": "BAs, die Kennzahlen und Begriffe sauber definieren können, werden für KI-Analyseprojekte wichtiger. Im Profil konkret benennen, ob jemand semantische Modelle oder Kennzahl-Kataloge aufgebaut hat.",
+      "sources": [
+        {
+          "label": "IT Brief: Google Cloud widens conversational analytics tools",
+          "url": "https://itbrief.news/story/google-cloud-widens-conversational-analytics-tools"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Schneller als Team und Kunde",
+      "text": "Eine Fallstudie aus einem deutschen Softwaredienstleister, vorgestellt auf der Fachkonferenz ESEM 2026, hat untersucht, wie Product Owner KI-Tools im Anforderungsmanagement nutzen. Wo die Tools an den Projektkontext angebunden waren, sank etwa die Auswertung einer Ausschreibung von rund vier Stunden auf 30 Minuten. Zugleich warnen die Autoren: Wenn Anforderungen im Einzeldialog mit der KI statt gemeinsam im Team entstehen, geht geteiltes Verständnis verloren – Teams legen sich dann womöglich schneller auf die falschen Anforderungen fest.",
+      "tip": "Fragen Sie RE- und PO-Kandidaten, wie sie KI-Entwürfe mit Entwicklern und Fachbereich abstimmen. Gemeinsame Verfeinerung bleibt ein Qualitätsmerkmal, das Kunden schätzen.",
+      "learn": [
+        {
+          "label": "Fraunhofer IESE: KI im Requirements Engineering – der Mensch bleibt wichtigste Instanz",
+          "url": "https://www.iese.fraunhofer.de/blog/ki-im-requirements-engineering-mensch-trotz-genai-wichtigste-instanz/",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESEM 2026: Faster Than the Team, Faster Than the Customer – AI-Assisted RE",
+          "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.91/LIPIcs.ESEM.2026.91.pdf"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für Personaldienstleister bedeutet",
+    "points": [
+      "KI-Assistenten mit Zugriff auf Postfächer und Dateien sind ein Sicherheitsrisiko – eigene Tools und Freigaben prüfen und bei Kundenprojekten Sicherheitskompetenz hervorheben.",
+      "Fast alle Unternehmen erleben Pannen mit Agenten; gefragt sind Consultants, die Befugnisse, Überwachung und Notfallabläufe für Agenten organisieren.",
+      "KI im eigenen Rechenzentrum öffnet regulierte Branchen für neue Projekte – Erfahrung mit Datenschutz und Betriebsmodellen wird zum Verkaufsargument."
+    ],
+    "sources": [
+      {
+        "label": "Cato Networks: ReLeak",
+        "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/"
+      },
+      {
+        "label": "EY: Trust in Agentic AI survey",
+        "url": "https://www.newswire.ca/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-838044219.html"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Microsoft 365 Copilot: Updates-Stand prüfen",
+      "tip": "Die ReLeak-Lücken sind von Microsoft serverseitig behoben. Wer Copilot nutzt, sollte trotzdem mit der IT klären, auf welche Postfächer und Ablagen der Assistent zugreifen darf.",
+      "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/"
+    },
+    {
+      "name": "OWASP Top 10 für agentische KI",
+      "tip": "Kostenlose, gut gegliederte Übersicht der wichtigsten Risiken bei KI-Agenten – hilfreich als Checkliste für Kundengespräche über Agenten-Projekte.",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/"
+    }
+  ]
+},
+{
   "date": "2026-12-03",
   "headline": "Jira und Confluence rechnen KI ab heute nach Verbrauch ab, Büros nutzen KI noch zögerlich – und Asana macht Agenten zum Standard",
   "intro": "Bei Atlassian beginnt heute die nutzungsabhängige Abrechnung der KI-Funktionen in Jira und Confluence – ein Thema für alle Kunden, deren Teams diese Tools täglich nutzen. Eine neue Bitkom-Umfrage zeigt zugleich, dass KI in deutschen Büros zwar geplant, aber erst selten im Einsatz ist.",

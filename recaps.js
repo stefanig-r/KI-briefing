@@ -2,6 +2,105 @@
 // type "week": jeden Freitag aus den Ausgaben der Woche. type "month": am letzten Werktag des Monats.
 window.KI_BRIEFING_RECAPS = [
 {
+  "type": "week",
+  "id": "2026-W49",
+  "label": "KW 49 · 30. November–4. Dezember 2026",
+  "headline": "Die Woche, in der KI-Regeln greifen und Agenten ihre Schwachstellen zeigen",
+  "summary": "Mit dem 2. Dezember traten neue Verbote und Kennzeichnungspflichten des EU AI Act in Kraft, Datenschützer kündigten Prüfungen von KI-Agenten an. Gleichzeitig zeigten Sicherheitsforscher und eine große EY-Umfrage, wie häufig Agenten Fehler machen oder sich manipulieren lassen. Für Personaldienstleister besonders wichtig: KI-Täuschung in Bewerbungen und die Rolle der Personalvermittlungen als KI-Vorreiter.",
+  "top": [
+    {
+      "title": "EU AI Act: Neue Pflichten seit dem 2. Dezember",
+      "text": "Seit Mittwoch gelten weitere Verbote und Kennzeichnungspflichten, unter anderem für KI-generierte Inhalte. Parallel hat die EU-Kommission eine Vorlage für die Grundrechte-Folgenabschätzung bei Hochrisiko-KI zur Diskussion gestellt.",
+      "sources": [
+        {
+          "label": "EU AI Act Service Desk: Timeline",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+        },
+        {
+          "label": "LexisNexis: Draft FRIA template",
+          "url": "https://www.lexisnexis.co.uk/legal/news/commission-seeks-feedback-on-draft-fundamental-rights-impact-assessment-template-under-eu-ai-act"
+        }
+      ]
+    },
+    {
+      "title": "KI im Recruiting: Vorreiter und Täuschungsversuche",
+      "text": "Laut Verbandsstudie nutzen drei von vier Personalvermittlungen KI, aber nur jedes dritte Unternehmen im Recruiting. Zugleich berichten vier von zehn Recruitern von KI-Täuschung in Bewerbungen, bis hin zu versteckten Befehlen für Auswahl-Tools.",
+      "sources": [
+        {
+          "label": "GVP: Barometer Personalvermittlung 2026",
+          "url": "https://personaldienstleister.de/studie-barometer-personalvermittlung-2026-personalvermittlungen-sind-ki-vorreiter-mit-dem-menschen-im-mittelpunkt/"
+        },
+        {
+          "label": "boerse.de/EQS: Stepstone-Umfrage zu KI-Täuschung",
+          "url": "https://www.boerse.de/nachrichten/KI-Taeuschung-bei-Bewerbungen-Vier-von-zehn-Recruitern-berichten-von-Taeuschungsversuchen-oder-Verdachtsfaellen/38723193"
+        }
+      ]
+    },
+    {
+      "title": "Agenten unter Aufsicht",
+      "text": "Die bayerische Datenschutzaufsicht macht KI-Agenten 2027 zum Prüfschwerpunkt. Eine EY-Umfrage zeigt, dass 99 Prozent der Unternehmen schon Vorfälle mit Agenten hatten, aber nur 6 Prozent eine durchgehende Kontrollkette besitzen.",
+      "sources": [
+        {
+          "label": "digitalisierungsrecht.eu: KI-Agenten und DSGVO",
+          "url": "https://digitalisierungsrecht.eu/ki-agenten-und-dsgvo-was-die-datenschutzaufsicht-jetzt-erwartet/"
+        },
+        {
+          "label": "EY: Trust in Agentic AI survey",
+          "url": "https://www.newswire.ca/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-838044219.html"
+        }
+      ]
+    },
+    {
+      "title": "Copilot als Datenleck – per ungeöffneter E-Mail",
+      "text": "Drei inzwischen behobene Lücken erlaubten es, Microsoft 365 Copilot über präparierte E-Mails zur Herausgabe interner Daten zu bringen. Das Beispiel zeigt, warum Prompt Injection das zentrale Risiko bei Assistenten mit Datenzugriff ist.",
+      "sources": [
+        {
+          "label": "Cato Networks: ReLeak",
+          "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/"
+        }
+      ]
+    },
+    {
+      "title": "KI in Standard-Tools kostet jetzt – und wird zum Normalfall",
+      "text": "Atlassian rechnet KI in Jira und Confluence seit 3. Dezember nach Verbrauch ab, Asana macht Agenten zum Standard in allen bezahlten Tarifen. Eine Bitkom-Umfrage zeigt aber: In deutschen Büros ist KI noch selten im Einsatz, Agenten praktisch gar nicht.",
+      "sources": [
+        {
+          "label": "Atlassian: Rovo Plans and Trial",
+          "url": "https://www.atlassian.com/licensing/rovo"
+        },
+        {
+          "label": "Bitkom: KI übernimmt Büroaufgaben",
+          "url": "https://www.bitkom.org/Presse/Presseinformation/KI-uebernimmt-Bueroaufgaben-Papier-Briefe-und-Fax-bleiben"
+        }
+      ]
+    },
+    {
+      "title": "Große Anbieter bremsen – und rücken an die Kunden heran",
+      "text": "Anthropic verschiebt das Training seines nächsten Modells, OpenAI schlägt Grenzen für Superintelligenz vor. Gleichzeitig kommen OpenAI-Modelle auf Amazon Bedrock und Claude-Modelle erstmals in Kundenrechenzentren.",
+      "sources": [
+        {
+          "label": "TechCrunch: Anthropic delays its next AI model",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "label": "Let's Data Science: Claude on-premises through AI Factories",
+          "url": "https://letsdatascience.com/news/aws-and-anthropic-bring-claude-on-premises-through-ai-factor-4d72de51"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "Regulierung und Aufsicht werden konkret: Pflichten aus dem AI Act gelten, Datenschutzbehörden prüfen Agenten.",
+    "KI-Agenten verbreiten sich schneller als die Kontrollen dafür – Vorfälle sind eher die Regel als die Ausnahme.",
+    "KI in Projekt-Tools wird Standard und Kostenfaktor; für PM, BA und RE zählen Prüfung, Kennzahlen und gemeinsame Abstimmung."
+  ],
+  "forUs": [
+    "Bewerbungen auf versteckte Befehle und KI-Täuschung achten, aber fachlich im Gespräch prüfen statt pauschal auszusortieren.",
+    "Bei PM-, BA- und RE-Profilen Erfahrung mit Agenten-Governance, Freigaben und Sicherheitsanforderungen hervorheben.",
+    "Eigene KI-Tools mit Postfach- oder Dateizugriff auf Datenschutz und Prompt-Injection-Risiken prüfen lassen."
+  ]
+},
+{
   "type": "month",
   "id": "2026-11",
   "label": "November 2026",

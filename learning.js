@@ -200,6 +200,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-04","title":"Claude erstmals im eigenen Rechenzentrum: AWS bringt Anthropic-Modelle „on premises“"},
       {"date":"2026-12-03","title":"Datenschutzkonforme KI-Entwicklung: Bundesdatenschutzbeauftragte lädt heute zum KI-Symposium"},
       {
         "date": "2026-12-02",
@@ -402,6 +403,8 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-04","title":"EY-Umfrage: 99 Prozent der Unternehmen hatten schon Probleme mit KI-Agenten"},
+      {"date":"2026-12-04","title":"„ReLeak“: Drei Angriffe brachten Microsoft 365 Copilot dazu, Firmendaten preiszugeben"},
       {
         "date": "2026-12-01",
         "title": "Agenten umgehen Sperren erstaunlich oft – und Tausende Agenten-Systeme stehen offen im Netz"
@@ -605,6 +608,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-04","title":"Projektmanagement: Dashboards zeigen Signale, Entscheidungen bleiben beim Team"},
       {"date":"2026-12-03","title":"Asana: KI-Agenten jetzt in allen bezahlten Tarifen"},
       {
         "date": "2026-12-02",
@@ -732,6 +736,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-04","title":"Business Analyse: Geprüfte Abfragen statt geratener Zahlen"},
       {"date":"2026-12-03","title":"Business Analyse: Dashboards und kleine Apps per Spracheingabe"},
       {
         "date": "2026-11-30",
@@ -841,6 +846,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-04","title":"Requirements Engineering: Schneller als Team und Kunde"},
       {"date":"2026-12-03","title":"Requirements Engineering: Analysten als „Wissensarchitekten“ für Agenten"},
       {
         "date": "2026-12-02",
