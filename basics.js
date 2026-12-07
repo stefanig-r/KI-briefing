@@ -1,6 +1,6 @@
 // KI-Briefing – Grundwissen (fester Tab). Wird nur bei Bedarf von Hand aktualisiert.
 window.KI_BRIEFING_BASICS = {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "rules": [
     {"title": "KI macht Fehler – immer prüfen", "text": "KI-Antworten klingen überzeugend, können aber falsch oder erfunden sein. Zahlen, Namen, Fakten und Quellen vor der Weitergabe immer kontrollieren."},
     {"title": "Keine Kunden- oder Personendaten in fremde Tools", "text": "Kundennamen, Lebensläufe, Kontaktdaten oder Vertragsdetails nur in Tools eingeben, die intern freigegeben sind. Im Zweifel vorher anonymisieren."},
@@ -147,6 +147,7 @@ window.KI_BRIEFING_BASICS = {
     }
   ],
   "glossary": [
+    {"term":"Post-Quanten-Kryptografie","def":"Verschlüsselungsverfahren, die auch gegen künftige Quantencomputer sicher sein sollen. Behörden und Unternehmen stellen ihre Systeme schrittweise darauf um.","added":"2026-12-07"},
 {
   "term": "Zero-Click-Angriff",
   "def": "Ein Angriff, bei dem das Opfer nichts tun muss – kein Öffnen, kein Klicken. Bei KI-Assistenten reicht es etwa, dass der Assistent eine präparierte E-Mail mitliest und den darin versteckten Anweisungen folgt.",

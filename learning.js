@@ -32,6 +32,14 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-07",
+        "title": "MIT-Studie: KI-polierte Bewerbungen verlieren an Aussagekraft – Berufseinsteiger zahlen den Preis"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "KI-Detektoren: Selbst der Anbieter warnt vor zu viel Vertrauen"
+      },
+      {
         "date": "2026-12-02",
         "title": "Stepstone-Umfrage: Vier von zehn Recruitern erleben KI-Täuschung – auch versteckte Befehle in Bewerbungen"
       },
@@ -200,8 +208,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-04","title":"Claude erstmals im eigenen Rechenzentrum: AWS bringt Anthropic-Modelle „on premises“"},
-      {"date":"2026-12-03","title":"Datenschutzkonforme KI-Entwicklung: Bundesdatenschutzbeauftragte lädt heute zum KI-Symposium"},
+      {
+        "date": "2026-12-04",
+        "title": "Claude erstmals im eigenen Rechenzentrum: AWS bringt Anthropic-Modelle „on premises“"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Datenschutzkonforme KI-Entwicklung: Bundesdatenschutzbeauftragte lädt heute zum KI-Symposium"
+      },
       {
         "date": "2026-12-02",
         "title": "Google trennt Suchverlauf und KI-Training"
@@ -341,7 +355,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-03","title":"Bitkom-Umfrage: KI im Büro ist geplant, aber selten im Einsatz – Agenten praktisch gar nicht"},
+      {
+        "date": "2026-12-03",
+        "title": "Bitkom-Umfrage: KI im Büro ist geplant, aber selten im Einsatz – Agenten praktisch gar nicht"
+      },
       {
         "date": "2026-11-19",
         "title": "BSI-Umfrage: Mehr Firmen bauen mit KI Stellen ab"
@@ -403,8 +420,18 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-04","title":"EY-Umfrage: 99 Prozent der Unternehmen hatten schon Probleme mit KI-Agenten"},
-      {"date":"2026-12-04","title":"„ReLeak“: Drei Angriffe brachten Microsoft 365 Copilot dazu, Firmendaten preiszugeben"},
+      {
+        "date": "2026-12-07",
+        "title": "FBI: Angreifer automatisieren Cyberangriffe mit KI-Agenten"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "EY-Umfrage: 99 Prozent der Unternehmen hatten schon Probleme mit KI-Agenten"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "„ReLeak“: Drei Angriffe brachten Microsoft 365 Copilot dazu, Firmendaten preiszugeben"
+      },
       {
         "date": "2026-12-01",
         "title": "Agenten umgehen Sperren erstaunlich oft – und Tausende Agenten-Systeme stehen offen im Netz"
@@ -549,7 +576,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-03","title":"Atlassian: Ab heute wird KI in Jira und Confluence nach Verbrauch abgerechnet"},
+      {
+        "date": "2026-12-03",
+        "title": "Atlassian: Ab heute wird KI in Jira und Confluence nach Verbrauch abgerechnet"
+      },
       {
         "date": "2026-11-24",
         "title": "Business Analyse: KI-Agenten direkt in Confluence-Kommentaren"
@@ -608,8 +638,18 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-04","title":"Projektmanagement: Dashboards zeigen Signale, Entscheidungen bleiben beim Team"},
-      {"date":"2026-12-03","title":"Asana: KI-Agenten jetzt in allen bezahlten Tarifen"},
+      {
+        "date": "2026-12-07",
+        "title": "Projektmanagement: KI-Ausgaben am Wert der Aufgabe ausrichten"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Projektmanagement: Dashboards zeigen Signale, Entscheidungen bleiben beim Team"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Asana: KI-Agenten jetzt in allen bezahlten Tarifen"
+      },
       {
         "date": "2026-12-02",
         "title": "Projektmanagement: PMI erwartet 2027 Wirkungsnachweise statt Nutzungszahlen"
@@ -736,8 +776,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-04","title":"Business Analyse: Geprüfte Abfragen statt geratener Zahlen"},
-      {"date":"2026-12-03","title":"Business Analyse: Dashboards und kleine Apps per Spracheingabe"},
+      {
+        "date": "2026-12-04",
+        "title": "Business Analyse: Geprüfte Abfragen statt geratener Zahlen"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Business Analyse: Dashboards und kleine Apps per Spracheingabe"
+      },
       {
         "date": "2026-11-30",
         "title": "Business Analyse: Agenten scheitern zuerst an den Daten"
@@ -846,8 +892,18 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-04","title":"Requirements Engineering: Schneller als Team und Kunde"},
-      {"date":"2026-12-03","title":"Requirements Engineering: Analysten als „Wissensarchitekten“ für Agenten"},
+      {
+        "date": "2026-12-07",
+        "title": "Requirements Engineering: Modelle weichen still von Vorgaben ab"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Requirements Engineering: Schneller als Team und Kunde"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Requirements Engineering: Analysten als „Wissensarchitekten“ für Agenten"
+      },
       {
         "date": "2026-12-02",
         "title": "Requirements Engineering: Anforderungen an KI-Agenten entstehen im Kreislauf"

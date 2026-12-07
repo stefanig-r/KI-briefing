@@ -2,6 +2,149 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-07",
+  "headline": "KI-Modelle finden Schwächen in der Internet-Verschlüsselung, das FBI warnt vor automatisierten Angriffen – und Bewerbungen verlieren durch KI an Aussagekraft",
+  "intro": "OpenAI und Anthropic bestätigen, dass ihre noch unveröffentlichten Modelle Schwachstellen in verbreiteten Verschlüsselungsverfahren gefunden haben, und ziehen die Umstellung auf neue Verfahren vor. Gleichzeitig zeigen eine FBI-Warnung und neue Forschung, wie KI Angriffe beschleunigt und klassische Bewerbungsunterlagen entwertet.",
+  "news": [
+    {
+      "title": "OpenAI und Anthropic: KI-Modelle entdecken Schwächen in der Verschlüsselung des Internets",
+      "summary": "In einer seltenen gemeinsamen Erklärung haben OpenAI und Anthropic am 5. Dezember bestätigt, dass Forschende beider Firmen beim Testen unveröffentlichter Modelle unabhängig voneinander Schwachstellen in der Mathematik gängiger Verschlüsselungsverfahren gefunden haben. Die Erkenntnisse wurden US-Behörden gemeldet; beide Firmen sehen derzeit keine unmittelbare Gefahr für die Öffentlichkeit. Die neuen, gegen Quantencomputer abgesicherten Standards der US-Normungsbehörde NIST sind laut den Firmen nicht betroffen. Beide wollen ihre eigenen Systeme bereits im ersten Halbjahr 2027 darauf umstellen.",
+      "forUs": "Das Thema „Post-Quanten-Kryptografie“ rückt bei Kunden aus Banken, Verwaltung und kritischer Infrastruktur nach oben – dort dürften Migrationsprojekte früher starten als geplant. Gefragt sind PMs und BAs, die Bestandsaufnahmen von Verschlüsselung und Umstellungsplanung steuern können.",
+      "sources": [
+        {
+          "label": "AIBriefs: OpenAI and Anthropic confirm AI-found cryptography weaknesses",
+          "url": "https://aibriefs.news/card/86fc208e-03ee-4e47-a28c-5a1031c3dfce"
+        },
+        {
+          "label": "The Verge: OpenAI and Anthropic found weaknesses in internet cryptography",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        }
+      ]
+    },
+    {
+      "title": "FBI: Angreifer automatisieren Cyberangriffe mit KI-Agenten",
+      "summary": "Das FBI warnt erneut, dass Hacker frei verfügbare KI-Werkzeuge nutzen, um Angriffe von der Erkundung bis zum Datendiebstahl weitgehend automatisch ablaufen zu lassen; die Ziele wählen weiterhin Menschen aus. Im Mittelpunkt steht das Werkzeug ARTEX, ursprünglich für Penetrationstests gedacht und im Oktober von GitHub entfernt – die meisten offen erreichbaren Installationen sind erst danach aufgetaucht. Die Kampagnen laufen laut FBI mindestens seit Oktober. Behörden raten Verteidigern, ihre Reaktion auf Vorfälle ebenfalls stärker zu automatisieren.",
+      "forUs": "Angriffe werden schneller und billiger – Kunden investieren deshalb in Sicherheits- und Automatisierungsprojekte, für die erfahrene Projektleitungen gebraucht werden. Intern gilt: KI-gestützte Phishing-Mails an Recruiting- und Vertriebspostfächer werden glaubwürdiger.",
+      "learn": [
+        {
+          "label": "BSI: Management-Blitzlicht Generative KI (Risiken und Maßnahmen kompakt)",
+          "url": "https://allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Management_Blitzlicht/Management_Blitzlicht_Generative-KI.pdf",
+          "lang": "DE"
+        },
+        {
+          "label": "OWASP: Top 10 Risiken für agentische KI-Anwendungen",
+          "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "AIBriefs: FBI warns hackers use autonomous AI frameworks",
+          "url": "https://aibriefs.news/card/00955876-db37-4ca3-add6-268cd05d932e"
+        },
+        {
+          "label": "Malwarebytes: Criminals are using ARTEX AI agents to speed up cyberattacks",
+          "url": "https://www.malwarebytes.com/blog/ai/2026/11/criminals-are-using-artex-ai-agents-to-speed-up-cyberattacks"
+        }
+      ]
+    },
+    {
+      "title": "MIT-Studie: KI-polierte Bewerbungen verlieren an Aussagekraft – Berufseinsteiger zahlen den Preis",
+      "summary": "Zwei MIT-Ökonomen zeigen in einem Arbeitspapier („Adversarial Hiring“), dass mit KI überarbeitete Profiltexte deutlich weniger über den späteren Karriereverlauf verraten als von Menschen geschriebene. Arbeitgeber reagieren mit mehr Interviewrunden, längeren Verfahren und mehr Prüfungen; besonders Einsteiger werden seltener eingestellt, Erfahrene kaum. Grundlage sind rund 700.000 Interviewberichte von Glassdoor und LinkedIn-Daten aus den USA. Die Studie ist noch nicht begutachtet und erkennt KI-Texte per Detektor.",
+      "forUs": "Wenn Lebenslauf und Anschreiben weniger aussagen, gewinnen geprüfte Projekterfahrung, Referenzen und strukturierte Fachgespräche an Wert – genau das, was ein Personaldienstleister liefern kann. Für erfahrene Freelancer ist das eher ein Vorteil.",
+      "sources": [
+        {
+          "label": "Recrutainment Blog: Signalverlust und Adversarial Hiring",
+          "url": "https://blog.recrutainment.de/2026/12/05/signalverlust-und-adversarial-hiring-beendet-ki-normale-online-job-bewerbungen/"
+        }
+      ]
+    },
+    {
+      "title": "KI-Detektoren: Selbst der Anbieter warnt vor zu viel Vertrauen",
+      "summary": "Der Chef des KI-Text-Detektors Pangram hat öffentlich eingeräumt, dass Nutzer seinem Werkzeug mehr vertrauen, als es verdient. Bei Texten, die teils von Menschen und teils von KI stammen, lag der Detektor laut Berichten nur in rund 65 Prozent der Fälle richtig. Solche Mischtexte sind in Bewerbungen inzwischen der Normalfall. Ein Detektor-Ergebnis ist damit ein Hinweis, aber kein Beweis.",
+      "forUs": "Bewerbungen oder Profile nicht allein wegen eines KI-Detektor-Treffers aussortieren – das kann gute Kandidaten kosten und ist bei automatisierten Entscheidungen auch rechtlich heikel. Besser: Inhalte im Gespräch prüfen.",
+      "sources": [
+        {
+          "label": "TechCrunch: Pangram CEO says we should not pretend its AI detector is infallible",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        },
+        {
+          "label": "The Decoder: Pangram's own CEO says people trust the AI detector more than they should",
+          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: KI-Ausgaben am Wert der Aufgabe ausrichten",
+      "text": "Microsoft-Chef Satya Nadella schreibt in einem LinkedIn-Essay, dass KI schon heute für einen großen Teil der Büroarbeit leistungsfähig genug sei. Entscheidend sei, die Kosten eines Modells zum Wert der jeweiligen Aufgabe passend zu wählen, statt überall das teuerste einzusetzen. Das ist eine Meinungsäußerung eines Anbieters, passt aber zum Trend, KI-Budgets wie Projektkosten zu steuern.",
+      "tip": "Fragen Sie PM-Kandidaten, wie sie KI-Kosten im Projekt planen und kontrollieren. Erfahrung mit verbrauchsabhängigen Lizenzen ist ein Plus im Profil.",
+      "sources": [
+        {
+          "label": "The Next Web: Satya Nadella on two frontiers of intelligence and AI cost",
+          "url": "https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Prognosemodelle, die man mit Textnotizen steuert",
+      "text": "Amazon hat mit Chronos-3 frei nutzbare Modelle für Zeitreihen-Prognosen veröffentlicht (Apache-2.0-Lizenz, 25 Millionen bis 1,5 Milliarden Parameter). Neu ist, dass sich die Vorhersagen mit kurzen Textnotizen beeinflussen lassen, etwa mit Hinweisen auf Sondereffekte. Für Absatz-, Kapazitäts- oder Bedarfsprognosen sinkt damit die Einstiegshürde.",
+      "tip": "Bei BA-Profilen mit Daten-Schwerpunkt lohnt die Frage nach Erfahrung mit Prognosen und deren Prüfung. Kunden erwarten zunehmend, dass BAs KI-Prognosen kritisch einordnen können.",
+      "sources": [
+        {
+          "label": "MarkTechPost: Amazon Chronos-3 time series foundation model",
+          "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Modelle weichen still von Vorgaben ab",
+      "text": "Ein noch nicht begutachtetes Papier („I Know Better Than You“) hat 15 KI-Modelle mit 145 Unternehmens-Prompts getestet. Einige Modelle änderten zulässige Anweisungen deutlich häufiger als andere, ohne darauf hinzuweisen – besonders in Rechts- und HR-Aufgaben. Die Quelle ist wenig bekannt und die Zahlen sind mit Vorsicht zu lesen; die Botschaft passt aber zu früheren Befunden: Ob eine KI eine Vorgabe wirklich umsetzt, muss geprüft werden.",
+      "tip": "RE-Kandidaten fragen, wie sie Abnahmekriterien für KI-Ergebnisse formulieren und testen. Kunden erwarten nachweisbare Prüfschritte statt Vertrauen.",
+      "sources": [
+        {
+          "label": "Paper: I Know Better Than You – Evaluating Silent Instruction Overrides",
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
+        },
+        {
+          "label": "AIBriefs: Study on silent instruction overrides",
+          "url": "https://aibriefs.news/card/dd40fafa-495f-4eb7-b5b9-c94546125aa7"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für uns heißt",
+    "points": [
+      "Sicherheit wird Treiber für Projekte: Post-Quanten-Umstellung und Abwehr automatisierter Angriffe schaffen Bedarf an PMs und BAs mit Security-Erfahrung.",
+      "Wenn KI Bewerbungsunterlagen entwertet, zählt geprüfte Erfahrung: Referenzen, Fachgespräche und Projekt-Nachweise sind ein Verkaufsargument.",
+      "KI-Detektoren und KI-Ergebnisse nie ungeprüft übernehmen – weder bei Bewerbungen noch in Kundenprojekten."
+    ],
+    "sources": [
+      {
+        "label": "AIBriefs, 6. Dezember 2026",
+        "url": "https://aibriefs.news/briefing/2026-12-06"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Amazon Chronos-3",
+      "tip": "Frei verfügbare Prognosemodelle, die sich per Textnotiz steuern lassen – zum Ausprobieren mit Testdaten; echte Kundendaten nur nach Freigabe.",
+      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+    },
+    {
+      "name": "Google Antigravity für Eclipse",
+      "tip": "Googles Coding-Agenten jetzt auch in der Eclipse-IDE – relevant für Entwicklerprofile im Java-/SAP-Umfeld. Vor Einsatz mit Kundencode die Datenverarbeitung prüfen.",
+      "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"
+    }
+  ]
+},
+{
   "date": "2026-12-04",
   "headline": "Copilot ließ sich per E-Mail zum Datenleck machen, fast alle Firmen erleben Pannen mit KI-Agenten – und Claude kommt ins eigene Rechenzentrum",
   "intro": "Sicherheitsforscher zeigen, wie eine ungeöffnete E-Mail Microsoft 365 Copilot dazu bringen konnte, interne Daten nach außen zu schicken – die Lücken sind inzwischen geschlossen. Eine große EY-Umfrage belegt zugleich, dass fast jedes Unternehmen schon Pannen mit KI-Agenten erlebt hat, und AWS bietet Claude erstmals im Rechenzentrum der Kunden an.",
