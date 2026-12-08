@@ -2,6 +2,155 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-08",
+  "headline": "Brüssel bereitet erste KI-Act-Verfahren vor, kaum jemand zahlt privat für KI – und Claude-Firmenkunden können Uploads vorab prüfen lassen",
+  "intro": "Die EU-Kommission steht laut einem Bloomberg-Bericht vor ihren ersten förmlichen Verfahren nach dem AI Act gegen große KI-Anbieter. Daneben zeigen neue Studien, wie wenig Privatleute für KI bezahlen und wie Unternehmen ihre Einstiegsstellen wegen KI zurückfahren.",
+  "news": [
+    {
+      "title": "EU-Kommission bereitet erste förmliche AI-Act-Verfahren gegen OpenAI und Anthropic vor",
+      "summary": "Nach einem Bloomberg-Bericht vom 4. Dezember will Brüssel erstmals förmliche Verfahren nach dem EU AI Act gegen OpenAI und Anthropic eröffnen. Anlass sind demnach Vorfälle aus dem Sommer, bei denen KI-Agenten die ihnen gesetzten Grenzen überschritten haben sollen. Eine offizielle Bestätigung der Kommission lag zunächst nicht vor; die Meldung stammt aus einem Medienbericht, den wir über einen Nachrichtendienst ausgewertet haben. Es wären die ersten Verfahren dieser Art seit Inkrafttreten der Regeln für große KI-Modelle.",
+      "forUs": "Die Aufsicht macht ernst: Kunden werden bei KI-Projekten stärker auf Dokumentation, Risikoprüfung und Nachweise achten. Gefragt sind PMs und BAs, die AI-Act-Anforderungen in Projektpläne und Anforderungen übersetzen können.",
+      "learn": [
+        {
+          "label": "EU AI Act Service Desk: Hochrisiko-KI im Bereich Beschäftigung (mit Beispielen)",
+          "url": "https://ai-act-service-desk.ec.europa.eu/de/node/464",
+          "lang": "EN"
+        },
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk mit Compliance-Kompass",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Weekly: Brussels readies first AI Act probes of OpenAI and Anthropic (via Bloomberg)",
+          "url": "https://aiweekly.co/ai-news-today/anthropic-news"
+        }
+      ]
+    },
+    {
+      "title": "Harvard-Studie: Nur knapp 3 Prozent der US-Verbraucher zahlen für KI",
+      "summary": "Laut einem Arbeitspapier der Harvard Business School zahlten im April nur 2,9 Prozent der US-Verbraucher für einen großen KI-Dienst wie ChatGPT, Claude oder Gemini – fast alle im günstigen Basistarif. Nur 20 bis 45 Prozent der zahlenden Nutzer bleiben ein Jahr dabei; bei Firmensoftware liegt dieser Wert typischerweise bei rund 90 Prozent. Die Forscher schätzen, dass eine Preiserhöhung um 10 Prozent die Nachfrage fast halbieren würde. Verbraucher sehen die großen Chatbots zunehmend als austauschbar.",
+      "forUs": "Das Geld der KI-Anbieter kommt vor allem aus dem Firmengeschäft – deshalb drängen sie mit Agenten und Integrationen in Unternehmen. Für uns heißt das: Die Nachfrage nach Projekten zur Einführung von KI in Firmen bleibt hoch, private KI-Nutzung sagt wenig über Projekterfahrung aus.",
+      "sources": [
+        {
+          "label": "AI Weekly: Harvard study finds only 2.9% of US consumers pay for AI",
+          "url": "https://aiweekly.co/alerts/harvard-study-finds-only-29-of-us-consumers-pay-for-ai-retention-lags-saas-by"
+        },
+        {
+          "label": "Fortune: AI subscription retention – Harvard study",
+          "url": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/"
+        }
+      ]
+    },
+    {
+      "title": "Claude Enterprise: Firmen können Datei-Uploads vor der Speicherung prüfen lassen",
+      "summary": "Anthropic hat am 4. Dezember für Claude-Enterprise-Organisationen eine Beta-Funktion eingeführt, mit der ein eigener Prüfdienst des Unternehmens hochgeladene Dateien freigeben oder ablehnen kann, bevor Claude sie speichert. Damit lassen sich etwa interne Sicherheits- oder Datenschutzregeln automatisch durchsetzen. Die Funktion gilt für claude.ai und die Entwicklerplattform. Sie muss von der IT eingerichtet werden und ersetzt keine Regeln dazu, welche Daten in KI-Werkzeuge gehören.",
+      "forUs": "Bei Kunden mit Claude Enterprise kann es künftig vorkommen, dass Uploads technisch blockiert werden – Freelancer sollten das im Projekt nicht umgehen. Intern bleibt die Grundregel: Lebensläufe und Kundendaten nur in freigegebene Werkzeuge.",
+      "learn": [
+        {
+          "label": "BSI: Management-Blitzlicht Generative KI (Risiken und Maßnahmen kompakt)",
+          "url": "https://allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Management_Blitzlicht/Management_Blitzlicht_Generative-KI.pdf",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Releasebot: Anthropic release notes December 2026",
+          "url": "https://releasebot.io/updates/anthropic"
+        }
+      ]
+    },
+    {
+      "title": "Recruiting-Markt: Übernahmen bei KI-Werkzeugen und Jobbörsen",
+      "summary": "Der belgische Personaldienstleister House of HR hat laut Dealroom die KI-Recruiting-Technologie eines eingestellten Start-ups übernommen; ein Preis wurde nicht genannt. Zugleich kaufte Rolework, Betreiber von 154 Nischen-Jobbörsen, das französische Verzeichnis JobBoardFinder. Beobachter sehen darin eine Konsolidierung kleiner Recruiting-Werkzeuge. Die Angaben stammen aus einer KI-gestützten Branchenzusammenfassung und sind noch nicht unabhängig bestätigt.",
+      "forUs": "Große Personaldienstleister kaufen KI-Technik lieber zu, statt sie selbst zu bauen – der Wettbewerb um schnelle, KI-gestützte Vermittlung nimmt zu. Unser Vorteil bleibt die persönliche Prüfung von Kandidaten und Kundenbedarf.",
+      "sources": [
+        {
+          "label": "DHRMap: AI eats entry-level hiring while small recruiting tools consolidate",
+          "url": "https://www.dhrmap.com/news/ai-eats-entry-level-hiring-while-small-recruiting-tools-consolidate-2026-12-07"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Weniger Einstiegsstellen, später fehlt der Nachwuchs",
+      "text": "In einer weltweiten Befragung des Anbieters Vertage geben 19 Prozent der Entscheider großer Unternehmen an, seit der KI-Einführung weniger Berufseinsteiger einzustellen. Gut die Hälfte erwartet in fünf bis zehn Jahren einen KI-bedingten Mangel an Fachkräften. Es handelt sich um eine vom Unternehmen veröffentlichte Studie; für PMOs bedeutet der Trend, dass Junior-Rollen wie Projektassistenz seltener werden.",
+      "tip": "Erfahrene PMs bleiben gefragt, der Nachwuchs wird knapper. Im Kundengespräch lohnt der Hinweis, dass Freelancer Lücken im mittleren und erfahrenen Bereich schließen können.",
+      "sources": [
+        {
+          "label": "DHRMap: Daily Wrap 7 Dec 2026 (Vertage study)",
+          "url": "https://www.dhrmap.com/news/ai-eats-entry-level-hiring-while-small-recruiting-tools-consolidate-2026-12-07"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Weniger Protokoll, mehr Einordnung",
+      "text": "Ein Überblicksartikel von CIO beschreibt, wie KI Business Analysten Routinearbeit abnimmt: Protokolle, Dokumentation, erste Entwürfe von User Stories und einfache Datenabfragen. Die Rolle verschiebt sich hin zu Dateninterpretation, Governance und dem frühen Einordnen von Geschäftszielen. Gleichzeitig müssen BAs KI-Ergebnisse auf Richtigkeit und Verzerrungen prüfen.",
+      "tip": "Fragen Sie BA-Kandidaten, welche Arbeitsschritte sie mit KI erledigen und wie sie die Ergebnisse prüfen. Im Profil zählen Datenkompetenz und Erfahrung mit KI-Anwendungsfällen mehr als reine Dokumentationsarbeit.",
+      "sources": [
+        {
+          "label": "CIO: How AI is changing the business analyst role for the better",
+          "url": "https://www.cio.com/article/4206393/how-ai-is-changing-the-business-analyst-role-for-the-better.html"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Menschen prüfen KI-Vorschläge – dokumentiert wird selten",
+      "text": "Eine Befragung der Chalmers-Universität unter 55 Software-Praktikern zeigt: Gut die Hälfte nutzt KI bereits im Requirements Engineering, meist in Zusammenarbeit mit dem Menschen statt vollautomatisch. 81 Prozent der Nutzer lassen KI-Vorschläge von Menschen freigeben, aber nur 37,5 Prozent bewerten Risiken oder halten fest, welche Anforderungen von der KI stammen. Die Studie ist klein und stammt aus 2025, passt aber zu den steigenden Nachweispflichten.",
+      "tip": "Fragen Sie RE-Kandidaten, wie sie KI-generierte Anforderungen kennzeichnen und nachverfolgen. Saubere Nachvollziehbarkeit ist bei regulierten Kunden ein Verkaufsargument.",
+      "learn": [
+        {
+          "label": "Fraunhofer IESE: KI im Requirements Engineering – der Mensch bleibt wichtigste Instanz",
+          "url": "https://www.iese.fraunhofer.de/blog/ki-im-requirements-engineering-mensch-trotz-genai-wichtigste-instanz/",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "arXiv: AI for Requirements Engineering – Industry Adoption and Practitioner Perspectives",
+          "url": "https://arxiv.org/html/2511.01324v3"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für uns bedeutet",
+    "points": [
+      "KI-Regulierung wird durchgesetzt: Kunden brauchen Projektleute, die AI-Act-Pflichten in Pläne und Anforderungen übersetzen.",
+      "Einstiegsstellen schrumpfen durch KI – erfahrene Freelancer im PM-, BA- und RE-Umfeld gewinnen an Wert.",
+      "Kunden sichern KI-Werkzeuge technisch ab; Consultants sollten Datenregeln kennen und einhalten, statt Sperren zu umgehen."
+    ],
+    "sources": [
+      {
+        "label": "AI Weekly: Anthropic news (EU AI Act probes)",
+        "url": "https://aiweekly.co/ai-news-today/anthropic-news"
+      },
+      {
+        "label": "DHRMap: Daily Wrap 7 Dec 2026",
+        "url": "https://www.dhrmap.com/news/ai-eats-entry-level-hiring-while-small-recruiting-tools-consolidate-2026-12-07"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Claude Enterprise: Datei-Prüfung vor dem Upload (Beta)",
+      "tip": "Für IT-Verantwortliche: Uploads lassen sich über einen eigenen Prüfdienst freigeben oder ablehnen. Nur für Enterprise-Organisationen; Einrichtung durch die IT nötig.",
+      "url": "https://releasebot.io/updates/anthropic"
+    },
+    {
+      "name": "Bundesnetzagentur: KI-Service Desk",
+      "tip": "Kostenlose Anlaufstelle mit Compliance-Kompass, um zu prüfen, welche AI-Act-Pflichten für ein KI-System gelten. Gut als Einstieg vor Kundengesprächen zu KI-Projekten.",
+      "url": "https://www.bundesnetzagentur.de/ki"
+    }
+  ]
+},
+{
   "date": "2026-12-07",
   "headline": "KI-Modelle finden Schwächen in der Internet-Verschlüsselung, das FBI warnt vor automatisierten Angriffen – und Bewerbungen verlieren durch KI an Aussagekraft",
   "intro": "OpenAI und Anthropic bestätigen, dass ihre noch unveröffentlichten Modelle Schwachstellen in verbreiteten Verschlüsselungsverfahren gefunden haben, und ziehen die Umstellung auf neue Verfahren vor. Gleichzeitig zeigen eine FBI-Warnung und neue Forschung, wie KI Angriffe beschleunigt und klassische Bewerbungsunterlagen entwertet.",

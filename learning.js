@@ -131,6 +131,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-08",
+        "title": "EU-Kommission bereitet erste förmliche AI-Act-Verfahren gegen OpenAI und Anthropic vor"
+      },
+      {
         "date": "2026-12-02",
         "title": "EU AI Act: Ab heute gelten neue Verbote und Kennzeichnungspflichten für ältere KI-Systeme"
       },
@@ -208,6 +212,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-08",
+        "title": "Claude Enterprise: Firmen können Datei-Uploads vor der Speicherung prüfen lassen"
+      },
       {
         "date": "2026-12-04",
         "title": "Claude erstmals im eigenen Rechenzentrum: AWS bringt Anthropic-Modelle „on premises“"
@@ -639,6 +647,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-08",
+        "title": "Projektmanagement: Weniger Einstiegsstellen, später fehlt der Nachwuchs"
+      },
+      {
         "date": "2026-12-07",
         "title": "Projektmanagement: KI-Ausgaben am Wert der Aufgabe ausrichten"
       },
@@ -777,6 +789,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-08",
+        "title": "Business Analyse: Weniger Protokoll, mehr Einordnung"
+      },
+      {
         "date": "2026-12-04",
         "title": "Business Analyse: Geprüfte Abfragen statt geratener Zahlen"
       },
@@ -892,6 +908,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-08",
+        "title": "Requirements Engineering: Menschen prüfen KI-Vorschläge – dokumentiert wird selten"
+      },
       {
         "date": "2026-12-07",
         "title": "Requirements Engineering: Modelle weichen still von Vorgaben ab"
