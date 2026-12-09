@@ -131,6 +131,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-09",
+        "title": "Microsoft: Angepasste KI-Agenten lösen HR-Aufgaben deutlich zuverlässiger"
+      },
+      {
         "date": "2026-12-08",
         "title": "EU-Kommission bereitet erste förmliche AI-Act-Verfahren gegen OpenAI und Anthropic vor"
       },
@@ -212,6 +216,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-09",
+        "title": "OpenAI bringt Agenten „Dots“ nach Europa und in den Plus-Tarif"
+      },
       {
         "date": "2026-12-08",
         "title": "Claude Enterprise: Firmen können Datei-Uploads vor der Speicherung prüfen lassen"
@@ -363,6 +371,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-09",
+        "title": "SAP-Umfrage: KI hat fast jeden Job verändert – oft ohne Anleitung"
+      },
       {
         "date": "2026-12-03",
         "title": "Bitkom-Umfrage: KI im Büro ist geplant, aber selten im Einsatz – Agenten praktisch gar nicht"
@@ -647,6 +659,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-09",
+        "title": "Projektmanagement: KI-Nutzung fast verdoppelt – Schulung bleibt die größte Hürde"
+      },
+      {
         "date": "2026-12-08",
         "title": "Projektmanagement: Weniger Einstiegsstellen, später fehlt der Nachwuchs"
       },
@@ -789,6 +805,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-09",
+        "title": "Business Analyse: KI als Entscheidungspartner – mit Governance"
+      },
+      {
         "date": "2026-12-08",
         "title": "Business Analyse: Weniger Protokoll, mehr Einordnung"
       },
@@ -908,6 +928,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-09",
+        "title": "Requirements Engineering: Bitkom sieht KI als Assistenz, nicht als Ersatz"
+      },
       {
         "date": "2026-12-08",
         "title": "Requirements Engineering: Menschen prüfen KI-Vorschläge – dokumentiert wird selten"

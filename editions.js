@@ -2,6 +2,180 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-09",
+  "headline": "KI verändert Jobs oft ohne Anleitung, OpenAI verfehlt sein Umsatzziel – und Microsoft trainiert Agenten für Personalarbeit",
+  "intro": "Eine SAP-Umfrage zeigt, dass KI die Arbeit vieler Beschäftigter bereits verändert hat, oft ohne Begleitung durch Führungskräfte. Gleichzeitig bleibt OpenAI laut einem Zeitungsbericht hinter den eigenen Umsatzerwartungen zurück, während Microsoft und OpenAI neue Agenten für Personal- und Alltagsaufgaben vorstellen.",
+  "news": [
+    {
+      "title": "SAP-Umfrage: KI hat fast jeden Job verändert – oft ohne Anleitung",
+      "summary": "Das Future-of-Work-Forschungslabor von SAP hat 4.016 Beschäftigte und Führungskräfte weltweit befragt. 88 Prozent sagen, KI habe ihre Arbeit bereits verändert, bei rund der Hälfte davon geschah das ohne nennenswerte Anleitung durch Vorgesetzte. 72 Prozent der befragten Top-Führungskräfte meinen, viele angebliche KI-Transformationen automatisierten nur bestehende Aufgaben schneller. Die Studie erschien am 3. Dezember.",
+      "forUs": "Unternehmen brauchen Menschen, die den KI-Einsatz strukturiert begleiten – ein Argument für PMs und Change-erfahrene BAs mit KI-Projektpraxis. Intern lohnt es sich, Regeln und Schulungen für den eigenen KI-Einsatz nicht dem Zufall zu überlassen.",
+      "learn": [
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk mit Compliance-Kompass",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Weekly: SAP survey of 4,016 workers finds 88% say AI already changed their job",
+          "url": "https://aiweekly.co/alerts/sap-survey-of-4016-workers-finds-88-say-ai-already-changed-their-job-half"
+        },
+        {
+          "label": "Fortune: SAP research on AI push without clear guidance",
+          "url": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/"
+        }
+      ]
+    },
+    {
+      "title": "Bericht: OpenAI bleibt deutlich hinter dem eigenen Umsatzziel zurück",
+      "summary": "Laut einem Bericht des Wall Street Journal lag der hochgerechnete Jahresumsatz von OpenAI zuletzt bei rund 50 Milliarden Dollar – fast 20 Prozent unter dem internen Ziel für das vierte Quartal. Die Aktien von Chipherstellern wie Nvidia, AMD und Broadcom gaben daraufhin am 4. Dezember um rund 8 Prozent nach. OpenAI selbst hat die Zahlen nicht offiziell bestätigt.",
+      "forUs": "Die KI-Anbieter stehen unter Druck, Firmenkunden zu gewinnen – Preise, Tarife und Produktpakete dürften sich weiter häufig ändern. Kunden achten deshalb stärker auf Kosten-Nutzen-Nachweise, was Erfahrung mit KI-Business-Cases bei PMs und BAs wertvoller macht.",
+      "sources": [
+        {
+          "label": "CNBC: OpenAI revenue target (WSJ report)",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        },
+        {
+          "label": "Anicca: This Week in AI in Marketing & Management (7 Dec 2026)",
+          "url": "https://anicca.co.uk/blog/2026-12-07-ai-in-marketing-management/"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft: Angepasste KI-Agenten lösen HR-Aufgaben deutlich zuverlässiger",
+      "summary": "Microsoft beschreibt in seinem internen Praxisblog, wie es KI-Agenten für komplexe Personalaufgaben gezielt nachjustiert hat. Mit dem Verfahren „Frontier Tuning“ stieg die Erfolgsquote bei HR-Aufgaben im A/B-Test von 13 auf 87 Prozent. Die Zahlen stammen von Microsoft selbst und beziehen sich auf die eigene Personalabteilung.",
+      "forUs": "Agenten im Personalbereich werden praxistauglicher – auch bei Kunden und in Recruiting-Software. Wo solche Systeme Bewerbende bewerten oder auswählen, gelten nach dem EU AI Act besonders strenge Regeln.",
+      "learn": [
+        {
+          "label": "EU AI Act Service Desk: Hochrisiko-KI im Bereich Beschäftigung (mit Beispielen)",
+          "url": "https://ai-act-service-desk.ec.europa.eu/de/node/464",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Microsoft Inside Track: Tuning AI agents for complex HR work at Microsoft",
+          "url": "https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/"
+        },
+        {
+          "label": "Anicca: This Week in AI in Marketing & Management (7 Dec 2026)",
+          "url": "https://anicca.co.uk/blog/2026-12-07-ai-in-marketing-management/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI bringt Agenten „Dots“ nach Europa und in den Plus-Tarif",
+      "summary": "OpenAI hat seinen Agenten Dots am 2. Dezember für ChatGPT-Plus-Abos (20 Dollar im Monat) freigegeben und zugleich in Großbritannien, dem Europäischen Wirtschaftsraum und der Schweiz gestartet. Dots ist auf Einkaufs- und Alltagsaufgaben ausgerichtet; in Großbritannien kann er laut Berichten keine Käufe abschließen. Händler wie John Lewis, Tesco und M&S arbeiten dort bereits mit dem Dienst.",
+      "forUs": "Agenten, die eigenständig im Netz handeln, kommen im Alltag der Beschäftigten an – damit wächst das Risiko, dass Firmendaten in private Werkzeuge wandern. Für Firmenkonten und Kundendaten gilt weiterhin: nur freigegebene Tools nutzen.",
+      "learn": [
+        {
+          "label": "BSI: Management-Blitzlicht Generative KI (Risiken und Maßnahmen kompakt)",
+          "url": "https://allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Management_Blitzlicht/Management_Blitzlicht_Generative-KI.pdf",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch: OpenAI rolls out Dots agent to ChatGPT Plus",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+        },
+        {
+          "label": "Anicca: This Week in AI in Marketing & Management (7 Dec 2026)",
+          "url": "https://anicca.co.uk/blog/2026-12-07-ai-in-marketing-management/"
+        }
+      ]
+    },
+    {
+      "title": "Hays-Umfrage: Britische Arbeitgeber investieren lieber in KI als in Festanstellungen",
+      "summary": "Laut einem Arbeitsmarkt-Leitfaden des Personaldienstleisters Hays planen 48 Prozent der befragten Arbeitgeber in Großbritannien Investitionen in KI, aber nur 24 Prozent zusätzliche Festanstellungen. Gleichzeitig berichten 86 Prozent von Fachkräftemangel. Die Zahlen beziehen sich auf den britischen Markt.",
+      "forUs": "Wenn Unternehmen Festanstellungen zurückhalten, aber Fachkräfte fehlen, steigt oft die Nachfrage nach flexiblen Projektkräften. Für die DACH-Region ist das ein Signal, kein Beleg – trotzdem ein gutes Gesprächsthema mit Kunden.",
+      "sources": [
+        {
+          "label": "People Management: Employers prioritise AI investment over workforce expansion",
+          "url": "https://www.peoplemanagement.co.uk/article/1976458/employers-prioritise-ai-investment-workforce-expansion-despite-skills-shortages-report-finds"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: KI-Nutzung fast verdoppelt – Schulung bleibt die größte Hürde",
+      "text": "Eine Umfrage des britischen Projektmanagement-Verbands APM unter 1.000 Projektfachleuten (September 2025, also schon etwas älter) zeigt: 70 Prozent der Organisationen setzen KI ein, 2023 waren es 36 Prozent. Genutzt wird sie vor allem für Terminplanung, Ressourcenplanung und Risikoanalyse. Als größte Hürden nennen die Befragten fehlendes Fachwissen (49 Prozent) sowie Sicherheit und Datenschutz (44 Prozent).",
+      "tip": "Im Gespräch mit PM-Kandidaten konkret nach KI-Einsatz in Planung, Ressourcen und Risiko fragen – und danach, wie sie Datenschutzfragen im Projekt gelöst haben. Das unterscheidet Praxis von Schlagworten.",
+      "learn": [
+        {
+          "label": "PMI: Bericht zur Einführung generativer KI im Projektmanagement",
+          "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/learning/thought-leadership/pmi-genai-journey-report.pdf",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "APM: AI use in project management nearly doubles in just two years",
+          "url": "https://www.apm.org.uk/news/ai-use-in-project-management-nearly-doubles-in-just-two-years-apm-survey-finds/"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: KI als Entscheidungspartner – mit Governance",
+      "text": "Der Berufsverband IIBA nennt in seinem Trendausblick für 2026 KI als „strategischen Entscheidungspartner“ an erster Stelle: Analysten sollen prüfen, ob KI-Empfehlungen den Geschäftszielen dienen und wann man ihnen nicht folgen sollte. Dazu kommen Governance und Ethik, etwa Fairness, Datenschutz und Nachvollziehbarkeit als Teil der Anforderungen. Der Beitrag ist eine Einschätzung des Verbands, keine Studie.",
+      "tip": "In BA-Profilen hervorheben, wer KI-Risikoprüfungen, Datenqualitätsfragen oder Governance-Anforderungen schon im Projekt verantwortet hat. Kunden fragen zunehmend nach genau dieser Brückenfunktion.",
+      "sources": [
+        {
+          "label": "IIBA: Top 6 business analysis trends to monitor in 2026",
+          "url": "https://www.iiba.org/business-analysis-blogs/top-6-business-analysis-trends-to-monitor-in-2026/"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Bitkom sieht KI als Assistenz, nicht als Ersatz",
+      "text": "Ein Bitkom-Arbeitskreis hat Erfahrungen zu KI im Requirements Engineering zusammengefasst: KI hilft vor allem beim Formulieren einzelner Anforderungen, Verantwortung für Relevanz, Konsistenz und Priorisierung bleibt beim Menschen. In einem SAP-Projekt schrumpfte eine Anforderungsphase mit KI-Werkzeugen von etwa zwei Wochen auf zwei Tage – allerdings nur, weil die Ziele des Kunden bereits klar waren. Wie groß der messbare Nutzen insgesamt ist, gilt dem Papier zufolge noch als offen.",
+      "tip": "RE-Kandidaten fragen, wie sie KI-Entwürfe prüfen und wann sie bewusst ohne KI arbeiten. Kunden, die schnelle Ergebnisse durch KI erwarten, sollten wissen: Der Zeitgewinn setzt geklärte Ziele voraus.",
+      "sources": [
+        {
+          "label": "Bitkom: KI trifft Requirements Engineering – Assistenz, nicht Ersatz (PDF)",
+          "url": "https://www.bitkom.org/sites/main/files/2026-07/bitkom-onepager-ki-trifft-requirements-engineering-assistenz-nicht-ersatz.pdf"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für uns bedeutet",
+    "points": [
+      "Unternehmen führen KI oft ungesteuert ein – gefragt sind Freelancer, die Einführung, Change und Nutzenmessung strukturiert begleiten.",
+      "Kostendruck bei den KI-Anbietern heißt: Tarife und Lizenzmodelle bleiben in Bewegung, Kunden verlangen belastbare Business Cases.",
+      "KI-Agenten im HR-Bereich werden besser – wer sie im Recruiting einsetzt, muss AI-Act-Pflichten und Datenschutz im Blick behalten."
+    ],
+    "sources": [
+      {
+        "label": "AI Weekly: SAP survey",
+        "url": "https://aiweekly.co/alerts/sap-survey-of-4016-workers-finds-88-say-ai-already-changed-their-job-half"
+      },
+      {
+        "label": "Microsoft Inside Track: Tuning AI agents for HR work",
+        "url": "https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Cohere Transcribe 2 (quelloffene Spracherkennung)",
+      "tip": "Neues offenes Modell für Transkription in 14 Sprachen unter Apache-2.0-Lizenz; lässt sich auch im eigenen Rechenzentrum betreiben – interessant für Gesprächsnotizen, ohne Audio an Cloud-Dienste zu schicken. Einrichtung braucht IT-Unterstützung.",
+      "url": "https://cohere.com/blog/transcribe-2"
+    },
+    {
+      "name": "OpenAI Dots (ChatGPT Plus)",
+      "tip": "Zum Ausprobieren privat für Einkaufs- und Alltagsaufgaben; nicht mit Firmenkonten, Kundendaten oder Zahlungsdaten des Unternehmens verwenden.",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    }
+  ]
+},
+{
   "date": "2026-12-08",
   "headline": "Brüssel bereitet erste KI-Act-Verfahren vor, kaum jemand zahlt privat für KI – und Claude-Firmenkunden können Uploads vorab prüfen lassen",
   "intro": "Die EU-Kommission steht laut einem Bloomberg-Bericht vor ihren ersten förmlichen Verfahren nach dem AI Act gegen große KI-Anbieter. Daneben zeigen neue Studien, wie wenig Privatleute für KI bezahlen und wie Unternehmen ihre Einstiegsstellen wegen KI zurückfahren.",
