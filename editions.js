@@ -2,6 +2,164 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-10",
+  "headline": "Google schickt Mini-Agenten in Gmail und Co., Metas Agent startet in der EU – und ein neues Modell punktet im Test, halluziniert aber öfter",
+  "intro": "Persönliche KI-Agenten, die Aufgaben im Hintergrund erledigen, kommen jetzt auch in Europa und in Firmenkonten an. Gleichzeitig zeigt ein Modell-Update von Meta, dass bessere Testergebnisse nicht automatisch verlässlichere Antworten bedeuten.",
+  "news": [
+    {
+      "title": "Google stellt „Minis“ vor: Kleine KI-Agenten mit eigenem Firmenkonto",
+      "summary": "Google hat am 9. Dezember sogenannte Minis vorgestellt – kleine KI-Assistenten in Gemini, die wiederkehrende Aufgaben dauerhaft im Hintergrund erledigen sollen. Sie starten als Vorschau für Privatnutzer und Firmenkunden und werden über etwa zehn Tage schrittweise freigeschaltet. In Unternehmen bekommt jeder Mini eine eigene E-Mail-Adresse und ein eigenes Google-Workspace-Konto; Administratoren legen fest, auf welche Daten er zugreifen darf. Laut Google fragen die Agenten vor heiklen Aktionen einen Menschen um Erlaubnis und sind sichtbar als Agent gekennzeichnet.",
+      "forUs": "KI-Agenten werden in Firmen zu „Kollegen mit Konto“ – das schafft Bedarf an Leuten, die Rechte, Freigaben und Abläufe dafür sauber planen, etwa PMs und BAs mit Erfahrung in Workspace- oder Microsoft-365-Einführungen. Intern gilt: Solche Agenten erst nutzen, wenn klar ist, auf welche Kandidaten- und Kundendaten sie zugreifen dürfen.",
+      "learn": [
+        {
+          "label": "OWASP: Top 10 Risiken für agentische KI-Anwendungen (Rechte, Identitäten, Werkzeuge)",
+          "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Gizmodo: Google unveils Minis",
+          "url": "https://gizmodo.com/google-unveils-minis-its-response-to-muse-dots-and-grok-bot-2000850998"
+        }
+      ]
+    },
+    {
+      "title": "Metas persönlicher KI-Agent „Muse“ ist jetzt in der EU verfügbar",
+      "summary": "Meta hat seinen KI-Agenten Muse am 7. Dezember für Erwachsene in der EU freigeschaltet, nach dem US-Start im September. Muse soll im Auftrag der Nutzer Reisen buchen, E-Mails bearbeiten, Formulare ausfüllen oder Erstattungen nachverfolgen und läuft in einer eigenen App, im Web und in WhatsApp. Die Grundnutzung ist kostenlos, für mehr Nutzung gibt es Abos. Angaben zum Umgang mit Daten machte der Bericht über die Einführung kaum.",
+      "forUs": "Agenten wie Muse, OpenAIs Dots oder Googles Minis landen jetzt auf privaten Handys – und damit schnell auch in der Arbeit von Kollegen und Consultants. Wer Bewerberdaten oder Kundenunterlagen verarbeitet, sollte solche privaten Agenten dafür nicht nutzen, solange es keine Freigabe gibt.",
+      "learn": [
+        {
+          "label": "BSI: Generative KI – Risiken und Maßnahmen kompakt für Führungskräfte",
+          "url": "https://allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Management_Blitzlicht/Management_Blitzlicht_Generative-KI.pdf",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "9to5Mac: Meta's Muse AI agent expands to the EU",
+          "url": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/"
+        }
+      ]
+    },
+    {
+      "title": "Metas Modell-Update: Besser im Test, aber mehr erfundene Antworten",
+      "summary": "Meta hat sein Sprachmodell Muse Ember auf Version 1.1 aktualisiert. Im Intelligenz-Index des unabhängigen Testanbieters Artificial Analysis erreicht es fünf Punkte mehr als der Vorgänger, bei deutlich geringeren Kosten pro Aufgabe. Gleichzeitig stieg die Rate erfundener Antworten in einem Wissenstest von rund 17 auf rund 24 Prozent. Das zeigt: Ein besserer Gesamtwert in Vergleichstests sagt wenig darüber, wie verlässlich ein Modell bei Fakten ist.",
+      "forUs": "Wenn Kunden oder Anbieter mit Testergebnissen werben, lohnt die Nachfrage, wie oft das Modell Fakten erfindet. Für Profile, Angebote und Kandidatenzusammenfassungen gilt weiter: KI-Texte vor dem Versand gegenlesen.",
+      "learn": [
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk mit Infos zu KI-Kompetenz und KI-Verordnung",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Neuron: Everything that happened in AI (9 Dec 2026)",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+        },
+        {
+          "label": "Artificial Analysis: Muse Ember 1.1",
+          "url": "https://artificialanalysis.ai/articles/muse-ember-1-1"
+        }
+      ]
+    },
+    {
+      "title": "Google „Nano Banana 3“: Bilder mit Ebenen und änderbarem Text",
+      "summary": "Google DeepMind hat das Bildmodell Nano Banana 3 veröffentlicht. Es zerlegt Bilder in bearbeitbare Ebenen, sodass sich etwa eine Überschrift korrigieren lässt, ohne das ganze Bild neu zu erzeugen. Das Modell ist unter anderem in Gemini, der Google-Suche und Google Workspace verfügbar. Zudem lassen sich in Gemini Notebook jetzt Notizen als illustrierte Comics aufbereiten.",
+      "forUs": "Für Stellenanzeigen, Social-Media-Beiträge und Präsentationen wird KI-Grafik alltagstauglicher, weil Texte im Bild nachträglich korrigierbar sind. Bei Bildern mit echten Personen oder Kundenlogos bleibt Vorsicht geboten – Kennzeichnungspflichten und Markenrechte beachten.",
+      "sources": [
+        {
+          "label": "The Neuron: Everything that happened in AI (9 Dec 2026)",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Schnellere Werkzeuge verschieben den Engpass",
+      "text": "In einer randomisierten Studie bekamen 400 Sozialwissenschaftler zwei Monate lang kostenlosen Zugang zum KI-Programmierwerkzeug Claude Code, 560 bildeten die Vergleichsgruppe. Nach sechs Monaten hatte die KI-Gruppe 14 Prozent mehr Projekte begonnen, aber nicht messbar mehr Arbeiten fertiggestellt; als größere Hürden nannten die Teilnehmenden Datenzugang und Schreiben. Für Projektarbeit heißt das: KI beschleunigt einzelne Schritte, der Engpass wandert an eine andere Stelle im Ablauf.",
+      "tip": "Kandidaten fragen, wie sie nach einer KI-Einführung gemessen haben, ob Ergebnisse tatsächlich schneller fertig wurden – und wo danach der neue Engpass lag. Diese Erfahrung ist im Profil mehr wert als die bloße Tool-Liste.",
+      "sources": [
+        {
+          "label": "The Neuron: Everything that happened in AI (9 Dec 2026)",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Weniger Stellen, aber andere Anforderungen",
+      "text": "Ein Gastbeitrag eines luxemburgischen Beratungsunternehmens beschreibt, dass dort gemeldete IT-Stellen zwischen 2022 und 2024 um gut ein Drittel zurückgingen – nach Einschätzung der Autoren eher ein Wandel der Anforderungen als ein Einbruch der Nachfrage. Generative KI übernehme Dokumentieren und Prüfen von Anforderungen zunehmend, Analysten könnten sich stärker auf echte Geschäftsbedürfnisse und widersprüchliche Ziele konzentrieren. Es handelt sich um einen Meinungsbeitrag mit Eigenwerbung, nicht um eine unabhängige Studie.",
+      "tip": "In BA-Profilen konkrete Beispiele hervorheben, in denen Konflikte zwischen Fachbereichen gelöst oder Geschäftsziele geschärft wurden – reine Dokumentationsarbeit verliert an Gewicht.",
+      "learn": [
+        {
+          "label": "IIBA: Global State of Business Analysis Report 2026",
+          "url": "https://www.iiba.org/business-analysis-blogs/insight-enables-confidence-the-2026-global-state-of-business-analysis-report/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Paperjam (sponsored): BA and FA – a profession set to regain its central role",
+          "url": "https://en.paperjam.lu/article/ba-and-fa-a-profession-set-to-regain-its-central-role/"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Anforderungen an Agenten heißen jetzt Rechte und Freigaben",
+      "text": "Mit Googles Minis bekommen KI-Agenten in Firmen eigene Konten, sichtbare Kennzeichnung und von Administratoren festgelegte Datenzugriffe; vor heiklen Aktionen soll ein Mensch zustimmen. Das ist eine Produktankündigung, keine Studie – sie zeigt aber, welche Fragen beim Einführen von Agenten geklärt werden müssen: Was darf der Agent lesen, was ändern, und wann braucht er eine Freigabe? Genau diese Regeln müssen jemand erheben und präzise festhalten.",
+      "tip": "RE-Kandidaten fragen, ob sie schon Berechtigungs- oder Freigabekonzepte spezifiziert haben, zum Beispiel für Workflows oder Rollen in Jira, SAP oder Microsoft 365. Diese Erfahrung lässt sich direkt auf KI-Agenten übertragen.",
+      "learn": [
+        {
+          "label": "OWASP: Top 10 Risiken für agentische KI-Anwendungen (Rechte, Identitäten, Werkzeuge)",
+          "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Gizmodo: Google unveils Minis",
+          "url": "https://gizmodo.com/google-unveils-minis-its-response-to-muse-dots-and-grok-bot-2000850998"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für Personaldienstleister, Consultants und Kunden bedeutet",
+    "points": [
+      "Persönliche KI-Agenten von Google, Meta und OpenAI kommen gleichzeitig auf private Geräte und in Firmenkonten – klare interne Regeln, welche Daten dort hinein dürfen, werden dringender.",
+      "Kunden, die Agenten einführen, brauchen Leute für Rechtekonzepte, Freigabeprozesse und Wirkungsmessung – gute Argumente für PM-, BA- und RE-Profile mit Einführungserfahrung.",
+      "Bessere Testwerte heißen nicht weniger Fehler: Wer mit KI Profile oder Angebote erstellt, muss Fakten weiterhin selbst prüfen."
+    ],
+    "sources": [
+      {
+        "label": "Gizmodo: Google unveils Minis",
+        "url": "https://gizmodo.com/google-unveils-minis-its-response-to-muse-dots-and-grok-bot-2000850998"
+      },
+      {
+        "label": "The Neuron: Everything that happened in AI (9 Dec 2026)",
+        "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Nano Banana 3 (in Gemini)",
+      "tip": "Grafiken für Stellenanzeigen oder Folien erzeugen und einzelne Ebenen wie Überschriften gezielt nachbessern. Keine Kandidatenfotos oder vertraulichen Kundenunterlagen hochladen.",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+    },
+    {
+      "name": "Canva Cora",
+      "tip": "Neuer KI-Agent in Canva, der ganze Präsentationen oder Social-Media-Beiträge als bearbeitbare Entwürfe baut und dabei Markenvorgaben nutzen kann; laut Bericht für Free- und Pro-Nutzer weltweit. Vor dem Einsatz mit Firmendaten klären, ob das Konto für Unternehmensdaten freigegeben ist.",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+    }
+  ]
+},
+{
   "date": "2026-12-09",
   "headline": "KI verändert Jobs oft ohne Anleitung, OpenAI verfehlt sein Umsatzziel – und Microsoft trainiert Agenten für Personalarbeit",
   "intro": "Eine SAP-Umfrage zeigt, dass KI die Arbeit vieler Beschäftigter bereits verändert hat, oft ohne Begleitung durch Führungskräfte. Gleichzeitig bleibt OpenAI laut einem Zeitungsbericht hinter den eigenen Umsatzerwartungen zurück, während Microsoft und OpenAI neue Agenten für Personal- und Alltagsaufgaben vorstellen.",

@@ -1,6 +1,6 @@
 // KI-Briefing – Grundwissen (fester Tab). Wird nur bei Bedarf von Hand aktualisiert.
 window.KI_BRIEFING_BASICS = {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "rules": [
     {"title": "KI macht Fehler – immer prüfen", "text": "KI-Antworten klingen überzeugend, können aber falsch oder erfunden sein. Zahlen, Namen, Fakten und Quellen vor der Weitergabe immer kontrollieren."},
     {"title": "Keine Kunden- oder Personendaten in fremde Tools", "text": "Kundennamen, Lebensläufe, Kontaktdaten oder Vertragsdetails nur in Tools eingeben, die intern freigegeben sind. Im Zweifel vorher anonymisieren."},
@@ -147,6 +147,7 @@ window.KI_BRIEFING_BASICS = {
     }
   ],
   "glossary": [
+    {"term":"Benchmark (Vergleichstest)","def":"Ein standardisierter Test, mit dem KI-Modelle verglichen werden, etwa bei Wissensfragen oder Programmieraufgaben. Ein guter Wert zeigt nur, wie gut ein Modell in genau diesem Test abschneidet – nicht, wie verlässlich es im eigenen Arbeitsalltag ist.","added":"2026-12-10"},
     {"term":"Spracherkennung (Speech-to-Text)","def":"Software, die gesprochene Sprache automatisch in geschriebenen Text umwandelt, etwa für Gesprächsprotokolle. Die Qualität hängt von Sprache, Akzent und Tonqualität ab; das Ergebnis sollte man stichprobenartig prüfen.","added":"2026-12-09"},
     {"term":"Post-Quanten-Kryptografie","def":"Verschlüsselungsverfahren, die auch gegen künftige Quantencomputer sicher sein sollen. Behörden und Unternehmen stellen ihre Systeme schrittweise darauf um.","added":"2026-12-07"},
 {
