@@ -216,7 +216,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-10","title":"Metas persönlicher KI-Agent „Muse“ ist jetzt in der EU verfügbar"},
+      {
+        "date": "2026-12-11",
+        "title": "Claude „Explore“: Selbstgebaute KI-Werkzeuge im Unternehmen teilen"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Metas persönlicher KI-Agent „Muse“ ist jetzt in der EU verfügbar"
+      },
       {
         "date": "2026-12-09",
         "title": "OpenAI bringt Agenten „Dots“ nach Europa und in den Plus-Tarif"
@@ -372,7 +379,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-10","title":"Metas Modell-Update: Besser im Test, aber mehr erfundene Antworten"},
+      {
+        "date": "2026-12-10",
+        "title": "Metas Modell-Update: Besser im Test, aber mehr erfundene Antworten"
+      },
       {
         "date": "2026-12-09",
         "title": "SAP-Umfrage: KI hat fast jeden Job verändert – oft ohne Anleitung"
@@ -442,8 +452,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-10","title":"Requirements Engineering: Anforderungen an Agenten heißen jetzt Rechte und Freigaben"},
-      {"date":"2026-12-10","title":"Google stellt „Minis“ vor: Kleine KI-Agenten mit eigenem Firmenkonto"},
+      {
+        "date": "2026-12-10",
+        "title": "Requirements Engineering: Anforderungen an Agenten heißen jetzt Rechte und Freigaben"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Google stellt „Minis“ vor: Kleine KI-Agenten mit eigenem Firmenkonto"
+      },
       {
         "date": "2026-12-07",
         "title": "FBI: Angreifer automatisieren Cyberangriffe mit KI-Agenten"
@@ -601,6 +617,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-11",
+        "title": "Business Analyse: Eine Analystin, fünf Rovo-Agenten"
+      },
+      {
         "date": "2026-12-03",
         "title": "Atlassian: Ab heute wird KI in Jira und Confluence nach Verbrauch abgerechnet"
       },
@@ -662,7 +682,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-10","title":"Projektmanagement: Schnellere Werkzeuge verschieben den Engpass"},
+      {
+        "date": "2026-12-11",
+        "title": "Projektmanagement: Vier Teams aus je vier KI-Agenten arbeiten parallel"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Projektmanagement: Schnellere Werkzeuge verschieben den Engpass"
+      },
       {
         "date": "2026-12-09",
         "title": "Projektmanagement: KI-Nutzung fast verdoppelt – Schulung bleibt die größte Hürde"
@@ -809,7 +836,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-10","title":"Business Analyse: Weniger Stellen, aber andere Anforderungen"},
+      {
+        "date": "2026-12-10",
+        "title": "Business Analyse: Weniger Stellen, aber andere Anforderungen"
+      },
       {
         "date": "2026-12-09",
         "title": "Business Analyse: KI als Entscheidungspartner – mit Governance"
@@ -934,6 +964,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-11",
+        "title": "Requirements Engineering: Was soll sich ein Agent merken? Jetzt messbar"
+      },
       {
         "date": "2026-12-09",
         "title": "Requirements Engineering: Bitkom sieht KI als Assistenz, nicht als Ersatz"

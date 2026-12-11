@@ -3,6 +3,109 @@
 window.KI_BRIEFING_RECAPS = [
 {
   "type": "week",
+  "id": "2026-W50",
+  "label": "KW 50 · 7.–11. Dezember 2026",
+  "headline": "Die Woche der persönlichen KI-Agenten – und der Fragen, wem man ihnen trauen kann",
+  "summary": "Google, Meta und OpenAI brachten fast gleichzeitig persönliche KI-Agenten auf Handys und in Firmenkonten, auch in Europa. Zugleich zeigten Sicherheitsforscher, Behörden und Studien die Kehrseite: KI findet Schwächen in Verschlüsselung, beschleunigt Angriffe und macht Bewerbungen weniger aussagekräftig. Brüssel bereitet erste Verfahren nach dem AI Act vor und stuft AWS und Azure als Torwächter ein.",
+  "top": [
+    {
+      "title": "Persönliche Agenten kommen in Europa und in Firmen an",
+      "text": "Meta schaltete seinen Agenten Muse für die EU frei, OpenAI brachte Dots nach Europa, und Google startete Minis mit eigenem Workspace-Konto pro Agent. Damit werden Agenten zu „Kollegen mit Konto“ – und Rechte- und Freigabekonzepte zur Pflichtaufgabe.",
+      "sources": [
+        {
+          "label": "Gizmodo: Google unveils Minis",
+          "url": "https://gizmodo.com/google-unveils-minis-its-response-to-muse-dots-and-grok-bot-2000850998"
+        },
+        {
+          "label": "9to5Mac: Meta's Muse AI agent expands to the EU",
+          "url": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/"
+        }
+      ]
+    },
+    {
+      "title": "KI als Werkzeug für Angreifer und Verteidiger",
+      "text": "Modelle von OpenAI und Anthropic fanden Schwächen in verbreiteten Verschlüsselungsverfahren, das FBI warnte vor Angriffen, die mit KI-Agenten automatisiert werden. Sicherheitswissen wird damit auch für Nicht-Techniker wichtiger.",
+      "sources": [
+        {
+          "label": "The Verge: OpenAI and Anthropic find weaknesses in internet cryptography",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "label": "Malwarebytes: Criminals are using AI agents to speed up cyberattacks",
+          "url": "https://www.malwarebytes.com/blog/ai/2026/11/criminals-are-using-artex-ai-agents-to-speed-up-cyberattacks"
+        }
+      ]
+    },
+    {
+      "title": "Bewerbungen verlieren an Aussagekraft",
+      "text": "Eine MIT-Studie zeigt, dass KI-polierte Bewerbungen Unterschiede zwischen Kandidaten verwischen, vor allem bei Berufseinsteigern. Selbst ein Anbieter von KI-Detektoren warnt davor, solchen Werkzeugen blind zu vertrauen – Gespräch und Referenzen gewinnen an Gewicht.",
+      "sources": [
+        {
+          "label": "Recrutainment Blog: Signalverlust und Adversarial Hiring",
+          "url": "https://blog.recrutainment.de/2026/12/05/signalverlust-und-adversarial-hiring-beendet-ki-normale-online-job-bewerbungen/"
+        },
+        {
+          "label": "TechCrunch: Pangram CEO on AI detector limits",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        }
+      ]
+    },
+    {
+      "title": "KI verändert Jobs – oft ohne Anleitung",
+      "text": "Laut SAP-Umfrage sagen 88 Prozent der Beschäftigten, KI habe ihre Arbeit verändert, bei rund der Hälfte ohne nennenswerte Begleitung durch Vorgesetzte. Microsoft zeigte parallel, dass angepasste Agenten HR-Aufgaben deutlich zuverlässiger lösen als Standard-Assistenten.",
+      "sources": [
+        {
+          "label": "Fortune: SAP research on AI push without clear guidance",
+          "url": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/"
+        },
+        {
+          "label": "Microsoft Inside Track: Tuning AI agents for complex HR work",
+          "url": "https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/"
+        }
+      ]
+    },
+    {
+      "title": "Regulierung: AI-Act-Verfahren und Cloud-Torwächter",
+      "text": "Die EU-Kommission bereitet laut Bericht erste förmliche Verfahren nach dem AI Act gegen große Modellanbieter vor. Zudem stufte sie AWS und Microsoft Azure als Torwächter nach dem Digital Markets Act ein, mit Umsetzungsfrist bis etwa Juni 2027.",
+      "sources": [
+        {
+          "label": "AI Weekly: Anthropic news",
+          "url": "https://aiweekly.co/ai-news-today/anthropic-news"
+        },
+        {
+          "label": "European Commission: DMA cloud designation",
+          "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+        }
+      ]
+    },
+    {
+      "title": "KI-Einführung wird zum eigenen Geschäft",
+      "text": "Mit Punctua startete ein Dienstleister, der feste Ingenieurteams beim Kunden einsetzt, um Claude in Prozesse einzubauen; Anthropic macht zudem selbstgebaute Mini-Apps im Unternehmen über Explore teilbar. Die Umsetzung von KI im Betrieb wird zur gefragten Leistung.",
+      "sources": [
+        {
+          "label": "Unite.AI: Punctua launches",
+          "url": "https://www.unite.ai/punctua-launches-with-lightspeed-led-funding-to-deploy-claude/"
+        },
+        {
+          "label": "Claude Changelog: Explore is now in beta",
+          "url": "https://claude.com/changelog/explore-is-now-in-beta"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "Agenten bekommen eigene Konten und Rechte – Identität, Freigaben und Kontrolle werden zur Kernfrage jeder Einführung.",
+    "Bessere Testwerte heißen nicht mehr Verlässlichkeit: Neue Modelle punkten in Vergleichstests, erfinden aber teils häufiger Fakten.",
+    "Die Rollen von PM, BA und RE verschieben sich vom Dokumentieren zum Steuern, Prüfen und Messen von KI-Arbeit."
+  ],
+  "forUs": [
+    "Interne Regeln, welche Bewerber- und Kundendaten in private oder geteilte KI-Agenten dürfen, sind jetzt dringend.",
+    "Identitäts- und Qualitätsprüfung von Kandidaten bleibt Handarbeit: Gespräch, Referenzen und Nachweise statt Vertrauen in Lebenslauf oder Detektor.",
+    "Freelancer mit Erfahrung in KI-Einführungen, Rechtekonzepten und Wirkungsmessung sind gut zu platzieren – bei Kunden wie bei neuen KI-Umsetzern."
+  ]
+},
+{
+  "type": "week",
   "id": "2026-W49",
   "label": "KW 49 · 30. November–4. Dezember 2026",
   "headline": "Die Woche, in der KI-Regeln greifen und Agenten ihre Schwachstellen zeigen",

@@ -2,6 +2,180 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-11",
+  "headline": "Claude-Nutzer teilen ihre Mini-Apps im Team, eine Ex-Accenture-Spitzenkraft gründet einen KI-Umsetzer – und Brüssel stuft AWS und Azure als Torwächter ein",
+  "intro": "KI-Werkzeuge werden in Firmen zunehmend selbst gebaut und untereinander geteilt, und neue Dienstleister drängen in das Geschäft, KI in Konzernprozesse zu bringen. Gleichzeitig verschärft die EU die Regeln für die großen Cloud-Anbieter, auf denen viele KI-Projekte laufen.",
+  "news": [
+    {
+      "title": "Claude „Explore“: Selbstgebaute KI-Werkzeuge im Unternehmen teilen",
+      "summary": "Anthropic hat am 9. Dezember die Seite Explore als Beta für berechtigte Team- und Enterprise-Kunden gestartet. Dort finden Beschäftigte kleine Anwendungen wie Dashboards oder Rechner, die Kollegen mit Claude gebaut und firmenweit freigegeben haben, und können sie direkt nutzen oder eine eigene Kopie anpassen. Bei Team-Konten ist die Funktion standardmäßig an, bei Enterprise muss ein Administrator sie erst einschalten. Laut Anbieter kann eine Kopie auch gespeicherte Daten des Originals enthalten, soweit der Kopierende sie sehen darf.",
+      "forUs": "Solche internen Werkzeug-Sammlungen sparen Zeit, können aber unbemerkt Kandidaten- oder Kundendaten weitertragen. Wer intern Mini-Apps teilt, sollte vorher prüfen, welche Daten darin gespeichert sind und wer sie sehen darf.",
+      "learn": [
+        {
+          "label": "Anthropic: Anleitung zu Explore – Freigabe, Kopien und Datenumfang",
+          "url": "https://claude.com/blog/explore-artifacts",
+          "lang": "EN"
+        },
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk mit Infos zu KI-Kompetenz und KI-Verordnung",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Claude Changelog: Explore is now in beta",
+          "url": "https://claude.com/changelog/explore-is-now-in-beta"
+        },
+        {
+          "label": "9to5Mac: Anthropic launches Explore for sharing Claude tools at work",
+          "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
+        }
+      ]
+    },
+    {
+      "title": "Neuer KI-Umsetzer „Punctua“: Ingenieurteams direkt beim Kunden",
+      "summary": "Das Start-up Punctua aus San Francisco ist am 9. Dezember mit einer Finanzierungsrunde unter Führung des Investors Lightspeed gestartet, auch Anthropic ist beteiligt; die Summe wurde nicht genannt. Gegründet hat es ein früherer Vice Chair von Accenture. Das Modell: Pro Großkunde arbeitet ein festes Team aus drei bis sechs Ingenieuren direkt im Unternehmen, um Claude in bestehende Abläufe einzubauen, und übernimmt Verantwortung für das Ergebnis im Betrieb. Ergänzend bietet die Firma Software zur Kostenkontrolle, Überwachung und Absicherung an.",
+      "forUs": "Das Muster „kleines Team beim Kunden vor Ort, das KI in echte Prozesse bringt“ wird zum eigenen Geschäftsmodell – und damit zur Konkurrenz und Chance zugleich. Freelancer, die KI-Einführungen fachlich begleitet haben (PM, BA, Prozessberatung), lassen sich genau für solche Einsätze positionieren.",
+      "sources": [
+        {
+          "label": "Unite.AI: Punctua launches with Lightspeed-led funding",
+          "url": "https://www.unite.ai/punctua-launches-with-lightspeed-led-funding-to-deploy-claude/"
+        },
+        {
+          "label": "Axios: Anthropic, Lightspeed back startup to tackle AI usage",
+          "url": "https://axios.com/2026/12/09/anthropic-lightspeed-punctua-ai-startup"
+        }
+      ]
+    },
+    {
+      "title": "EU stuft AWS und Microsoft Azure als „Torwächter“ für Cloud-Dienste ein",
+      "summary": "Die EU-Kommission hat am 8. Dezember erstmals Cloud-Dienste unter dem Digital Markets Act benannt: Amazon Web Services und Microsoft Azure gelten nun als Torwächter. Beide überschritten die festen Schwellenwerte nicht, die Einstufung beruht auf einer qualitativen Bewertung ihrer Marktstellung. Die Unternehmen haben sechs Monate Zeit, die Pflichten umzusetzen, also bis etwa Juni 2027. Amazon hat laut Bericht angekündigt, dagegen zu klagen.",
+      "forUs": "Auf AWS und Azure laufen viele KI- und Datenprojekte unserer Kunden. Neue Pflichten etwa zu Anbieterwechsel und Zusammenarbeit mit anderen Diensten können 2027 Migrations- und Architekturprojekte auslösen – ein Thema für Cloud-erfahrene PMs und BAs.",
+      "sources": [
+        {
+          "label": "European Commission: Designation of Amazon's and Microsoft's cloud services under the DMA",
+          "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+        },
+        {
+          "label": "AI Weekly: EU names AWS and Azure its first cloud gatekeepers",
+          "url": "https://aiweekly.co/alerts/eu-names-aws-and-azure-its-first-cloud-gatekeepers-under-dma"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft-Präsident fordert US-Gesetz, das riskante KI-Modelle stoppen kann",
+      "summary": "Microsoft-Präsident Brad Smith hat am 8. Dezember den US-Kongress aufgefordert, bis Mitte 2027 ein parteiübergreifendes KI-Sicherheitsgesetz zu beschließen. Kernpunkte: Prüfungen leistungsstarker Modelle vor der Veröffentlichung mit der Möglichkeit, sie zu verschieben oder zu stoppen, eine gesetzliche Obergrenze für besonders gefährliche Fähigkeiten und Kundenprüfungen für Käufer großer Rechenkapazität. Offen bleibt in dem Beitrag, welche Behörde zuständig wäre und welche Modelle genau gemeint sind.",
+      "forUs": "Dass ein großer Anbieter selbst schärfere Regeln fordert, zeigt: Auch außerhalb der EU geht der Trend zu Prüf- und Nachweispflichten. Für Kunden heißt das mittelfristig mehr Bedarf an Leuten, die KI-Einsatz dokumentieren und Risiken bewerten können.",
+      "learn": [
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk – Überblick über Pflichten nach der KI-Verordnung",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Microsoft On the Issues: AI safety can't wait",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        },
+        {
+          "label": "AI Weekly: Brad Smith pushes AI safety law by mid-2027",
+          "url": "https://aiweekly.co/alerts/microsofts-brad-smith-pushes-ai-safety-law-by-mid-2027"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Vier Teams aus je vier KI-Agenten arbeiten parallel",
+      "text": "In einem Fallbeispiel von OpenAI und dem Autohersteller Mazda testeten KI-Agenten Konstruktionsänderungen in der Simulation; vier Teams mit je vier Agenten fanden zusammen eine simulierte Verringerung des Luftwiderstands um 9,3 Prozent. Einzelne Änderungen verbesserten einen Wert und verschlechterten gleichzeitig einen anderen, und nichts davon ist bisher in der Serie bestätigt. Es handelt sich um eine Anbieter-Fallstudie, zeigt aber, dass Projektarbeit künftig auch heißt, parallele Agenten-Arbeitspakete zu steuern und Zielkonflikte zu bewerten.",
+      "tip": "PM-Kandidaten fragen, wie sie parallel laufende Arbeitspakete mit widersprüchlichen Zielen zusammengeführt haben – und ob sie dabei schon KI-Agenten eingesetzt haben. Im Profil zählt das konkrete Beispiel mehr als das Schlagwort „Agenten“.",
+      "learn": [
+        {
+          "label": "OWASP: Top 10 Risiken für agentische KI-Anwendungen",
+          "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenAI: Mazda and OpenAI – automotive design with Astra",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+        },
+        {
+          "label": "The Neuron: Everything that happened in AI (10 Dec 2026)",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Eine Analystin, fünf Rovo-Agenten",
+      "text": "Bei einem Community-Treffen von Atlassian in Sydney im Oktober zeigte ein Vortrag, wie eine Business Analystin mehrere Rovo-Agenten in Jira und Confluence koordiniert – für Anforderungen, Lösungsentwurf, Sprintplanung, Tests und Dokumentation. Die Kernthese: Analysten werden zu Koordinatoren von KI-Helfern, statt nur Anforderungen aufzuschreiben. Es ist ein Praxisvortrag aus der Anwender-Community, keine Studie.",
+      "tip": "BA-Kandidaten mit Atlassian-Hintergrund gezielt fragen, ob sie Rovo-Agenten schon produktiv eingesetzt oder konfiguriert haben und wer die Ergebnisse geprüft hat. Kunden mit Jira/Confluence erwarten das zunehmend.",
+      "sources": [
+        {
+          "label": "Atlassian Community: Exploring the future of the AI Business Analyst",
+          "url": "https://community.atlassian.com/forums/discussion/3313497/atlassian-community-sydney-exploring-the-future-of-the-ai-business-analyst"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Was soll sich ein Agent merken? Jetzt messbar",
+      "text": "Hugging Face hat mit recall-eval einen Test veröffentlicht, der prüft, ob das Gedächtnis von KI-Agenten über mehrere Sitzungen hinweg die richtigen Informationen wiederfindet; er enthält Gesprächsverläufe in drei Sprachen und Bewertungswerkzeuge. Das ist ein Werkzeug für Entwickler, keine Studie. Für Anforderungen heißt es aber: Was ein Agent behalten, vergessen oder wiederfinden soll, lässt sich als prüfbares Kriterium formulieren statt nur als Wunsch.",
+      "tip": "RE-Kandidaten fragen, ob sie schon Akzeptanzkriterien für KI-Funktionen geschrieben haben, die mit Testfällen überprüft werden. Wer nicht-deterministisches Verhalten testbar beschreiben kann, ist für KI-Projekte besonders gefragt.",
+      "sources": [
+        {
+          "label": "Hugging Face: recall-eval",
+          "url": "https://huggingface.co/blog/recall-eval"
+        },
+        {
+          "label": "The Neuron: Everything that happened in AI (10 Dec 2026)",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für Personaldienstleister, Consultants und Kunden bedeutet",
+    "points": [
+      "Firmen bauen sich ihre KI-Werkzeuge zunehmend selbst und teilen sie intern – Regeln für Daten in solchen Mini-Apps werden so wichtig wie Regeln für die Tools selbst.",
+      "Kleine Teams, die KI direkt beim Kunden in Prozesse bringen, werden zum Geschäftsmodell – eine Chance, erfahrene PM-, BA- und RE-Freelancer als Umsetzer statt nur als Berater zu positionieren.",
+      "Regulierung rückt näher an die Infrastruktur: Die DMA-Einstufung von AWS und Azure und Forderungen nach Modellprüfungen dürften 2027 neue Cloud- und Compliance-Projekte auslösen."
+    ],
+    "sources": [
+      {
+        "label": "Claude Changelog: Explore is now in beta",
+        "url": "https://claude.com/changelog/explore-is-now-in-beta"
+      },
+      {
+        "label": "European Commission: DMA cloud designation",
+        "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Claude Explore (Beta, Team/Enterprise)",
+      "tip": "Interne Mini-Apps wie Rechner oder Dashboards von Kollegen finden und eine eigene Kopie anpassen. Vor dem Teilen prüfen, ob gespeicherte Daten mitwandern – keine Kandidatendaten in geteilte Apps legen.",
+      "url": "https://claude.com/changelog/explore-is-now-in-beta"
+    },
+    {
+      "name": "Planner Agent in Microsoft 365 Copilot",
+      "tip": "Fasst offene Aufgaben aus E-Mails, Chats und Meetings als Vorschläge zusammen, auf Wunsch regelmäßig; Vorschläge bleiben Entwürfe, bis man sie speichert. Wird seit Anfang Dezember weltweit ausgerollt; Zugriff regelt die IT im Admin Center.",
+      "url": "https://mc.merill.net/message/MC1539002"
+    },
+    {
+      "name": "Synthesia AI Video Detector",
+      "tip": "Kostenloser Check, ob ein Video mit Synthesia erstellt wurde – nützlich bei verdächtigen Bewerbungsvideos. Ein negatives Ergebnis beweist nicht, dass ein Video echt ist.",
+      "url": "https://www.synthesia.io/post/synthesia-free-ai-video-detector"
+    }
+  ]
+},
+{
   "date": "2026-12-10",
   "headline": "Google schickt Mini-Agenten in Gmail und Co., Metas Agent startet in der EU – und ein neues Modell punktet im Test, halluziniert aber öfter",
   "intro": "Persönliche KI-Agenten, die Aufgaben im Hintergrund erledigen, kommen jetzt auch in Europa und in Firmenkonten an. Gleichzeitig zeigt ein Modell-Update von Meta, dass bessere Testergebnisse nicht automatisch verlässlichere Antworten bedeuten.",
