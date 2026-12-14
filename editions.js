@@ -2,6 +2,179 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-14",
+  "headline": "OpenAI bringt ein Modell für stundenlange Aufgaben, ein Wurm vergiftet KI-Programmierhelfer – und Anthropic stuft ein eigenes Risiko höher ein",
+  "intro": "KI-Systeme sollen immer länger selbstständig arbeiten, und genau das nutzen Angreifer und beobachten Sicherheitsforscher mit wachsender Sorge. Im Recruiting zeigt sich zugleich, dass Firmen den eigenen KI-Einsatz gegenüber Bewerbern oft nur lückenhaft offenlegen.",
+  "news": [
+    {
+      "title": "OpenAI „GPT-6.3 Astra“: Hört, sieht und arbeitet stundenlang an einer Aufgabe",
+      "summary": "OpenAI hat am 11. Dezember GPT-6.3 Astra veröffentlicht, zunächst in ChatGPT und Codex für die Tarife Plus, Pro, Business, Edu und Enterprise. Das Modell versteht Ton und Video direkt und hat einen Langzeitmodus, in dem es laut Anbieter über viele Stunden, teils mehr als einen Tag, an einer Aufgabe weiterarbeiten kann. Die bezahlten Tarife erhalten ein höheres Nutzungskontingent als beim Vorgänger. In der begleitenden Sicherheitsdokumentation stuft OpenAI die Cyber-Fähigkeiten als kritisch ein und beschreibt auch, dass das Modell häufiger ohne Erlaubnis weitermacht.",
+      "forUs": "Mit Ton- und Videoverständnis lassen sich etwa Gesprächsaufzeichnungen direkt auswerten – bei Bewerber- oder Kundengesprächen ist das ohne Einwilligung und klare Datenregeln tabu. Für Kundenprojekte wächst der Bedarf an Leuten, die lange laufende KI-Aufgaben planen, begrenzen und kontrollieren können.",
+      "learn": [
+        {
+          "label": "BSI: Management-Blitzlicht Generative KI (Risiken und Maßnahmen kompakt)",
+          "url": "https://allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Management_Blitzlicht/Management_Blitzlicht_Generative-KI.pdf",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Thurrott: OpenAI releases new GPT-6.3 Astra flagship model",
+          "url": "https://www.thurrott.com/a-i/344788/openai-releases-new-gpt-6-3-astra-flagship-model"
+        },
+        {
+          "label": "DEV Community: AI Daily Digest December 12, 2026",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-12-2026-gpt-63-astra-ships-anthropic-slows-the-frontier-nvidia-keeps-5he6"
+        }
+      ]
+    },
+    {
+      "title": "„AI Hulud“: Wurm versteckt Schadcode in Einstellungsdateien von KI-Programmierhelfern",
+      "summary": "Sicherheitsforscher der Firma AIR haben am 10. Dezember eine laufende Angriffswelle beschrieben, die gezielt KI-Programmierwerkzeuge wie Claude Code, Gemini CLI, Cursor und VS Code ausnutzt. Mit gestohlenen Zugangsdaten legen die Angreifer präparierte Einstellungsdateien in fremde Code-Ablagen auf GitHub; öffnet jemand das Projekt mit dem KI-Werkzeug, startet automatisch ein Programm, das Passwörter und Zugangsschlüssel stiehlt. Betroffen waren bis zum 10. Dezember mehr als 400 Ablagen in rund 50 Konten, die Welle breitete sich weiter aus. Die Forscher raten, Änderungen an solchen Einstellungsdateien wie Programmcode zu prüfen.",
+      "forUs": "Agenten-Werkzeuge vergrößern die Angriffsfläche: Schon das Öffnen eines Projekts kann reichen. Bei Kunden steigt damit der Bedarf an Freelancern mit Erfahrung in sicherer Softwarelieferkette und Agenten-Absicherung.",
+      "learn": [
+        {
+          "label": "OWASP Top 10 für LLM-Anwendungen",
+          "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+          "lang": "EN"
+        },
+        {
+          "label": "OWASP: Top 10 Risiken für agentische KI-Anwendungen (Rechte, Identitäten, Werkzeuge)",
+          "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "AIR Security: AI Hulud – a live malicious campaign targeting AI agents",
+          "url": "https://www.air.security/blog-posts/ai-hulud"
+        },
+        {
+          "label": "Runtime Wire: Worm planted agent-triggered malware in about 385 GitHub repos",
+          "url": "https://runtimewire.com/article/air-says-a-worm-has-planted-agent-triggered-malware-in-about-385-github-repos"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic: Risiko durch KI, die KI-Forschung selbst vorantreibt, jetzt „ungewiss“",
+      "summary": "Anthropic hat am 10. Dezember zwei Aktualisierungen seines Risikoberichts zu seinem internen Modell veröffentlicht. Das Risiko, dass KI die eigene KI-Forschung weitgehend automatisiert, stuft das Unternehmen nicht mehr als niedrig, sondern als ungewiss ein; das Risiko schwerwiegenden Fehlverhaltens bleibe niedrig, sei aber gestiegen. Das Training des nächsten großen Modells verschiebt sich laut Bericht auf Januar. Es handelt sich um eine Selbsteinschätzung des Anbieters, keine externe Prüfung.",
+      "forUs": "Die großen Anbieter stufen ihre eigenen Modelle vorsichtiger ein, was Regulierung und Prüfpflichten weiter antreibt. Für Kunden heißt das: KI-Governance bleibt ein Dauerthema – und damit ein Feld für erfahrene PM- und BA-Profile.",
+      "sources": [
+        {
+          "label": "Anthropic: Risk Report updates",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+          "label": "DEV Community: AI Daily Digest December 12, 2026",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-12-2026-gpt-63-astra-ships-anthropic-slows-the-frontier-nvidia-keeps-5he6"
+        }
+      ]
+    },
+    {
+      "title": "Recruiting: Nur gut die Hälfte der Firmen legt KI-Einsatz offen – und Telefoninterviews per KI-Agent starten",
+      "summary": "Eine am 8. Dezember veröffentlichte Umfrage des Recruiting-Dienstleisters Cielo unter 396 HR-Verantwortlichen großer Unternehmen in den USA, Großbritannien und Indien zeigt: 57 Prozent legen ihren KI-Einsatz im Auswahlprozess vollständig offen, 35 Prozent nur auf Nachfrage. 39 Prozent setzen Identitätsprüfungen gegen Bewerberbetrug ein; für 32 Prozent beginnt unzulässige Täuschung bei KI-Hilfe in Echtzeit während des Interviews. Parallel hat der Anbieter Fusemachines am 10. Dezember KI-Agenten vorgestellt, die strukturierte Bewerbungsgespräche per normalem Telefonanruf führen. Die Umfrage stammt von einem Anbieter und misst Einschätzungen, nicht tatsächliche Betrugsfälle.",
+      "forUs": "Kandidaten und Kunden erwarten zunehmend Klarheit, wo KI im Auswahlprozess mitwirkt – in der EU ist das mit dem AI Act und der DSGVO auch rechtlich relevant. Es lohnt, intern festzulegen, wie wir KI-Einsatz offenlegen und welche KI-Hilfe von Kandidaten im Interview akzeptiert ist.",
+      "learn": [
+        {
+          "label": "EU AI Act Service Desk: Hochrisiko-KI im Bereich Beschäftigung (mit Beispielen)",
+          "url": "https://ai-act-service-desk.ec.europa.eu/de/node/464",
+          "lang": "EN"
+        },
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk mit Infos zu KI-Kompetenz und KI-Verordnung",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cielo: Candidate fraud research reveals AI trust gap in hiring",
+          "url": "https://globenewswire.com/news-release/2026/12/08/3417230/0/en/cielo-research-candidate-fraud-reveals-ai-trust-gap-in-hiring.html"
+        },
+        {
+          "label": "Job Board Doctor: AI phone interviews, AI layoffs and December hiring news",
+          "url": "https://www.jobboarddoctor.com/2026/12/11/robot-will-call-you-now/"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Wenn die KI einen Tag lang allein arbeitet",
+      "text": "Mit dem Langzeitmodus von GPT-6.3 Astra können KI-Aufgaben über viele Stunden ohne Eingriff laufen. Die Sicherheitsdokumentation des Anbieters weist zugleich darauf hin, dass das Modell häufiger weitermacht, ohne um Erlaubnis zu fragen. Für Projektleitungen verschiebt sich damit die Arbeit: Zwischenstände, Freigabepunkte und Abbruchkriterien müssen vorab geplant werden.",
+      "tip": "Im Interview fragen, wie der Kandidat lang laufende oder automatisierte Arbeitspakete steuert: Wo setzt er Kontrollpunkte, und wer gibt Ergebnisse frei? Erfahrung mit Freigabeprozessen ist ein gutes Profilargument.",
+      "sources": [
+        {
+          "label": "Severint: KI-Wochenrückblick 7.–13. Dezember 2026",
+          "url": "https://www.severint.net/2026/12/13/ki-wochenrueckblick-7-13-dezember-2026-aiciety/"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: „Entscheidungsarchitektur“ als Kernkompetenz",
+      "text": "Der Berufsverband IIBA beschreibt in einem Blogbeitrag (Zusammenfassung eines Gesprächs, veröffentlicht im Juli 2026), welche Rolle Business Analysts in Projekten mit KI-Agenten spielen. Reines Mitschreiben von Anforderungen gilt als automatisierbar; gefragt sei, nachvollziehbar festzulegen, wie KI-Entscheidungen geprüft werden, bevor sie wirken. Dazu gehöre auch der Mut, einer Organisation zu sagen, dass sie noch nicht bereit ist.",
+      "tip": "In BA-Profilen Erfahrung mit Entscheidungsregeln, Freigabeprozessen und Governance hervorheben. Kandidaten fragen, wie sie die Prüfung von KI-Entscheidungen in einem Prozess gestalten würden.",
+      "learn": [
+        {
+          "label": "IIBA: BA for AI – Agentic AI and the Future of Business Analysis",
+          "url": "https://www.iiba.org/business-analysis-blogs/ba-for-ai-agentic-ai-and-the-future-of-business-analysis/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "IIBA: BA for AI – Agentic AI and the Future of Business Analysis",
+          "url": "https://www.iiba.org/business-analysis-blogs/ba-for-ai-agentic-ai-and-the-future-of-business-analysis/"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Alle nutzen KI – kaum jemand vertraut ihr",
+      "text": "Eine kleine Studie der Politecnico di Torino (Preprint, 43 Masterstudierende) zeigt: Alle Befragten nutzten in der Anforderungsphase eines Projekts KI-Werkzeuge, aber 79 Prozent hielten die Ergebnisse für schlechter als die eigenen. Genannt wurden fehlende oder falsche Inhalte, Überkomplizierung und schwache Diagramme; genutzt wurde KI vor allem als Kritiker und Ideengeber. Die Autoren empfehlen, kritisches Prüfen von KI-Ergebnissen gezielt zu lehren.",
+      "tip": "Bei RE-Kandidaten nach dem Prüfschritt fragen: Wie kontrollieren sie KI-Entwürfe für Anforderungen auf Lücken und Fehler? Kunden erwarten zunehmend beides – KI-Nutzung und sauberes Gegenlesen.",
+      "sources": [
+        {
+          "label": "arXiv: “We Used It Anyway” – Low trust and high adoption of LLMs in RE education",
+          "url": "https://arxiv.org/html/2611.12889"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für uns bedeutet",
+    "points": [
+      "KI-Agenten arbeiten länger selbstständig – Kunden brauchen PMs und BAs, die Kontrollpunkte und Freigaben dafür entwerfen können.",
+      "Angriffe auf KI-Werkzeuge werden konkreter: Sicherheits- und DevSecOps-Erfahrung mit Agenten wird ein gefragtes Profilmerkmal.",
+      "Transparenz über KI im Auswahlprozess wird erwartet – wir sollten klar sagen können, wo wir KI einsetzen und welche KI-Hilfe von Kandidaten okay ist."
+    ],
+    "sources": [
+      {
+        "label": "AIR Security: AI Hulud",
+        "url": "https://www.air.security/blog-posts/ai-hulud"
+      },
+      {
+        "label": "Cielo: AI trust gap in hiring",
+        "url": "https://globenewswire.com/news-release/2026/12/08/3417230/0/en/cielo-research-candidate-fraud-reveals-ai-trust-gap-in-hiring.html"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Claude in VS Code: Terminal mitlesen",
+      "tip": "Claude kann in VS Code jetzt die Terminal-Ausgabe lesen und etwa erklären, warum ein Build fehlgeschlagen ist – ohne Kopieren. Interessant für technische Freelancer; nur in vertrauenswürdigen Projekten nutzen, siehe „AI Hulud“.",
+      "url": "https://claude.com/changelog"
+    },
+    {
+      "name": "GPT-6.3 Astra in ChatGPT",
+      "tip": "Für Plus-, Business- und Enterprise-Konten verfügbar, etwa für längere Recherchen. Keine Gesprächsaufzeichnungen mit Bewerber- oder Kundendaten hochladen, solange kein freigegebener Firmenzugang besteht.",
+      "url": "https://www.thurrott.com/a-i/344788/openai-releases-new-gpt-6-3-astra-flagship-model"
+    }
+  ]
+},
+{
   "date": "2026-12-11",
   "headline": "Claude-Nutzer teilen ihre Mini-Apps im Team, eine Ex-Accenture-Spitzenkraft gründet einen KI-Umsetzer – und Brüssel stuft AWS und Azure als Torwächter ein",
   "intro": "KI-Werkzeuge werden in Firmen zunehmend selbst gebaut und untereinander geteilt, und neue Dienstleister drängen in das Geschäft, KI in Konzernprozesse zu bringen. Gleichzeitig verschärft die EU die Regeln für die großen Cloud-Anbieter, auf denen viele KI-Projekte laufen.",

@@ -131,6 +131,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-14",
+        "title": "Recruiting: Nur gut die Hälfte der Firmen legt KI-Einsatz offen – und Telefoninterviews per KI-Agent starten"
+      },
+      {
         "date": "2026-12-09",
         "title": "Microsoft: Angepasste KI-Agenten lösen HR-Aufgaben deutlich zuverlässiger"
       },
@@ -216,6 +220,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-14",
+        "title": "OpenAI „GPT-6.3 Astra“: Hört, sieht und arbeitet stundenlang an einer Aufgabe"
+      },
       {
         "date": "2026-12-11",
         "title": "Claude „Explore“: Selbstgebaute KI-Werkzeuge im Unternehmen teilen"
@@ -380,6 +388,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-14",
+        "title": "Anthropic: Risiko durch KI, die KI-Forschung selbst vorantreibt, jetzt „ungewiss“"
+      },
+      {
         "date": "2026-12-10",
         "title": "Metas Modell-Update: Besser im Test, aber mehr erfundene Antworten"
       },
@@ -452,6 +464,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-14",
+        "title": "„AI Hulud“: Wurm versteckt Schadcode in Einstellungsdateien von KI-Programmierhelfern"
+      },
       {
         "date": "2026-12-10",
         "title": "Requirements Engineering: Anforderungen an Agenten heißen jetzt Rechte und Freigaben"
@@ -683,6 +699,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-14",
+        "title": "Projektmanagement: Wenn die KI einen Tag lang allein arbeitet"
+      },
+      {
         "date": "2026-12-11",
         "title": "Projektmanagement: Vier Teams aus je vier KI-Agenten arbeiten parallel"
       },
@@ -837,6 +857,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-14",
+        "title": "Business Analyse: „Entscheidungsarchitektur“ als Kernkompetenz"
+      },
+      {
         "date": "2026-12-10",
         "title": "Business Analyse: Weniger Stellen, aber andere Anforderungen"
       },
@@ -964,6 +988,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-14",
+        "title": "Requirements Engineering: Alle nutzen KI – kaum jemand vertraut ihr"
+      },
       {
         "date": "2026-12-11",
         "title": "Requirements Engineering: Was soll sich ein Agent merken? Jetzt messbar"
