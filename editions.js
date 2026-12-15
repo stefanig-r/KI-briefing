@@ -2,6 +2,166 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-15",
+  "headline": "Googles Gemini wird zum Alltagsagenten, ChatGPT steuert den Rechner per Zuruf – und Bitkom zeigt, wie weit KI-Agenten in der Personalarbeit sind",
+  "intro": "Die großen Anbieter bringen KI-Agenten jetzt direkt zu Endnutzern: Sie lesen Mails, erledigen Besorgungen und bedienen den Computer. Für die Personalarbeit in Deutschland legt Bitkom aktuelle Zahlen und einen Praxisleitfaden vor.",
+  "news": [
+    {
+      "title": "Google startet Gemini-Agenten für Mails, Termine und Besorgungen",
+      "summary": "Google hat am 14. Dezember in der Gemini-App einen neuen Agenten freigeschaltet, der morgens eine Übersicht über wichtige Mails und Aufgaben liefert, Terminkonflikte meldet und Aufgaben in Google-Diensten und bei Drittanbietern erledigt, etwa Angebote telefonisch einholen. Für Anmeldungen und Käufe kann er gespeicherte Passwörter und Zahlungsdaten nutzen; wichtige Schritte wie Nachrichten oder Käufe muss der Nutzer bestätigen. Der Agent ist kostenlos, startet aber zunächst nur in den USA, Kanada, Australien und Südkorea. Zugleich wurde der Sprachmodus Gemini Live weltweit auf ein schnelleres Modell umgestellt.",
+      "forUs": "Noch ist der Agent in Deutschland nicht verfügbar, die Richtung ist aber klar: KI-Assistenten bekommen Zugriff auf Postfach, Kalender und Zahlungsmittel. Mit Firmen-, Kandidaten- oder Kundendaten gehören solche privaten Agenten nicht verbunden – das sollte intern klar geregelt sein.",
+      "learn": [
+        {
+          "label": "BSI: Management-Blitzlicht Generative KI (Risiken und Maßnahmen kompakt)",
+          "url": "https://allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Management_Blitzlicht/Management_Blitzlicht_Generative-KI.pdf",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SiliconANGLE: Google releases new Gemini agent, major Gemini Live upgrade",
+          "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI „Skydive“: ChatGPT bedient den Computer per Sprachbefehl",
+      "summary": "OpenAI hat am 14. Dezember Skydive vorgestellt, eine Funktion der ChatGPT-Desktop-App, mit der Nutzer ihren Rechner per Sprache steuern und die KI Klicks und Eingaben selbst ausführt. Laut OpenAI ist das deutlich schneller als die bisherige Sprachfunktion; verfügbar ist Skydive zunächst nur im Pro-Tarif mit begrenzten Stunden pro Woche. Weil die Echtzeit-Steuerung die üblichen Prüfungen pro Anfrage aushebelt, hat OpenAI ein zweistufiges Sicherheitssystem gebaut, das verdächtige Aktionen markiert und nachprüft. Angaben zur Datenverarbeitung und zur Verfügbarkeit in der EU macht der Bericht nicht.",
+      "forUs": "Eine KI, die selbst klickt, sieht alles auf dem Bildschirm – auch offene Bewerberprofile oder Kundenverträge. Solche Funktionen sollten nur auf freigegebenen Geräten und mit klaren Regeln genutzt werden; für Kundenprojekte wächst der Bedarf an Leuten, die Agenten-Rechte sauber definieren.",
+      "learn": [
+        {
+          "label": "OWASP: Top 10 Risiken für agentische KI-Anwendungen (Rechte, Identitäten, Werkzeuge)",
+          "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch: OpenAI's Skydive offers high-speed voice-controlled computer use",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        }
+      ]
+    },
+    {
+      "title": "Bitkom: Nur 5 Prozent der Firmen nutzen KI in der Personalarbeit – Leitfaden zu HR-Agenten",
+      "summary": "Laut einer am 11. Dezember veröffentlichten Bitkom-Umfrage setzen 57 Prozent der Unternehmen in Deutschland KI ein, in der Personalarbeit aber nur 5 Prozent. KI-Agenten nutzen 11 Prozent, weitere 57 Prozent planen oder diskutieren das. Parallel hat der Verband einen kostenlosen Praxisleitfaden „KI-Agenten in der Personalarbeit“ veröffentlicht, der Grundlagen, Rechtsrahmen und Beispiele aus Recruiting, Weiterbildung, Mitarbeiterservice und Personalplanung beschreibt – etwa mehrsprachige Bewerbungsgespräche oder das Vorsortieren von Bewerbungen. Zur Stichprobe der Umfrage macht die Mitteilung keine Angaben.",
+      "forUs": "Die meisten Kundenunternehmen stehen beim KI-Einsatz im HR noch am Anfang – Personaldienstleister, die KI bereits verantwortungsvoll nutzen, können das als Kompetenz zeigen. Wer Agenten im Auswahlprozess einsetzt, muss die Regeln für Hochrisiko-KI im Beschäftigungsbereich und die DSGVO kennen.",
+      "learn": [
+        {
+          "label": "Bitkom-Praxisleitfaden: KI-Agenten in der Personalarbeit (kostenloser Download)",
+          "url": "https://www.bitkom.org/Bitkom/Publikationen/KI-Agenten-in-der-Personalarbeit",
+          "lang": "DE"
+        },
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk mit Infos zu KI-Kompetenz und KI-Verordnung",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bitkom: Wenn KI das Bewerbungsgespräch führt (11.12.2026)",
+          "url": "https://www.bitkom.org/Presse/Presseinformation/Wenn-KI-das-Bewerbungsgespraech-fuehrt-So-weit-sind-KI-Agenten-im-Personalwesen"
+        },
+        {
+          "label": "Netz Trends: Bewerbungsgespräch mit KI – 5 Prozent der Firmen nutzen KI",
+          "url": "https://www.netz-trends.de/ki-bewerbungsgespraech-personalwesen-dezember-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Britische Wettbewerbsbehörde: Meta muss fremde KI-Agenten auf WhatsApp zulassen",
+      "summary": "Die britische Wettbewerbsbehörde CMA hat Meta am 14. Dezember per vorläufiger Anordnung verpflichtet, konkurrierende KI-Agenten auf WhatsApp weiter zu den bisherigen Bedingungen zuzulassen. Hintergrund ist eine am 9. Dezember eröffnete Untersuchung, ob Meta seine Marktmacht nutzt, um den eigenen Agenten Muse zu bevorzugen. Meta weist die Vorwürfe zurück; eine endgültige Entscheidung steht aus. Die EU-Kommission hatte bereits im Juni eine ähnliche vorläufige Anordnung erlassen.",
+      "forUs": "Messenger werden zum Kanal für KI-Agenten – auch für die Kommunikation mit Kandidaten. Wer WhatsApp oder ähnliche Dienste im Recruiting nutzt, sollte im Blick behalten, welche Agenten dort mitlesen dürfen und wie die Daten verarbeitet werden.",
+      "sources": [
+        {
+          "label": "The Next Web: UK orders Meta to keep rival AI agents on WhatsApp during its probe",
+          "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+        },
+        {
+          "label": "GOV.UK: CMA case – Meta's treatment of third-party AI assistants on WhatsApp",
+          "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Neun von zehn erwarten, dass KI ihre Arbeit 2027 verändert",
+      "text": "Die am 12. Dezember vorgestellte Umfrage „Project Management Outlook Europe 2027“ des Verbands PMI (674 Antworten aus Europa) zeigt: 91 Prozent erwarten, dass KI ihre Arbeit verändert, gut die Hälfte sogar deutlich. Das größte Potenzial sehen die Befragten in der Datenanalyse, mit Abstand folgen Planung und Ideenfindung. Optimistisch für den Beruf sind nur 46 Prozent; als wichtigste Fähigkeit nennen die meisten Anpassungsfähigkeit.",
+      "tip": "PM-Kandidaten fragen, wo sie KI bereits für Auswertungen oder Planung nutzen und wie sie Ergebnisse prüfen. Im Profil wirken konkrete Beispiele für KI-gestützte Projektanalysen stärker als allgemeine „KI-Kenntnisse“.",
+      "sources": [
+        {
+          "label": "Insurance Edge: AI Outlook 2027 – Project Management Set For More Automation (PMI)",
+          "url": "https://insurance-edge.net/2026/12/12/ai-outlook-2027-project-management-set-for-more-automation/"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Interviews rein, strukturierte Doku und SWOT raus",
+      "text": "Ein Erfahrungsbericht im Blog des Verbands IIBA (Februar 2026, persönliche Sicht einer Analystin, keine Studie) beschreibt, wie Microsoft-365-Copilot-Agenten aus Interview-Mitschnitten strukturierte Dokumentation und eine SWOT-Analyse erstellen; der Dokumentationsaufwand sank laut Autorin um rund drei Viertel. Ein Recherche-Agent half beim Business Case mit Alternativen und Vor- und Nachteilen. Die Autorin betont, dass Analysten alle Ergebnisse prüfen und den fehlenden Kontext ergänzen müssen.",
+      "tip": "BA-Kandidaten fragen, welche Copilot- oder KI-Agenten sie in Analyse und Dokumentation nutzen und wie sie die Ergebnisse validieren. Kunden mit Microsoft 365 erwarten zunehmend, dass BAs diese Werkzeuge sicher beherrschen.",
+      "learn": [
+        {
+          "label": "IIBA: Boosting Business Analyst Efficiency with Microsoft 365 Copilot Agents",
+          "url": "https://www.iiba.org/business-analysis-blogs/boosting-efficiency-with-m365-copilot-agents/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "IIBA Blog: Boosting Business Analyst Efficiency with Microsoft 365 Copilot Agents",
+          "url": "https://www.iiba.org/business-analysis-blogs/boosting-efficiency-with-m365-copilot-agents/"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: KI findet mehr Lücken, Menschen formulieren genauer",
+      "text": "Eine auf der Fachkonferenz ESEM 2026 veröffentlichte Studie der University of Melbourne mit Praxispartnern verglich von Analysten geschriebene, von KI erzeugte und aus laufenden Systemen abgeleitete User Stories in mehreren realen Domänen. Die KI-Stories deckten mehr fehlende und implizite Anforderungen auf, die menschlichen waren präziser. Die Autoren folgern, dass die Kombination aus beiden vollständigere und verlässlichere Backlogs liefert als jeder Ansatz allein.",
+      "tip": "RE-Kandidaten fragen, ob sie KI gezielt zur Lückensuche im Backlog einsetzen – und wie sie die Vorschläge anschließend schärfen. Diese Arbeitsteilung ist ein gutes Argument im Kundengespräch.",
+      "sources": [
+        {
+          "label": "ESEM 2026: Can LLMs Identify Missing Elements in Requirements Elicitation?",
+          "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.82"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für uns bedeutet",
+    "points": [
+      "KI-Agenten bekommen Zugriff auf Postfach, Kalender und Bildschirm – wir brauchen klare Regeln, welche Tools mit Kandidaten- und Kundendaten arbeiten dürfen.",
+      "Kunden stehen beim KI-Einsatz im HR meist noch am Anfang: Verantwortungsvoller, transparenter KI-Einsatz kann für Personaldienstleister ein Unterscheidungsmerkmal sein.",
+      "Bei PM, BA und RE zählt zunehmend, wie Kandidaten KI-Ergebnisse prüfen und ergänzen – nicht nur, ob sie KI nutzen."
+    ],
+    "sources": [
+      {
+        "label": "Bitkom: KI-Agenten im Personalwesen",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Wenn-KI-das-Bewerbungsgespraech-fuehrt-So-weit-sind-KI-Agenten-im-Personalwesen"
+      },
+      {
+        "label": "SiliconANGLE: Gemini agent",
+        "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Bitkom-Leitfaden „KI-Agenten in der Personalarbeit“",
+      "tip": "Kostenloser deutscher Leitfaden mit Anwendungsbeispielen von Recruiting bis Personalplanung – gute Grundlage, um intern über KI im eigenen Prozess zu sprechen.",
+      "url": "https://www.bitkom.org/Bitkom/Publikationen/KI-Agenten-in-der-Personalarbeit"
+    },
+    {
+      "name": "Gemini Live mit Kamera",
+      "tip": "Der Sprachmodus von Gemini ist schneller geworden und kann etwa Gesehenes direkt in eine Tabelle übertragen. Nur mit unkritischen Inhalten testen; keine Kandidaten- oder Kundendaten über private Konten verarbeiten.",
+      "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/"
+    }
+  ]
+},
+{
   "date": "2026-12-14",
   "headline": "OpenAI bringt ein Modell für stundenlange Aufgaben, ein Wurm vergiftet KI-Programmierhelfer – und Anthropic stuft ein eigenes Risiko höher ein",
   "intro": "KI-Systeme sollen immer länger selbstständig arbeiten, und genau das nutzen Angreifer und beobachten Sicherheitsforscher mit wachsender Sorge. Im Recruiting zeigt sich zugleich, dass Firmen den eigenen KI-Einsatz gegenüber Bewerbern oft nur lückenhaft offenlegen.",

@@ -127,9 +127,18 @@ window.KI_BRIEFING_LEARNING = [
         "label": "Bundesnetzagentur: KI-Service Desk mit Compliance-Kompass",
         "url": "https://www.bundesnetzagentur.de/ki",
         "lang": "DE"
+      },
+      {
+        "label": "Bitkom-Praxisleitfaden: KI-Agenten in der Personalarbeit (Grundlagen, Rechtsrahmen, Beispiele)",
+        "url": "https://www.bitkom.org/Bitkom/Publikationen/KI-Agenten-in-der-Personalarbeit",
+        "lang": "DE"
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-15",
+        "title": "Bitkom: Nur 5 Prozent der Firmen nutzen KI in der Personalarbeit – Leitfaden zu HR-Agenten"
+      },
       {
         "date": "2026-12-14",
         "title": "Recruiting: Nur gut die Hälfte der Firmen legt KI-Einsatz offen – und Telefoninterviews per KI-Agent starten"
@@ -220,6 +229,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-15",
+        "title": "Google startet Gemini-Agenten für Mails, Termine und Besorgungen"
+      },
       {
         "date": "2026-12-14",
         "title": "OpenAI „GPT-6.3 Astra“: Hört, sieht und arbeitet stundenlang an einer Aufgabe"
@@ -465,6 +478,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-15",
+        "title": "OpenAI „Skydive“: ChatGPT bedient den Computer per Sprachbefehl"
+      },
+      {
         "date": "2026-12-14",
         "title": "„AI Hulud“: Wurm versteckt Schadcode in Einstellungsdateien von KI-Programmierhelfern"
       },
@@ -699,6 +716,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-15",
+        "title": "Projektmanagement: Neun von zehn erwarten, dass KI ihre Arbeit 2027 verändert"
+      },
+      {
         "date": "2026-12-14",
         "title": "Projektmanagement: Wenn die KI einen Tag lang allein arbeitet"
       },
@@ -857,6 +878,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-15",
+        "title": "Business Analyse: Interviews rein, strukturierte Doku und SWOT raus"
+      },
+      {
         "date": "2026-12-14",
         "title": "Business Analyse: „Entscheidungsarchitektur“ als Kernkompetenz"
       },
@@ -988,6 +1013,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-15",
+        "title": "Requirements Engineering: KI findet mehr Lücken, Menschen formulieren genauer"
+      },
       {
         "date": "2026-12-14",
         "title": "Requirements Engineering: Alle nutzen KI – kaum jemand vertraut ihr"
