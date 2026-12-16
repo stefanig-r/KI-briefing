@@ -136,6 +136,14 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-16",
+        "title": "„AI-Bridge“: Datenschützer zeigen, wie DSGVO und KI-Verordnung zusammen gelten"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Recruiting-Software: Feldgenau festlegen, was die KI im Interview-Bewertungsbogen ausfüllen darf"
+      },
+      {
         "date": "2026-12-15",
         "title": "Bitkom: Nur 5 Prozent der Firmen nutzen KI in der Personalarbeit – Leitfaden zu HR-Agenten"
       },
@@ -229,6 +237,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-16",
+        "title": "„AI-Bridge“: Datenschützer zeigen, wie DSGVO und KI-Verordnung zusammen gelten"
+      },
       {
         "date": "2026-12-15",
         "title": "Google startet Gemini-Agenten für Mails, Termine und Besorgungen"
@@ -716,6 +728,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-16",
+        "title": "Projektmanagement: 62 Prozent nutzen KI – doch Erfolg hängt an Entscheidungen"
+      },
+      {
         "date": "2026-12-15",
         "title": "Projektmanagement: Neun von zehn erwarten, dass KI ihre Arbeit 2027 verändert"
       },
@@ -878,6 +894,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-16",
+        "title": "Business Analyse: „Kontext kuratieren“ statt Prompts schreiben"
+      },
+      {
         "date": "2026-12-15",
         "title": "Business Analyse: Interviews rein, strukturierte Doku und SWOT raus"
       },
@@ -1013,6 +1033,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-16",
+        "title": "Requirements Engineering: KI prüft Form schnell, Experten urteilen über Inhalt"
+      },
       {
         "date": "2026-12-15",
         "title": "Requirements Engineering: KI findet mehr Lücken, Menschen formulieren genauer"

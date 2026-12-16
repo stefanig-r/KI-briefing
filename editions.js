@@ -2,6 +2,152 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-16",
+  "headline": "Anthropic misst: KI steigert Produktivität, Jobs bleiben stabil – 43.000 Agenten bei 5.300 Beschäftigten – und Datenschützer verbinden DSGVO und KI-Verordnung",
+  "intro": "Zwei neue Anthropic-Berichte zeigen, wie KI die Arbeit verändert: in der US-Wirtschaft messbar produktiver, im eigenen Haus mit Zehntausenden Agenten. Dazu kommen eine praxisnahe Auslegungshilfe deutscher Datenschützer und mehr menschliche Kontrolle bei KI-Bewertungen im Recruiting.",
+  "news": [
+    {
+      "title": "Anthropic-Wirtschaftsindex: KI-nahe Branchen werden produktiver, Arbeitslosigkeit bleibt unverändert",
+      "summary": "Anthropic hat am 15. Dezember seinen Wirtschaftsbericht „Undercurrents“ veröffentlicht. Danach wächst die Arbeitsproduktivität in den am stärksten KI-geprägten US-Branchen seit 2025 jährlich um etwa 6 Prozentpunkte schneller als im Rest; den KI-Beitrag zum gesamten Produktivitätswachstum schätzen die Autoren vorsichtig auf 0,3 bis 1 Prozentpunkt pro Jahr. Bei Arbeitslosigkeit und Löhnen zeigt sich kein sichtbarer KI-Effekt, allerdings sinkt die Beschäftigtenzahl in KI-nahen Branchen seit 2023 leicht, und Berufseinsteiger sind in den Daten kaum erfasst. Die Autoren betonen, dass auch andere Faktoren wie Homeoffice oder Zinsen eine Rolle spielen.",
+      "forUs": "Das Bild „mehr Leistung pro Kopf statt Massenentlassungen“ passt zu dem, was Kunden derzeit von Projekten erwarten: weniger, dafür KI-versierte Fachkräfte. Für Berufseinsteiger bleibt der Markt schwieriger – erfahrene Freelancer mit KI-Praxis sind klar im Vorteil.",
+      "sources": [
+        {
+          "label": "Anthropic: Economic Index report – Undercurrents (15.12.2026)",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic: 43.000 KI-Agenten arbeiten parallel zu 5.300 Beschäftigten",
+      "summary": "In einem am 15. Dezember veröffentlichten Bericht beschreibt das Anthropic Institute, wie das Unternehmen intern KI-Agenten einsetzt: Im Oktober liefen auf der wichtigsten internen Plattform rund 43.000 Agenten gleichzeitig, bei etwa 5.300 Beschäftigten. 72 Prozent der Agenten arbeiteten in Teams von zehn oder mehr, im März war es noch 1 Prozent; rund 70 Prozent der Agentenarbeit betraf Aufgaben, für die ein Mensch eine Woche oder länger bräuchte. Einen Monat später waren etwa 75 Prozent der Code-Änderungen von Agenten noch weitgehend erhalten, bei Menschen 85 Prozent. Anthropic räumt ein, dass es sich um Eigendaten handelt und die Zahlen den Produktivitätsgewinn wahrscheinlich überzeichnen.",
+      "forUs": "Wenn Agenten in Teams arbeiten, verlagert sich menschliche Arbeit auf Steuern, Prüfen und Freigeben – genau die Stärken guter PMs, BAs und REs. In Profilen und Gesprächen lohnt es sich, nach Erfahrung mit der Koordination und Qualitätskontrolle von KI-Ergebnissen zu fragen.",
+      "sources": [
+        {
+          "label": "Let's Data Science: Anthropic reports 43,000 internal agents working alongside 5,300 employees",
+          "url": "https://letsdatascience.com/news/anthropic-reports-43000-internal-agents-working-alongside-53-05fcd03e"
+        },
+        {
+          "label": "AI/TLDR: Evidence from scaling agents at Anthropic",
+          "url": "https://ai-tldr.dev/releases/anthropic-scaling-agents-evidence/"
+        }
+      ]
+    },
+    {
+      "title": "„AI-Bridge“: Datenschützer zeigen, wie DSGVO und KI-Verordnung zusammen gelten",
+      "summary": "Die Datenschutzbehörden aus Hamburg (HmbBfDI) und Schleswig-Holstein (ULD) haben Anfang Dezember die endgültige Fassung ihres Papiers „AI-Bridge“ vorgelegt. Kernaussage: Die KI-Verordnung lässt die DSGVO unberührt, prägt aber deren offene Begriffe – etwa beim berechtigten Interesse, bei Transparenz und menschlicher Aufsicht über automatisierte Entscheidungen. Die Autoren schlagen vor, Datenschutz-Folgenabschätzung und Grundrechte-Folgenabschätzung zu einer gemeinsamen Risikoprüfung zusammenzuführen. Hintergrund ist, dass die geplanten DSGVO-Änderungen im Digital Omnibus wohl erst nach dem Start der meisten Hochrisiko-Pflichten kommen.",
+      "forUs": "KI im Bewerbermanagement fällt unter beide Regelwerke – eine gemeinsame Risikoprüfung spart Doppelarbeit. Für Kundenprojekte steigt die Nachfrage nach Fachleuten, die Datenschutz und KI-Verordnung zusammen denken können.",
+      "learn": [
+        {
+          "label": "HmbBfDI: Diskussionsentwurf „Bridge Blueprint“ mit PDF (Vorfassung der AI-Bridge)",
+          "url": "https://datenschutz-hamburg.de/news/eine-bruecke-zwischen-dsgvo-und-ki-vo-das-diskussionspapier-the-bridge-blueprint",
+          "lang": "DE"
+        },
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk zur KI-Verordnung",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tagesspiegel Background: Die AI-Bridge steht (07.12.2026)",
+          "url": "https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-ai-bridge-steht"
+        },
+        {
+          "label": "Dr. Datenschutz: Shortnews Dezember 2026, KW 50",
+          "url": "https://www.dr-datenschutz.de/dr-datenschutz-shortnews-im-dezember-2026-kw-50/"
+        }
+      ]
+    },
+    {
+      "title": "Recruiting-Software: Feldgenau festlegen, was die KI im Interview-Bewertungsbogen ausfüllen darf",
+      "summary": "Der US-Anbieter Fusemachines hat am 15. Dezember für seine Recruiting-Plattform HireFoundry.ai konfigurierbare Interview-Bewertungsbögen vorgestellt. Recruiter und Fachbereiche legen pro Feld fest, ob die KI einen Entwurf schreiben darf oder ob ein Mensch es ausfüllen muss; sensible Felder lassen sich von der KI ausschließen. KI-Texte werden als solche gekennzeichnet und müssen vor dem Absenden geprüft oder geändert werden. Es handelt sich um eine Pressemitteilung des Anbieters, unabhängige Tests liegen nicht vor.",
+      "forUs": "Die Richtung ist bemerkenswert: Anbieter bauen menschliche Kontrolle und Kennzeichnung direkt in Recruiting-Werkzeuge ein – genau das verlangt die KI-Verordnung bei Hochrisiko-KI im Beschäftigungsbereich. Bei der Auswahl eigener Tools lohnt sich die Frage, ob solche Kontrollen vorhanden sind.",
+      "learn": [
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk (Risikoeinstufung und Pflichten)",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "GlobeNewswire: Fusemachines introduces fine-grained human controls for interview scorecards in HireFoundry.ai",
+          "url": "https://globenewswire.com/news-release/2026/12/15/3421461/0/en/fusemachines-introduces-fine-grained-human-controls-for-configurable-interview-scorecards-in-hirefoundry-ai.html"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: 62 Prozent nutzen KI – doch Erfolg hängt an Entscheidungen",
+      "text": "Der am 9. Dezember veröffentlichte PMI-Bericht „Project Success 2026“ (knapp 4.000 Befragte aus 19 Ländern) zeigt: 62 Prozent der Projektprofis haben im letzten Projekt KI genutzt, fast alle davon berichten von schnelleren oder besseren Entscheidungen. Gleichzeitig klafft eine wachsende Lücke: Führungskräfte messen Erfolg viel stärker an Strategie und langfristigem Wert als Projektleiter selbst. PMI betont, dass KI Informationen und Optionen liefert, aber unausgesprochene Interessen von Stakeholdern nicht kennt und keine Verantwortung übernimmt.",
+      "tip": "PM-Kandidaten fragen, wie sie KI für Entscheidungsvorlagen nutzen und wie sie Projektziele mit der Strategie des Auftraggebers verknüpfen. Profile mit Belegen für Wirkung (Nutzen, ROI) statt nur Termintreue überzeugen Kunden stärker.",
+      "sources": [
+        {
+          "label": "PMI: The Execution Trap – Project Success Report 2026 (09.12.2026)",
+          "url": "https://www.pmi.org/about/press-media/2026/project-success-report-2026"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: „Kontext kuratieren“ statt Prompts schreiben",
+      "text": "Ein Beitrag eines IIBA-Vorstandsmitglieds (Januar 2026, Meinungsbeitrag, keine Studie) argumentiert, dass KI die gesamte Veränderungskette verändert und das größte Risiko darin liegt, die BA-Rolle nicht neu zu definieren. Künftig zähle weniger das Formulieren von Prompts als das Kuratieren von Kontext: Ziele, Umfang und Leitplanken so festlegen, dass KI-Systeme wirksame Veränderungen liefern. BAs sollten sich dafür stärker in Trendanalyse, Nutzenrealisierung und Portfoliostrategie einbringen.",
+      "tip": "BA-Kandidaten fragen, wie sie Ziele und Rahmenbedingungen für KI-gestützte Lösungen festlegen und den Nutzen nach dem Go-live nachweisen. Erfahrung in Nutzenmessung und Portfolioarbeit sollte im Profil sichtbar sein.",
+      "sources": [
+        {
+          "label": "IIBA: Reframing and Reshaping Business Analysis – Part 1",
+          "url": "https://www.iiba.org/iiba-the-corner/reframing-and-reshaping-business-analysis-part-1-from-strategy-to-reality-now-and-in-the-future/"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: KI prüft Form schnell, Experten urteilen über Inhalt",
+      "text": "Eine kontrollierte Studie (arXiv, April 2026) ließ erfahrene Systems Engineers und ein KI-Werkzeug dieselben Anforderungen nach den INCOSE-Kriterien für gute Anforderungen bewerten, etwa Vollständigkeit, Klarheit und Testbarkeit. Die KI lieferte schnell und gleichförmig Vorabbewertungen, besonders bei sprachlich-formalen Merkmalen. Für Kontext, Mehrdeutigkeiten und Zielkonflikte blieb das Urteil der Experten unverzichtbar; die Autoren sehen KI als Entscheidungshilfe, nicht als Ersatz.",
+      "tip": "RE-Kandidaten fragen, ob sie KI für Qualitätschecks von Anforderungen einsetzen und wo sie bewusst selbst entscheiden. Kunden schätzen REs, die KI-Vorprüfungen nutzen und die fachliche Bewertung klar verantworten.",
+      "sources": [
+        {
+          "label": "arXiv: AI-Assisted Requirements Engineering – An Empirical Evaluation Relative to Expert Judgment",
+          "url": "https://arxiv.org/abs/2604.15222"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für Personaldienstleister, Consultants und Kunden heißt",
+    "points": [
+      "KI erhöht die Leistung pro Kopf, ohne bisher breit Jobs zu vernichten – Kunden suchen gezielter nach erfahrenen, KI-versierten Fachkräften, Einsteiger haben es schwerer.",
+      "Mit Agenten-Teams wird Steuern, Prüfen und Freigeben zur Kernaufgabe – ein starkes Argument für erfahrene PMs, BAs und REs in Kundenprojekten.",
+      "DSGVO und KI-Verordnung lassen sich gemeinsam prüfen; wer KI im Recruiting nutzt, sollte menschliche Kontrolle und Kennzeichnung im Tool einfordern und dokumentieren."
+    ],
+    "sources": [
+      {
+        "label": "Anthropic: Economic Index report – Undercurrents",
+        "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+      },
+      {
+        "label": "Tagesspiegel Background: Die AI-Bridge steht",
+        "url": "https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-ai-bridge-steht"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Planner Agent: Statusberichte auf Knopfdruck",
+      "tip": "Erstellt aus einem geteilten Plan (ab 10 Aufgaben) einen bearbeitbaren Statusbericht mit Fortschritt, Risiken und nächsten Schritten. Benötigt eine Microsoft-365-Copilot-Lizenz; Berichte vor dem Versand an Kunden prüfen.",
+      "url": "https://support.microsoft.com/en-us/Planner/copilot/generate-automatic-status-reports-with-planner-agent"
+    },
+    {
+      "name": "Claude Enterprise: Smart Reports",
+      "tip": "Zeigt Admins, wofür Teams Claude nutzen und was es kostet. Laut Anbieter nicht zur Leistungsbewertung Einzelner gedacht – vor Einführung Datenschutz und Mitbestimmung des Betriebsrats klären.",
+      "url": "https://claude.com/de/resources/articles/smart-reports-surveys-pooled-budgets"
+    }
+  ]
+},
+{
   "date": "2026-12-15",
   "headline": "Googles Gemini wird zum Alltagsagenten, ChatGPT steuert den Rechner per Zuruf – und Bitkom zeigt, wie weit KI-Agenten in der Personalarbeit sind",
   "intro": "Die großen Anbieter bringen KI-Agenten jetzt direkt zu Endnutzern: Sie lesen Mails, erledigen Besorgungen und bedienen den Computer. Für die Personalarbeit in Deutschland legt Bitkom aktuelle Zahlen und einen Praxisleitfaden vor.",
