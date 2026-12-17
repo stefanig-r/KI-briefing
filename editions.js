@@ -2,6 +2,174 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-17",
+  "headline": "KI-gesteuerter Angriff trifft deutsche Diagnose-Software, KI-Labore decken falsche Jobangebote auf – und Agenten am PC werden Alltag",
+  "intro": "Microsoft ordnet einen Lieferkettenangriff über ein Update des Motorenherstellers DEUTZ einem KI-Angriffswerkzeug zu, und ein US-Versicherer meldet ebenfalls einen KI-gestützten Angriff. Gleichzeitig zeigen Anthropic, OpenAI und Meta, wie KI für betrügerische Stellenangebote missbraucht wurde, während Agenten, die selbst am Computer klicken, in Unternehmen und bei Privatnutzern ankommen.",
+  "news": [
+    {
+      "title": "Microsoft: KI-Angriffswerkzeug kaperte Updates einer DEUTZ-Diagnose-Software",
+      "summary": "Über den Update-Mechanismus der Motordiagnose-Software SerDia des Kölner Herstellers DEUTZ wurde ab dem 2. Dezember ein Programm verteilt, das Zugangsdaten stiehlt; laut Microsoft waren bis zum Folgemorgen mehr als 1.000 Geräte in Hunderten Unternehmen betroffen. Abgegriffen wurden unter anderem gespeicherte Browser-Passwörter, Sitzungs-Cookies, SSH-Schlüssel sowie Cloud- und Git-Zugänge. Microsoft geht davon aus, dass die Angreifer ein agentisches Angriffs-Framework nutzten: Sieben Skriptversionen erschienen innerhalb von weniger als zwei Stunden. Welches Werkzeug genau dahintersteckt, bewertet Microsoft nur mit geringerer Sicherheit.",
+      "forUs": "Der Fall zeigt, dass auch vertrauenswürdige Fachsoftware von Zulieferern zum Einfallstor werden kann – und dass KI Angriffe schneller anpasst, als Teams reagieren können. Bei Kunden aus Industrie und Mittelstand steigt damit die Nachfrage nach Projektleitungen und Analysten mit Erfahrung in IT-Sicherheit und Lieferkettenrisiken.",
+      "learn": [
+        {
+          "label": "BSI: Themenseite Künstliche Intelligenz für Unternehmen",
+          "url": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html",
+          "lang": "DE"
+        },
+        {
+          "label": "OWASP: Top 10 Risiken für agentische KI-Anwendungen",
+          "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Microsoft Security Blog: Agentic offensive framework used in software supply chain attack (14.12.2026)",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+        },
+        {
+          "label": "AI Weekly: Microsoft ties DEUTZ SerDia hack to agentic offensive framework",
+          "url": "https://aiweekly.co/alerts/microsoft-ties-deutz-serdia-hack-to-agentic-offensive-framework"
+        }
+      ]
+    },
+    {
+      "title": "Falsche Jobangebote: Anthropic, OpenAI und Meta legen russisches Anwerbenetz offen",
+      "summary": "Anthropic hat mindestens zwölf Claude-Konten einer in Moskau registrierten Softwarefirma mit rund 50 Beschäftigten gesperrt. Das Netzwerk warb Arbeitssuchende vor allem aus Afrika und Lateinamerika mit Versprechen auf zivile Tätigkeiten an; laut Anthropic zeigen die Unterlagen, dass die Angeworbenen für den Fronteinsatz im russischen Militär vorgesehen waren. OpenAI und Meta hatten dieselbe Kampagne erkannt und ebenfalls Konten blockiert.",
+      "forUs": "KI macht gefälschte Stellenangebote billig und glaubwürdig – das schadet dem Vertrauen in seriöse Personaldienstleister. Es lohnt sich, eigene Kanäle und Anzeigen klar erkennbar zu machen und Kandidaten bei Hinweisen auf Fake-Angebote unter dem eigenen Namen ernst zu nehmen.",
+      "sources": [
+        {
+          "label": "The Neuron: Everything that happened in AI – December 16, 2026",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+        },
+        {
+          "label": "AI Weekly: Anthropic disrupts Skala Technologies recruitment front",
+          "url": "https://aiweekly.co/alerts/anthropic-disrupts-skala-technologies-recruitment-front"
+        }
+      ]
+    },
+    {
+      "title": "Agenten am Computer: Vorreiter-Firmen nutzen sie siebenmal häufiger, Google macht seinen gratis",
+      "summary": "Ein neuer OpenAI-Bericht zur Unternehmens-KI zeigt, dass führende Organisationen siebenmal so häufig wie durchschnittliche regelmäßig Agenten einsetzen, die im Browser oder am Computer Aufgaben erledigen; auch bei typischen Firmen hat sich diese Nutzung binnen eines Jahres mehr als verdoppelt. Parallel hat Google seine Computer-Nutzung in Gemini für berechtigte Privatkonten kostenlos gemacht: Der Agent klickt, scrollt und tippt in einem Fenster im Hintergrund. Das Angebot startet zunächst auf Englisch in den USA, Indien, Japan und Südkorea, nicht in Deutschland. Es handelt sich um Herstellerangaben, unabhängige Zahlen fehlen.",
+      "forUs": "Agenten, die selbst Formulare ausfüllen und Webportale bedienen, verändern Routinearbeit im Büro – auch in Recruiting und Vertrieb. Wer solche Werkzeuge testet, sollte vorher klären, welche Daten und Konten der Agent sehen darf.",
+      "learn": [
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk zur KI-Verordnung",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenAI: Enterprise AI in 2027",
+          "url": "https://openai.com/index/enterprise-ai-in-2027/"
+        },
+        {
+          "label": "AI Weekly: Gemini computer use goes free in US, India, Japan, South Korea",
+          "url": "https://aiweekly.co/alerts/gemini-computer-use-goes-free-in-us-india-japan-south-korea"
+        }
+      ]
+    },
+    {
+      "title": "KI-gestützte Angriffe werden konkret: US-Versicherer meldet Vorfall, OpenAI zeigt lernende Exploits",
+      "summary": "Der US-Versicherer Allstate hat in einer Pflichtmitteilung an die Börsenaufsicht vom 15. Dezember einen Ausfall rund um Thanksgiving mit einem KI-gestützten Cyberangriff in Verbindung gebracht; verdächtige Aktivitäten reichen bis zum 18. November zurück. Das Unternehmen nahm Antragsstrecken vom Netz und entschädigt betroffene Vertreter. Am selben Tag veröffentlichte OpenAI Forschung, nach der ein auf Sicherheit spezialisiertes Modell einen Angriff auf einen verwundbaren Webserver noch während der Ausführung anpassen konnte. Das könnte die Zeit verkürzen, die Firmen zum Einspielen von Sicherheitsupdates bleibt.",
+      "forUs": "Schnelles Patchen und klare Notfallprozesse werden für Kunden zur Pflicht – das betrifft auch Projekte, die eigentlich nichts mit Sicherheit zu tun haben. Für Personaldienstleister heißt es: Freelancer-Zugänge zu Kundensystemen sauber verwalten und zeitnah entziehen.",
+      "learn": [
+        {
+          "label": "BSI: Themenseite Künstliche Intelligenz für Unternehmen",
+          "url": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Weekly: Allstate SEC filing ties outage to AI-driven cyberattack",
+          "url": "https://aiweekly.co/alerts/allstate-sec-filing-confirms-nov-18-ai-driven-cyberattack-names-athene-metlife"
+        },
+        {
+          "label": "The Neuron: Everything that happened in AI – December 16, 2026",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Komplexität beherrschen entscheidet – KI treibt sie mit an",
+      "text": "Der PMI-Bericht „Pulse of the Profession 2026“ (Mai 2026, Studie) zeigt: Teams, die mit Komplexität gut umgehen, erreichen eine Erfolgsquote von 88 Prozent, schwache Teams nur 14 Prozent. 81 Prozent der Projektprofis sagen, Projekte seien komplexer geworden; schnellere Technik- und Werkzeugzyklen gehören zu den Hauptgründen. Laut PMI sehen Führungskräfte KI eher als äußere Umwälzung, während Projektteams sie als zusätzliche Last bei der Umsetzung erleben.",
+      "tip": "PM-Kandidaten fragen, wie sie mit sich schnell ändernden Werkzeugen und Rahmenbedingungen umgehen, etwa mit Szenarioplanung – laut PMI nutzt die nur etwa jeder Fünfte. Erfahrung mit komplexen Vorhaben und KI-Einführungen gehört sichtbar ins Profil.",
+      "sources": [
+        {
+          "label": "PMI: Why Complex Projects Fail – Pulse of the Profession 2026 (12.05.2026)",
+          "url": "https://www.pmi.org/about/press-media/2026/pulse-why-complex-projects-fail-best-practices-are-not-enough-system-thinking"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Fünf Leitplanken für KI-Agenten",
+      "text": "Ein Vortrag vor der BCS-Fachgruppe Business Change (Juli 2026, Fachvortrag, keine Studie) beschreibt den Wandel der BA-Rolle: weg vom Abarbeiten von Aufgaben, hin zum Festlegen von Zielen und Grenzen, die KI-Agenten umsetzen. Vorgeschlagen werden fünf Steuerungsebenen – Identität und Befugnisse eines Agenten, Aufgabenverträge, Kommunikationsregeln, Kontrollpunkte mit menschlicher Prüfung und Regeln für das Gedächtnis. Unsichere oder riskante Entscheidungen sollen stets an Menschen gehen.",
+      "tip": "BA-Kandidaten fragen, ob sie schon Aufgaben oder Regeln für KI-Agenten definiert haben und wie sie menschliche Prüfpunkte einbauen. Begriffe wie Governance, Human in the Loop und Multi-Agenten-Systeme im Profil konkret mit Projekten belegen lassen.",
+      "sources": [
+        {
+          "label": "BCS: Business Analysis in the Era of Agentic AI (28.07.2026, PDF)",
+          "url": "https://www.bcs.org/media/ilknugf2/bcs-business-change-business-analysis-in-the-era-of-agentic-ai-v11.pdf"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Wenn Jira-Tickets zu Arbeitsaufträgen für Agenten werden",
+      "text": "Mit „Agents in Jira“ können Teams Aufgaben direkt an KI-Agenten zuweisen, die sie dann selbstständig bearbeiten oder vorbereiten; die Agenten greifen dafür auf Atlassians Teamwork Graph zu, der Aufgaben, Dokumente, Personen und Systeme verknüpft. Laut heise ist die Funktion allgemein verfügbar. Damit wird ein Ticket faktisch zur Arbeitsanweisung an eine Maschine – unklare Anforderungen und fehlende Akzeptanzkriterien schlagen direkt auf das Ergebnis durch.",
+      "tip": "RE-Kandidaten fragen, wie sie Tickets und Akzeptanzkriterien so formulieren, dass auch ein Agent sie korrekt umsetzt. Kunden mit Atlassian Cloud dürften zunehmend REs suchen, die Backlog-Qualität für Mensch und KI sicherstellen.",
+      "learn": [
+        {
+          "label": "Atlassian AI Trust Center (Datenverarbeitung, Modelle, Admin-Einstellungen)",
+          "url": "https://www.atlassian.com/trust/ai",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "heise: Jira tickets for AI – Atlassian lets agents take over",
+          "url": "https://heise.de/-11287380"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für Personaldienstleister bedeutet",
+    "points": [
+      "KI-gestützte Angriffe treffen auch deutsche Zulieferer: Sicherheitsbewusstsein wird für alle Rollen wichtiger, Zugänge von Freelancern zu Kundensystemen gehören sauber verwaltet.",
+      "Gefälschte Stellenangebote werden mit KI massenhaft erzeugt – klare, überprüfbare Kanäle und schnelle Reaktion auf Missbrauch des eigenen Namens schützen den Ruf.",
+      "Agenten übernehmen Klickarbeit und Tickets: Gefragt sind Consultants, die Aufgaben für KI präzise beschreiben, Rechte begrenzen und Ergebnisse prüfen."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Security Blog (14.12.2026)",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+      },
+      {
+        "label": "The Neuron: Everything that happened in AI – December 16, 2026",
+        "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Agents in Jira (Atlassian Rovo)",
+      "tip": "Einfache Tickets testweise einem Agenten zuweisen und prüfen, wie gut er mit der vorhandenen Beschreibung zurechtkommt – ein guter Test für die Qualität der eigenen Tickets. Vorher mit der Administration klären, welche Daten Rovo verarbeiten darf und wie der verbrauchsabhängige KI-Verbrauch abgerechnet wird.",
+      "url": "https://support.atlassian.com/rovo/kb/rovo-capabilities-and-features-for-atlassian-cloud/"
+    },
+    {
+      "name": "Galileo (Beta)",
+      "tip": "Neue App, die Unterhaltungen aus ChatGPT, Claude, Gemini und Copilot importiert und durchsuchbar macht. Nur für private Chats ohne Kunden- oder Bewerberdaten ausprobieren – dabei werden komplette Gesprächsverläufe an einen weiteren Anbieter gegeben.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+    }
+  ]
+},
+{
   "date": "2026-12-16",
   "headline": "Anthropic misst: KI steigert Produktivität, Jobs bleiben stabil – 43.000 Agenten bei 5.300 Beschäftigten – und Datenschützer verbinden DSGVO und KI-Verordnung",
   "intro": "Zwei neue Anthropic-Berichte zeigen, wie KI die Arbeit verändert: in der US-Wirtschaft messbar produktiver, im eigenen Haus mit Zehntausenden Agenten. Dazu kommen eine praxisnahe Auslegungshilfe deutscher Datenschützer und mehr menschliche Kontrolle bei KI-Bewertungen im Recruiting.",

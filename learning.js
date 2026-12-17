@@ -32,6 +32,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-17",
+        "title": "Falsche Jobangebote: Anthropic, OpenAI und Meta legen russisches Anwerbenetz offen"
+      },
+      {
         "date": "2026-12-07",
         "title": "MIT-Studie: KI-polierte Bewerbungen verlieren an Aussagekraft – Berufseinsteiger zahlen den Preis"
       },
@@ -490,6 +494,14 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-17",
+        "title": "Microsoft: KI-Angriffswerkzeug kaperte Updates einer DEUTZ-Diagnose-Software"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "KI-gestützte Angriffe werden konkret: US-Versicherer meldet Vorfall, OpenAI zeigt lernende Exploits"
+      },
+      {
         "date": "2026-12-15",
         "title": "OpenAI „Skydive“: ChatGPT bedient den Computer per Sprachbefehl"
       },
@@ -662,6 +674,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-17",
+        "title": "Requirements Engineering: Wenn Jira-Tickets zu Arbeitsaufträgen für Agenten werden"
+      },
+      {
         "date": "2026-12-11",
         "title": "Business Analyse: Eine Analystin, fünf Rovo-Agenten"
       },
@@ -727,6 +743,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-17",
+        "title": "Projektmanagement: Komplexität beherrschen entscheidet – KI treibt sie mit an"
+      },
       {
         "date": "2026-12-16",
         "title": "Projektmanagement: 62 Prozent nutzen KI – doch Erfolg hängt an Entscheidungen"
@@ -893,6 +913,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-17",
+        "title": "Business Analyse: Fünf Leitplanken für KI-Agenten"
+      },
       {
         "date": "2026-12-16",
         "title": "Business Analyse: „Kontext kuratieren“ statt Prompts schreiben"

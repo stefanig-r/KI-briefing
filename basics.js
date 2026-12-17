@@ -1,6 +1,6 @@
 // KI-Briefing – Grundwissen (fester Tab). Wird nur bei Bedarf von Hand aktualisiert.
 window.KI_BRIEFING_BASICS = {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "rules": [
     {"title": "KI macht Fehler – immer prüfen", "text": "KI-Antworten klingen überzeugend, können aber falsch oder erfunden sein. Zahlen, Namen, Fakten und Quellen vor der Weitergabe immer kontrollieren."},
     {"title": "Keine Kunden- oder Personendaten in fremde Tools", "text": "Kundennamen, Lebensläufe, Kontaktdaten oder Vertragsdetails nur in Tools eingeben, die intern freigegeben sind. Im Zweifel vorher anonymisieren."},
@@ -147,6 +147,16 @@ window.KI_BRIEFING_BASICS = {
     }
   ],
   "glossary": [
+    {
+      "term": "Infostealer (Datendieb-Programm)",
+      "def": "Schadprogramm, das unbemerkt gespeicherte Passwörter, Sitzungs-Cookies und andere Zugangsdaten von einem Rechner sammelt und an Angreifer schickt. Mit gestohlenen Cookies können Angreifer sich teils sogar ohne Passwort in Konten einloggen.",
+      "added": "2026-12-17"
+    },
+    {
+      "term": "Exploit",
+      "def": "Ein Programm oder eine Methode, die eine konkrete Sicherheitslücke in Software ausnutzt, um etwa Zugriff auf ein System zu erlangen. Sobald ein Exploit existiert, wird schnelles Einspielen von Sicherheitsupdates besonders wichtig.",
+      "added": "2026-12-17"
+    },
     {"term":"Recall (Trefferquote)","def":"Maß dafür, wie viele der tatsächlich vorhandenen Treffer eine KI findet, zum Beispiel wie viele fehlende Anforderungen sie aufdeckt. Ein hoher Recall sagt noch nichts darüber, wie genau die gefundenen Ergebnisse sind.","added":"2026-12-15"},
     {"term":"System Card (Sicherheitsdokumentation eines Modells)","def":"Ein Bericht, den KI-Anbieter zu einem neuen Modell veröffentlichen. Er beschreibt, wie das Modell getestet wurde, welche Risiken der Anbieter sieht und welche Schutzmaßnahmen gelten – es ist eine Selbstauskunft, keine unabhängige Prüfung.","added":"2026-12-14"},
     {"term":"Forward Deployed Engineer (Ingenieur beim Kunden)","def":"Ein Techniker, der nicht im eigenen Büro, sondern direkt beim Kunden arbeitet und dort eine Software – heute oft KI – in die bestehenden Abläufe einbaut. Er verbindet Entwicklung, Beratung und Betrieb in einer Rolle.","added":"2026-12-11"},
