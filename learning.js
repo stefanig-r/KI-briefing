@@ -140,6 +140,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-18",
+        "title": "EU-Kommission schlägt „Quality Jobs Act“ vor: Algorithmen dürfen nicht über Kündigungen entscheiden"
+      },
+      {
         "date": "2026-12-16",
         "title": "„AI-Bridge“: Datenschützer zeigen, wie DSGVO und KI-Verordnung zusammen gelten"
       },
@@ -417,6 +421,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-18",
+        "title": "Freelancer-Kompass 2027: 79 Prozent nutzen KI täglich – netto bleiben rund fünf Stunden pro Woche"
+      },
+      {
         "date": "2026-12-14",
         "title": "Anthropic: Risiko durch KI, die KI-Forschung selbst vorantreibt, jetzt „ungewiss“"
       },
@@ -493,6 +501,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-18",
+        "title": "Business Analyse: Vor dem KI-Agenten kommt die saubere Abgrenzung"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Google „Gemini Titanium“: KI-Modell spürt Sicherheitslücken auf – nur für ausgewählte Partner"
+      },
       {
         "date": "2026-12-17",
         "title": "Microsoft: KI-Angriffswerkzeug kaperte Updates einer DEUTZ-Diagnose-Software"
@@ -674,6 +690,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-18",
+        "title": "Projektmanagement: Anbieter zählen KI-Nutzer, Kunden zählen echte Einführungen"
+      },
+      {
         "date": "2026-12-17",
         "title": "Requirements Engineering: Wenn Jira-Tickets zu Arbeitsaufträgen für Agenten werden"
       },
@@ -743,6 +763,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-18",
+        "title": "Projektmanagement: Anbieter zählen KI-Nutzer, Kunden zählen echte Einführungen"
+      },
       {
         "date": "2026-12-17",
         "title": "Projektmanagement: Komplexität beherrschen entscheidet – KI treibt sie mit an"
@@ -1057,6 +1081,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-18",
+        "title": "Requirements Engineering: Wo KI im Anforderungsmanagement schon trägt – und wo nicht"
+      },
       {
         "date": "2026-12-16",
         "title": "Requirements Engineering: KI prüft Form schnell, Experten urteilen über Inhalt"

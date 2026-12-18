@@ -3,6 +3,95 @@
 window.KI_BRIEFING_RECAPS = [
 {
   "type": "week",
+  "id": "2026-W51",
+  "label": "KW 51 · 14.–18. Dezember 2026",
+  "headline": "Agenten übernehmen den Bildschirm, Angriffe mit KI werden real – und Europa zieht Grenzen für Algorithmen am Arbeitsplatz",
+  "summary": "OpenAI und Google brachten Agenten, die stundenlang arbeiten oder den Computer selbst bedienen, und Studien zeigen, dass Vorreiter-Firmen sie bereits breit nutzen. Zugleich wurden erstmals größere Angriffe bekannt, bei denen KI mitwirkte, auch über Software eines deutschen Herstellers. Für den Arbeitsmarkt gab es Zahlen zu Produktivität und Freelancer-Alltag, und Brüssel sowie deutsche Datenschützer schärften die Regeln für KI bei der Arbeit.",
+  "top": [
+    {
+      "title": "Agenten arbeiten länger und bedienen den Rechner selbst",
+      "text": "OpenAI veröffentlichte GPT-6.3 Astra mit einem Langzeitmodus und die Sprachsteuerung Skydive, Google startete einen Alltagsagenten in der Gemini-App. Ein OpenAI-Bericht zeigt, dass Vorreiter-Firmen Agenten am Computer siebenmal häufiger nutzen als der Durchschnitt.",
+      "sources": [
+        {
+          "label": "Thurrott: OpenAI releases GPT-6.3 Astra",
+          "url": "https://www.thurrott.com/a-i/344788/openai-releases-new-gpt-6-3-astra-flagship-model"
+        },
+        {
+          "label": "OpenAI: Enterprise AI in 2027",
+          "url": "https://openai.com/index/enterprise-ai-in-2027/"
+        }
+      ]
+    },
+    {
+      "title": "KI-gestützte Angriffe treffen Unternehmen – auch in Deutschland",
+      "text": "Microsoft ordnete einen Lieferkettenangriff über Updates einer DEUTZ-Diagnose-Software einem agentischen Angriffswerkzeug zu, ein Wurm nutzte KI-Programmierhelfer aus, und ein US-Versicherer meldete einen KI-gestützten Angriff. Google stellte mit Gemini Titanium zugleich ein Modell für die Abwehr vor.",
+      "sources": [
+        {
+          "label": "Microsoft Security Blog: Agentic offensive framework used in software supply chain attack",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+        },
+        {
+          "label": "The Neuron: Everything that happened in AI – December 17, 2026",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Arbeitsmarkt: Mehr Produktivität, stabile Jobs – und netto fünf Stunden Ersparnis",
+      "text": "Anthropics Wirtschaftsindex sieht in KI-nahen US-Branchen deutlich schnelleres Produktivitätswachstum, aber bisher keinen Effekt auf die Arbeitslosigkeit; beim Berufseinstieg wird weniger eingestellt. Der Freelancer-Kompass 2027 zeigt: Freelancer sparen mit KI viel Zeit, stecken aber gut die Hälfte davon wieder in Prüfung und Nacharbeit.",
+      "sources": [
+        {
+          "label": "Anthropic: Economic Index December 2026 report",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "label": "freelancermap: Freelancer-Trends 2027 (16.12.2026)",
+          "url": "https://www.freelancermap.de/blog/freelancer-trends-2027/"
+        }
+      ]
+    },
+    {
+      "title": "Regeln für KI bei der Arbeit werden konkreter",
+      "text": "Die Datenschutzbehörden aus Hamburg und Schleswig-Holstein zeigten mit „AI-Bridge“, wie DSGVO und KI-Verordnung zusammenwirken. Die EU-Kommission schlug mit dem Quality Jobs Act vor, dass Algorithmen nicht über Kündigungen entscheiden dürfen und Beschäftigte eine menschliche Überprüfung verlangen können.",
+      "sources": [
+        {
+          "label": "Tagesspiegel Background: Die AI-Bridge steht",
+          "url": "https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-ai-bridge-steht"
+        },
+        {
+          "label": "European Commission: Commission proposes Quality Jobs Act (15.12.2026)",
+          "url": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en"
+        }
+      ]
+    },
+    {
+      "title": "Recruiting zwischen KI-Agenten und Betrug",
+      "text": "Laut Bitkom nutzen erst 5 Prozent der Unternehmen KI in der Personalarbeit, der Verband legte einen Leitfaden zu HR-Agenten vor. Gleichzeitig deckten Anthropic, OpenAI und Meta ein Netzwerk auf, das mit KI gefälschte Stellenangebote verbreitete – Transparenz und überprüfbare Kanäle gewinnen an Gewicht.",
+      "sources": [
+        {
+          "label": "Bitkom: So weit sind KI-Agenten im Personalwesen",
+          "url": "https://www.bitkom.org/Presse/Presseinformation/Wenn-KI-das-Bewerbungsgespraech-fuehrt-So-weit-sind-KI-Agenten-im-Personalwesen"
+        },
+        {
+          "label": "AI Weekly: Anthropic disrupts recruitment front",
+          "url": "https://aiweekly.co/alerts/anthropic-disrupts-skala-technologies-recruitment-front"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "Agenten werden vom Experiment zum Arbeitsmittel: Sie erhalten Tickets, bedienen Oberflächen und arbeiten stundenlang ohne Aufsicht.",
+    "Sicherheit wird zur Querschnittsaufgabe: KI beschleunigt Angriffe ebenso wie die Abwehr, Lieferketten und Zugänge rücken in den Fokus.",
+    "Zwischen Anbieterzahlen und echter Einführung klafft eine Lücke: Viele Firmen haben KI-Funktionen, aber noch keine Regeln und keine breite Nutzung."
+  ],
+  "forUs": [
+    "Einführungs- und Governance-Erfahrung (Rechte, Freigaben, Prüfung von KI-Ergebnissen) gehört bei PM, BA und RE sichtbar ins Profil.",
+    "KI im Recruiting braucht Transparenz und menschliche Überprüfung – das verlangen Bewerber, Datenschützer und künftig auch das EU-Recht.",
+    "KI-Regeln vor Projektstart mit Kunden und Freelancern klären: Das schützt vor Datenschutzproblemen und schafft Vertrauen."
+  ]
+},
+{
+  "type": "week",
   "id": "2026-W50",
   "label": "KW 50 · 7.–11. Dezember 2026",
   "headline": "Die Woche der persönlichen KI-Agenten – und der Fragen, wem man ihnen trauen kann",

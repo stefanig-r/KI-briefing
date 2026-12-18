@@ -1,6 +1,6 @@
 // KI-Briefing – Grundwissen (fester Tab). Wird nur bei Bedarf von Hand aktualisiert.
 window.KI_BRIEFING_BASICS = {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "rules": [
     {"title": "KI macht Fehler – immer prüfen", "text": "KI-Antworten klingen überzeugend, können aber falsch oder erfunden sein. Zahlen, Namen, Fakten und Quellen vor der Weitergabe immer kontrollieren."},
     {"title": "Keine Kunden- oder Personendaten in fremde Tools", "text": "Kundennamen, Lebensläufe, Kontaktdaten oder Vertragsdetails nur in Tools eingeben, die intern freigegeben sind. Im Zweifel vorher anonymisieren."},
@@ -147,6 +147,11 @@ window.KI_BRIEFING_BASICS = {
     }
   ],
   "glossary": [
+    {
+      "term": "Algorithmisches Management",
+      "def": "Steuerung von Beschäftigten durch Software, die Aufgaben verteilt, Leistung bewertet oder Entscheidungen über Personen vorbereitet oder trifft. Die EU will dafür Erklärpflichten und eine Überprüfung durch Menschen vorschreiben.",
+      "added": "2026-12-18"
+    },
     {
       "term": "Infostealer (Datendieb-Programm)",
       "def": "Schadprogramm, das unbemerkt gespeicherte Passwörter, Sitzungs-Cookies und andere Zugangsdaten von einem Rechner sammelt und an Angreifer schickt. Mit gestohlenen Cookies können Angreifer sich teils sogar ohne Passwort in Konten einloggen.",

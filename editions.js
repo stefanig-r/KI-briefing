@@ -2,6 +2,163 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-18",
+  "headline": "EU will Algorithmen bei Kündigungen das letzte Wort verbieten, Freelancer sparen mit KI netto rund fünf Stunden pro Woche – und Google baut eine KI für die Cyberabwehr",
+  "intro": "Die EU-Kommission hat mit dem „Quality Jobs Act“ Regeln für KI-gestützte Steuerung am Arbeitsplatz vorgeschlagen, und eine große Umfrage unter Freelancern im DACH-Raum zeigt, wie viel KI im Alltag wirklich bringt. Dazu kommen ein neues Google-Modell, das Sicherheitslücken findet, und eine Klage von vier US-Bundesstaaten gegen große KI-Anbieter.",
+  "news": [
+    {
+      "title": "EU-Kommission schlägt „Quality Jobs Act“ vor: Algorithmen dürfen nicht über Kündigungen entscheiden",
+      "summary": "Die EU-Kommission hat am 15. Dezember den Entwurf einer Richtlinie vorgelegt, die unter anderem den Einsatz von Algorithmen zur Steuerung von Beschäftigten regelt; nach Kommissionsangaben könnte das rund 48 Millionen Menschen in der EU betreffen. Kündigungen und erhebliche Disziplinarmaßnahmen dürfen danach nicht von Algorithmen entschieden werden, Beschäftigte können wichtige algorithmische Entscheidungen erklären und von einem Menschen überprüfen lassen. Verboten werden soll etwa, mit solchen Systemen sensible Merkmale abzuleiten oder vorherzusagen, wie sich Beschäftigte verhalten. Der Entwurf enthält außerdem ein Recht auf Nichterreichbarkeit und Haftungsregeln für Subunternehmerketten in einzelnen Branchen; Parlament und Rat beraten nun, danach hätten die Staaten zwei Jahre zur Umsetzung.",
+      "forUs": "Wer KI zur Steuerung, Bewertung oder Einsatzplanung von Menschen nutzt, muss sich auf Erklär- und Überprüfungspflichten einstellen – das betrifft HR-Software bei Kunden ebenso wie eigene Werkzeuge. Für Projekte rund um HR-Systeme und KI-Governance entsteht Bedarf an BA und RE, die solche Anforderungen sauber umsetzen.",
+      "learn": [
+        {
+          "label": "EU-Kommission: Factsheet zum Quality Jobs Act",
+          "url": "https://employment-social-affairs.ec.europa.eu/document/download/651e3bba-cfa7-4cb8-859d-2d18fc23d3d7_en",
+          "lang": "EN"
+        },
+        {
+          "label": "EU-Kommission: Überblick „Quality jobs for companies and workers“",
+          "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "European Commission: Commission proposes Quality Jobs Act (15.12.2026)",
+          "url": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en"
+        },
+        {
+          "label": "Staffing Industry Analysts: EU proposes new rules on AI at work and subcontracting",
+          "url": "https://www.staffingindustry.com/news/global-daily-news/eu-proposes-new-rules-on-ai-at-work-and-subcontracting"
+        }
+      ]
+    },
+    {
+      "title": "Freelancer-Kompass 2027: 79 Prozent nutzen KI täglich – netto bleiben rund fünf Stunden pro Woche",
+      "summary": "Laut dem am 16. Dezember vorgestellten Freelancer-Kompass 2027 von freelancermap (3.267 Befragte im DACH-Raum, erhoben im November) nutzen rund 79 Prozent der Freelancer täglich KI-Werkzeuge. Sie sparen damit nach eigener Einschätzung etwa 11,6 Stunden pro Woche, stecken davon aber rund 6,2 Stunden wieder ins Prüfen und Nacharbeiten. Ein Fünftel hat mindestens einen Auftrag verloren, weil Kunden die Arbeit selbst mit KI erledigten, ein gutes Viertel bekam dagegen Aufträge, die es ohne KI nicht gegeben hätte. Nur 17 Prozent arbeiten für Kunden mit klaren, praxistauglichen KI-Regeln; die Projektanfragen auf der Plattform stiegen 2026, bei Management und Beratung gingen sie leicht zurück.",
+      "forUs": "KI-Nutzung ist bei Freelancern Standard – unterscheiden wird künftig, wer Ergebnisse zuverlässig prüft und die Regeln des Kunden kennt. Da den meisten Kunden klare KI-Vorgaben fehlen, lohnt es sich, das vor Projektstart aktiv zu klären und im Vertrag festzuhalten.",
+      "learn": [
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk mit Hilfen zur KI-Kompetenz",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "freelancermap: Freelancer-Trends 2027 (16.12.2026)",
+          "url": "https://www.freelancermap.de/blog/freelancer-trends-2027/"
+        }
+      ]
+    },
+    {
+      "title": "Google „Gemini Titanium“: KI-Modell spürt Sicherheitslücken auf – nur für ausgewählte Partner",
+      "summary": "Google hat am 16. Dezember Gemini Titanium vorgestellt, ein Modell, das Schwachstellen in Software findet, bei der Behebung hilft und Angriffe simuliert, um Abwehrmaßnahmen zu testen. Nach Google-Angaben fand das Chrome-Team damit 140 bisher unbekannte Lücken; in einem Test des Sicherheitsanbieters Wiz entdeckte es in 15 Minuten einen Zugangsweg in eine Cloud-Umgebung, den zuvor über 370 Stunden Agentenarbeit nicht gefunden hatten. Zugang gibt es nur über ein beschränktes Programm für geprüfte Partner. Der Start fällt in eine Woche, in der mehrere Angriffe bekannt wurden, die mit KI-Unterstützung durchgeführt worden sein sollen.",
+      "forUs": "Angreifer und Verteidiger setzen gleichermaßen auf KI – Sicherheitsprojekte werden dadurch schneller, aber auch anspruchsvoller zu steuern. Gefragt sind Projektleitungen und Analysten, die Sicherheitsergebnisse priorisieren und in Maßnahmenpläne übersetzen können.",
+      "learn": [
+        {
+          "label": "AWS Prescriptive Guidance: Vertrauen in KI-Agenten durch Identität, Leitplanken und Nachvollziehbarkeit",
+          "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-operationalizing-agentic-ai/focus-areas-trust.html",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Neuron: Everything that happened in AI – December 17, 2026",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+        },
+        {
+          "label": "Daimonia: Daily AI News – December 17, 2026",
+          "url": "https://daimonia.ai/ai-news/2026-12-17/"
+        }
+      ]
+    },
+    {
+      "title": "Vier US-Bundesstaaten verklagen große KI-Anbieter und fordern unabhängige Sicherheitsprüfungen",
+      "summary": "Die Generalstaatsanwälte von vier US-Bundesstaaten haben mehrere KI-Unternehmen verklagt, darunter OpenAI, Anthropic, Google und Meta. Sie verlangen unabhängige Sicherheitsprüfungen fortgeschrittener Modelle und einen Stopp für Training oder Veröffentlichung besonders riskanter Systeme, bis deren Sicherheit belegt ist. Im Zusammenhang damit erhoben frühere Forschende von OpenAI und Anthropic den Vorwurf, Wettbewerbsdruck habe Sicherheitsentscheidungen aufgeweicht; Anthropic weist die Vorwürfe der Klage zurück. Ausgang und Dauer des Verfahrens sind offen.",
+      "forUs": "Für den Arbeitsalltag ändert sich kurzfristig nichts, doch der Druck auf Anbieter, Sicherheit nachzuweisen, wächst – ähnlich wie in Europa über den AI Act. Kunden werden bei der Auswahl von KI-Werkzeugen stärker nach Prüfberichten und Nachweisen fragen.",
+      "sources": [
+        {
+          "label": "The Neuron: Everything that happened in AI – December 17, 2026",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+        },
+        {
+          "label": "Daimonia: Daily AI News – December 17, 2026",
+          "url": "https://daimonia.ai/ai-news/2026-12-17/"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Anbieter zählen KI-Nutzer, Kunden zählen echte Einführungen",
+      "text": "Eine Analyse der Futurum Group vom 30. November zeigt eine große Lücke: Atlassian meldet Rovo bei über 90 Prozent seiner großen Cloud-Kunden im Einsatz, doch in einer Futurum-Befragung gaben nur gut 18 Prozent der Atlassian-Kunden an, die KI tatsächlich unternehmensweit zu nutzen oder eingeführt zu haben. Bei keinem der untersuchten Anbieter von Arbeits- und Projektmanagement-Software lag dieser Wert über einem Drittel. Anbieter zählen einzelne KI-Aktionen, Kunden fragen, ob die Einführung wirklich gelungen ist.",
+      "tip": "Bei PM-Kandidaten nachfragen, ob sie KI-Funktionen in Jira, Smartsheet oder Planner wirklich im Team eingeführt haben – mit Schulung, Regeln und messbarem Nutzen – statt sie nur ausprobiert zu haben. Genau diese Einführungserfahrung ist bei Kunden knapp.",
+      "sources": [
+        {
+          "label": "Futurum Group: Work Management Vendors Count AI Users, but Buyers Count Rollouts (30.11.2026)",
+          "url": "https://futurumgroup.com/insights/work-management-vendors-count-ai-users-but-buyers-count-rollouts/"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Vor dem KI-Agenten kommt die saubere Abgrenzung",
+      "text": "AWS beschreibt in seinem Rahmenwerk „Trust in Depth“ (Fachbeitrag vom Oktober, im Dezember ergänzt) vier Schritte, um KI-Agenten mehr Selbstständigkeit zu geben: festlegen, wofür der Agent da ist und was er nie tun darf, jedem Agenten eine eigene Identität geben, Grenzen außerhalb des Agenten durchsetzen und alle Aktionen protokollieren. Den ersten Schritt – Zweck, erlaubte Daten und Werkzeuge sowie die Entscheidungen, die beim Menschen bleiben – nennt AWS den wichtigsten und den günstigsten Ort, Fehler zu beheben. Empfohlen wird, mit einem Agenten, einem Ablauf und einer überprüfbaren Grenze zu starten.",
+      "tip": "Diese Abgrenzung ist klassische Analysearbeit: BA-Kandidaten fragen, ob sie schon Rollen, Rechte und Entscheidungsgrenzen für Automatisierungen oder Agenten beschrieben haben. Solche Erfahrung gehört ausdrücklich ins Profil.",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog: Trust in depth – giving agents more autonomy without losing control",
+          "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-giving-agents-more-autonomy-without-losing-control/"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Wo KI im Anforderungsmanagement schon trägt – und wo nicht",
+      "text": "Ein Fachbeitrag des Anbieters Jama Software (April 2026, Herstellersicht) ordnet ein, wo KI im Anforderungsmanagement ausgereift ist: am weitesten sind automatische Qualitätsprüfungen von Anforderungen nach Regeln wie EARS sowie das Aktuellhalten von Verknüpfungen zwischen Anforderungen und Tests. Schwächen sieht der Beitrag bei unvollständigen Trainingsdaten, erfundenen Inhalten und Normen für sicherheitskritische Systeme, die nicht für KI geschrieben wurden; menschliche Prüfung sei dort Pflicht. Für die Werkzeugauswahl empfiehlt er einen Pilot mit einem einzelnen Anforderungssatz und die Messung, ob Reviews kürzer werden.",
+      "tip": "RE-Kandidaten fragen, ob sie Anforderungsvorlagen wie EARS kennen und KI-gestützte Qualitätsprüfungen in Tools wie Jama oder Polarion genutzt haben. Bei Kunden aus regulierten Branchen ist der Nachweis wichtig, wie KI-Ergebnisse geprüft und dokumentiert wurden.",
+      "sources": [
+        {
+          "label": "Jama Software: AI in Requirements Management – Where It Works, Where It Doesn't",
+          "url": "https://www.jamasoftware.com/blog/ai-requirements-management/"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für Personaldienstleister bedeutet",
+    "points": [
+      "KI bei Personalentscheidungen wird in der EU weiter reguliert: Erklärbarkeit und menschliche Überprüfung sollten bei eigenen und bei Kunden-Tools schon jetzt mitgedacht werden.",
+      "Freelancer nutzen KI fast durchgängig, doch nur wenige Kunden haben klare Regeln – das vor Projektstart zu klären, schafft Vertrauen auf beiden Seiten.",
+      "Gefragt ist Einführungs- und Steuerungskompetenz: Consultants, die KI-Funktionen wirklich in Teams verankern und Agenten sauber abgrenzen, heben sich ab."
+    ],
+    "sources": [
+      {
+        "label": "European Commission: Commission proposes Quality Jobs Act (15.12.2026)",
+        "url": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en"
+      },
+      {
+        "label": "freelancermap: Freelancer-Trends 2027 (16.12.2026)",
+        "url": "https://www.freelancermap.de/blog/freelancer-trends-2027/"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Adobe Photoshop/Lightroom: Generative KI abschaltbar",
+      "tip": "Mit Photoshop 28.1 und den passenden Lightroom-Versionen lassen sich generative Funktionen per Einstellung abschalten, klassische Werkzeuge wie die Motivauswahl bleiben erhalten. Hilfreich für Kunden oder Teams, die generative KI aus Rechts- oder Markengründen ausschließen müssen; Plugins von Drittanbietern deckt der Schalter nicht ab.",
+      "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+    },
+    {
+      "name": "Freelancer-Kompass 2027 (Ergebnisse)",
+      "tip": "Die Zahlen zu KI-Nutzung, Zeitersparnis und fehlenden KI-Regeln bei Kunden eignen sich gut als Gesprächseinstieg mit Kunden und Kandidaten. Es handelt sich um Selbstauskünfte der Befragten.",
+      "url": "https://www.freelancermap.de/blog/freelancer-trends-2027/"
+    }
+  ]
+},
+{
   "date": "2026-12-17",
   "headline": "KI-gesteuerter Angriff trifft deutsche Diagnose-Software, KI-Labore decken falsche Jobangebote auf – und Agenten am PC werden Alltag",
   "intro": "Microsoft ordnet einen Lieferkettenangriff über ein Update des Motorenherstellers DEUTZ einem KI-Angriffswerkzeug zu, und ein US-Versicherer meldet ebenfalls einen KI-gestützten Angriff. Gleichzeitig zeigen Anthropic, OpenAI und Meta, wie KI für betrügerische Stellenangebote missbraucht wurde, während Agenten, die selbst am Computer klicken, in Unternehmen und bei Privatnutzern ankommen.",
