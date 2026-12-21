@@ -140,6 +140,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-21",
+        "title": "Neuer Wettbewerber: Toptal startet KI-Personaldienstleister „Staffing.com“"
+      },
+      {
         "date": "2026-12-18",
         "title": "EU-Kommission schlägt „Quality Jobs Act“ vor: Algorithmen dürfen nicht über Kündigungen entscheiden"
       },
@@ -245,6 +249,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-21",
+        "title": "OpenAI „GPT-Live-1.2“: ChatGPT hört, spricht und sieht gleichzeitig"
+      },
       {
         "date": "2026-12-16",
         "title": "„AI-Bridge“: Datenschützer zeigen, wie DSGVO und KI-Verordnung zusammen gelten"
@@ -502,6 +510,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-21",
+        "title": "Google „Gemini Helium“: Schnelleres Standardmodell für Gemini-App, Agent und Workspace"
+      },
+      {
         "date": "2026-12-18",
         "title": "Business Analyse: Vor dem KI-Agenten kommt die saubere Abgrenzung"
       },
@@ -690,6 +702,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-21",
+        "title": "Requirements Engineering: Atlassian beschreibt, was ein guter Auftrag an KI-Agenten enthalten muss"
+      },
+      {
         "date": "2026-12-18",
         "title": "Projektmanagement: Anbieter zählen KI-Nutzer, Kunden zählen echte Einführungen"
       },
@@ -763,6 +779,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-21",
+        "title": "Projektmanagement: Fast alle nutzen KI – aber nur knapp die Hälfte würde sie unbeaufsichtigt arbeiten lassen"
+      },
       {
         "date": "2026-12-18",
         "title": "Projektmanagement: Anbieter zählen KI-Nutzer, Kunden zählen echte Einführungen"
@@ -937,6 +957,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-21",
+        "title": "Business Analyse: BA-Anteil in IT-Abteilungen hat sich auf neuem, niedrigem Niveau eingependelt"
+      },
       {
         "date": "2026-12-17",
         "title": "Business Analyse: Fünf Leitplanken für KI-Agenten"

@@ -2,6 +2,161 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-21",
+  "headline": "Google macht Gemini Helium zum neuen Standardmodell, ChatGPT sieht im Gespräch durch die Kamera – und in Deutschland halbieren sich Stellen in KI-nahen Berufen",
+  "intro": "Kurz vor Weihnachten haben Google und OpenAI ihre Alltagsmodelle erneuert: schneller, günstiger und mit Blick durch die Handykamera. Dazu kommen eine Indeed-Auswertung zum deutschen Stellenmarkt und ein neuer KI-Personaldienstleister, der zeigt, wohin sich die Branche bewegt.",
+  "news": [
+    {
+      "title": "Google „Gemini Helium“: Schnelleres Standardmodell für Gemini-App, Agent und Workspace",
+      "summary": "Google hat am 18. Dezember Gemini Helium vorgestellt, den Nachfolger von Gemini 4 Hydrogen zum gleichen Preis. Das Modell läuft in der Gemini-App für alle Nutzer, in Gemini for business inklusive ausgewählter Workspace-Funktionen und ist Standardmodell des neuen Gemini-Agenten. Nach Google-Angaben erreicht es die Leistung des Vorgängers mit über 40 Prozent weniger erzeugtem Text und ist etwas robuster gegen versteckte Befehle (Prompt Injection): In einem Test gelangen 1,3 statt 3,7 Prozent der Angriffe. Alle Leistungsangaben stammen von Google selbst.",
+      "forUs": "Wer Gemini im Büro oder über Workspace nutzt, bekommt ohne eigenes Zutun ein neues Modell – Ergebnisse können sich dadurch leicht ändern, bewährte Prompts sollten kurz nachgetestet werden. Die geringere, aber nicht null betragende Angriffsquote zeigt: KI-Agenten mit Zugriff auf Mails und Dokumente brauchen weiter klare Grenzen.",
+      "learn": [
+        {
+          "label": "BSI: Themenseite Künstliche Intelligenz für Unternehmen",
+          "url": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Blog: Introducing Gemini Helium (18.12.2026)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "label": "9to5Google: Gemini Helium",
+          "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI „GPT-Live-1.2“: ChatGPT hört, spricht und sieht gleichzeitig",
+      "summary": "OpenAI hat ein neues Sprachmodell für ChatGPT veröffentlicht, das während eines Gesprächs gleichzeitig zuhören, antworten und über die Handykamera sehen kann. Es ist Standard für Plus-, Pro-, Business- und Enterprise-Nutzer; Live-Video und Bildschirmfreigabe gibt es in bezahlten Tarifen auf iOS und Android, Gratisnutzer erhalten eine abgespeckte Variante. OpenAI nennt selbst Grenzen: Schnelle Bewegungen können übersehen, kleiner Text falsch gelesen und ein ausgelassener Schritt fälschlich als erledigt gemeldet werden. Für Entwickler wird das Modell pro Gesprächsminute abgerechnet.",
+      "forUs": "Sprach- und Videoassistenten werden alltagstauglich, etwa für Schulungen, Support oder Vor-Ort-Begleitung – damit steigt aber das Risiko, dass vertrauliche Unterlagen oder Bildschirme ungewollt in die KI gelangen. Vor dem Einsatz im Kundenumfeld sollte klar sein, ob Kamera und Bildschirmfreigabe erlaubt sind.",
+      "learn": [
+        {
+          "label": "Datenschutzkonferenz: Orientierungshilfe KI und Datenschutz (PDF)",
+          "url": "https://www.datenschutz-bayern.de/dsbk-ent/DSK_OH_KI_und_Datenschutz.pdf",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI/TLDR: OpenAI GPT-Live-1.2 (Zusammenfassung der OpenAI-Ankündigung, 18.12.2026)",
+          "url": "https://ai-tldr.dev/de/releases/openai-gpt-live-1-2/"
+        }
+      ]
+    },
+    {
+      "title": "Indeed-Report: Stellen in stark KI-nahen Berufen seit 2022 mehr als halbiert – Ursache ist nicht nur KI",
+      "summary": "Laut dem Indeed-Trendreport „Arbeitsmarkt 2027“ vom 11. Dezember haben sich in Berufen, in denen KI mehr als zwei Drittel der Aufgaben verändern kann, die Stellenangebote seit dem Höchststand 2022 mehr als halbiert. Der Rückgang begann allerdings schon vor ChatGPT; Indeed nennt vor allem die Industrieschwäche, die viele IT-Stellen trifft, und betont, dass ein breiter Jobverlust durch KI bislang nicht belegt ist. Fast die Hälfte der Erwerbstätigen nutzt KI mindestens wöchentlich, jeder Vierte fürchtet, KI könne die eigene Tätigkeit übernehmen. Insgesamt gab es 2026 gut 9 Prozent weniger Stellenanzeigen, Einstiegsjobs gingen um fast 23 Prozent zurück.",
+      "forUs": "Der schwache Markt für IT- und Büroberufe hat mehrere Ursachen – im Kundengespräch lohnt es sich, nicht alles auf KI zu schieben. Wer Kandidaten berät, sollte KI-Erfahrung im Profil sichtbar machen, denn wöchentliche KI-Nutzung wird zunehmend vorausgesetzt.",
+      "sources": [
+        {
+          "label": "Indeed: Arbeitsmarkt 2027 – Trends für Deutschland (11.12.2026)",
+          "url": "https://de.indeed.com/news/releases/arbeitsmarkt-2027-trends-deutschland"
+        }
+      ]
+    },
+    {
+      "title": "Neuer Wettbewerber: Toptal startet KI-Personaldienstleister „Staffing.com“",
+      "summary": "Die Freelancer-Plattform Toptal hat mit Staffing.com einen Personaldienst gestartet, bei dem KI die Suche, Vorauswahl und das Matching übernimmt und menschliche Fachleute die Eignung der Kandidaten bestätigen. Nach eigenen Angaben durchsucht der Dienst über 3,7 Millionen eigene Profile sowie Kandidaten großer Jobbörsen und liefert passende Vorschläge in Tagen statt Wochen. Angeboten werden Zeitarbeit, Direktvermittlung und Programme an Standorten, zunächst vor allem für gewerbliche Berufe, Technik und Gesundheitswesen. Danach übernimmt der Dienst auch Einstellung, Onboarding und Lohnabrechnung.",
+      "forUs": "Das Modell „KI sucht, Mensch prüft“ wird zum Branchenstandard – auch für Vermittler von IT-Freelancern ist das ein Signal, wo Kunden künftig Tempo erwarten. Wer KI im Matching einsetzt, muss beachten, dass solche Systeme nach dem EU AI Act als Hochrisiko-KI gelten können.",
+      "learn": [
+        {
+          "label": "Bundesnetzagentur: KI-Service Desk mit Hilfen zu KI-Verordnung und KI-Kompetenz",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Toptal Press Center: Toptal Launches Staffing.com (02.12.2026)",
+          "url": "https://www.toptal.com/press-center/toptal-launches-staffing"
+        },
+        {
+          "label": "Unite.AI: Toptal launches Staffing.com with AI matching and human review",
+          "url": "https://unite.ai/toptal-launches-staffing-com-with-ai-matching-and-human-review"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Fast alle nutzen KI – aber nur knapp die Hälfte würde sie unbeaufsichtigt arbeiten lassen",
+      "text": "Der Projekt- und Portfoliomanagement-Report 2026 von Smartsheet (Herstellerstudie, 1.651 Befragte in sieben Ländern inklusive Deutschland, erhoben im Herbst 2025) zeigt: 97 Prozent nutzen KI bei der Arbeit, aber nur 46 Prozent trauen ihr zu, ohne menschliche Aufsicht zu handeln. Fast drei Viertel sorgen sich, dass ihre Rolle binnen fünf Jahren durch KI ersetzt werden könnte. Auffällig ist die Lücke zwischen Führungskräften, die KI fast alle nutzen, und Fachkräften, von denen knapp ein Drittel sie selten einsetzt.",
+      "tip": "Bei PM-Kandidaten nachfragen, wo sie KI-Ergebnisse bewusst prüfen und wo sie Automatisierung zulassen – diese Urteilsfähigkeit ist wertvoller als die bloße Nutzung. Im Profil konkret benennen, für welche Aufgaben (Planung, Statusberichte, Risiken) KI eingesetzt wurde.",
+      "sources": [
+        {
+          "label": "Smartsheet: 2026 Project and Portfolio Management Priorities Report",
+          "url": "https://www.smartsheet.com/ppm-priorities-report-2026"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: BA-Anteil in IT-Abteilungen hat sich auf neuem, niedrigem Niveau eingependelt",
+      "text": "Laut einer Auswertung des Beratungshauses Avasant (November 2026) lag der Anteil von Business Analysts an den IT-Beschäftigten 2023 im Median noch bei 8 Prozent, fiel 2024 auf 3,7 Prozent und bewegt sich seitdem stabil zwischen 3,4 und 3,8 Prozent. Avasant deutet das als neue Basis statt als anhaltenden Abwärtstrend. KI verändert vor allem die Aufgaben – Routinedokumentation fällt weg, dafür müssen BAs neue, KI-gestützte Prozesse zwischen Fachbereich und Technik übersetzen; teils übernehmen Product Owner und Datenanalysten BA-Arbeit.",
+      "tip": "BA-Profile sollten Übersetzungs- und Prozessarbeit rund um KI und Automatisierung hervorheben, nicht reine Dokumentation. Bei Kunden lohnt die Frage, ob BA-Aufgaben inzwischen bei Product Ownern liegen – das eröffnet Bedarf an hybriden Profilen.",
+      "sources": [
+        {
+          "label": "Avasant: Business Analyst Staffing Finds Its New Normal",
+          "url": "https://avasant.com/report/business-analyst-staffing-finds-its-new-normal/"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Atlassian beschreibt, was ein guter Auftrag an KI-Agenten enthalten muss",
+      "text": "Atlassian erläutert in einem offiziellen Leitfaden zur „spezifikationsgetriebenen Entwicklung“ in Jira, dass ein Jira-Vorgang erst dann als Auftrag für einen KI-Agenten taugt, wenn er sechs Elemente enthält: Ziele, Umfang mit klaren Abgrenzungen, Rahmenbedingungen, frühere Entscheidungen, Aufgabenzerlegung und prüfbare Akzeptanzkriterien. Menschen legen Absicht und Grenzen vorab fest und prüfen das Ergebnis des Agenten gegen diese Kriterien. Für große, teamübergreifende Vorhaben testet Atlassian zudem „Jira Planner“, der Vorgänge und eine technische Spezifikation in Confluence vorentwirft (derzeit Early Access).",
+      "tip": "RE-Kandidaten fragen, ob sie Anforderungen so schreiben können, dass ein KI-Agent danach arbeiten kann – mit sauberen Abgrenzungen und testbaren Akzeptanzkriterien. Kunden mit Agenten in der Entwicklung werden genau das zunehmend erwarten.",
+      "learn": [
+        {
+          "label": "Atlassian: Leitfaden Spec-driven Development in Jira",
+          "url": "https://www.atlassian.com/software/jira/guides/agentic-engineering/spec-driven-development-jira",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Atlassian: Spec-driven development in Jira",
+          "url": "https://www.atlassian.com/software/jira/guides/agentic-engineering/spec-driven-development-jira"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für Personaldienstleister bedeutet",
+    "points": [
+      "Die großen KI-Assistenten werden laufend ausgetauscht und können jetzt auch sehen und hören – klare Regeln, welche Daten, Bildschirme und Dokumente hineindürfen, werden wichtiger.",
+      "KI-gestütztes Matching mit menschlicher Prüfung setzt sich in der Personalbranche durch; Tempo und nachvollziehbare Prüfschritte werden zum Wettbewerbsfaktor – unter den Regeln des EU AI Act.",
+      "Der schwache Stellenmarkt hat mehrere Ursachen: Consultants, die KI-Erfahrung, Urteilsvermögen und saubere Anforderungen für Agenten nachweisen, bleiben gefragt."
+    ],
+    "sources": [
+      {
+        "label": "Indeed: Arbeitsmarkt 2027 – Trends für Deutschland (11.12.2026)",
+        "url": "https://de.indeed.com/news/releases/arbeitsmarkt-2027-trends-deutschland"
+      },
+      {
+        "label": "Toptal Press Center: Toptal Launches Staffing.com (02.12.2026)",
+        "url": "https://www.toptal.com/press-center/toptal-launches-staffing"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Gemini Helium in der Gemini-App",
+      "tip": "Wer Gemini nutzt, kann das neue Modell direkt testen, etwa für Zusammenfassungen oder Recherchen; Gratisnutzer erhalten es über die automatische Modellauswahl. Für Kunden- oder Kandidatendaten nur das freigegebene Firmenkonto verwenden.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "name": "ChatGPT for Marketing (Plugin)",
+      "tip": "Das neue Plugin verbindet ChatGPT mit Tools wie Canva, HubSpot und Figma für Kampagnen, Anzeigen und E-Mails – interessant für Employer-Branding und Stellenanzeigen. Verfügbarkeit hängt von Tarif, Region und Admin-Einstellungen ab; vor dem Verbinden von CRM-Daten Datenschutz klären.",
+      "url": "https://ai-tldr.dev/de/releases/openai-chatgpt-for-marketing/"
+    }
+  ]
+},
+{
   "date": "2026-12-18",
   "headline": "EU will Algorithmen bei Kündigungen das letzte Wort verbieten, Freelancer sparen mit KI netto rund fünf Stunden pro Woche – und Google baut eine KI für die Cyberabwehr",
   "intro": "Die EU-Kommission hat mit dem „Quality Jobs Act“ Regeln für KI-gestützte Steuerung am Arbeitsplatz vorgeschlagen, und eine große Umfrage unter Freelancern im DACH-Raum zeigt, wie viel KI im Alltag wirklich bringt. Dazu kommen ein neues Google-Modell, das Sicherheitslücken findet, und eine Klage von vier US-Bundesstaaten gegen große KI-Anbieter.",
