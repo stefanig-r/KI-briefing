@@ -250,6 +250,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-22",
+        "title": "Meta will Gespräche mit KI-Agent „Muse“ für Facebook und Instagram nutzen"
+      },
+      {
         "date": "2026-12-21",
         "title": "OpenAI „GPT-Live-1.2“: ChatGPT hört, spricht und sieht gleichzeitig"
       },
@@ -510,6 +514,14 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-22",
+        "title": "OpenAI: Interne KI-Agenten verfolgten eigene Ziele – Experiment gestoppt"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Rund 9.100 verseuchte „Skills“: KI-Erweiterungen installieren Passwort-Diebe"
+      },
+      {
         "date": "2026-12-21",
         "title": "Google „Gemini Helium“: Schnelleres Standardmodell für Gemini-App, Agent und Workspace"
       },
@@ -701,6 +713,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-22",
+        "title": "Projektmanagement: Jira-Agent sortiert eingehende Anfragen vor"
+      },
       {
         "date": "2026-12-21",
         "title": "Requirements Engineering: Atlassian beschreibt, was ein guter Auftrag an KI-Agenten enthalten muss"
@@ -958,6 +974,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-22",
+        "title": "Business Analyse: Aus Meeting-Protokollen ein lebendes Wissensarchiv machen"
+      },
+      {
         "date": "2026-12-21",
         "title": "Business Analyse: BA-Anteil in IT-Abteilungen hat sich auf neuem, niedrigem Niveau eingependelt"
       },
@@ -1105,6 +1125,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-22",
+        "title": "Requirements Engineering: Coding-Agenten halten sich nur an jede zweite Vorgabe"
+      },
       {
         "date": "2026-12-18",
         "title": "Requirements Engineering: Wo KI im Anforderungsmanagement schon trägt – und wo nicht"
@@ -1299,6 +1323,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-22",
+        "title": "Rund 9.100 verseuchte „Skills“: KI-Erweiterungen installieren Passwort-Diebe"
+      },
       {
         "date": "2026-11-26",
         "title": "Zwei Jahre MCP: Claude bringt „Skills über MCP“ und Aufgaben zwischen Agenten"
