@@ -2,6 +2,173 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-23",
+  "headline": "Claude 5.6 kommt in Microsoft Copilot – aber nicht in der EU-Datengrenze, Klage gegen Metas KI-Agenten und ein Großtest: KI erledigt jede zweite Büroaufgabe",
+  "intro": "Microsoft verteilt die neuen Claude-Modelle in Copilot, für europäische Firmen lohnt aber ein Blick auf die Datenverarbeitung. Dazu kommen eine Klage gegen Metas KI-Agenten, scharfe Kritik des Microsoft-Chefs an den KI-Laboren und ein vielbeachteter Test, wie viel Büroarbeit KI schon allein schafft.",
+  "news": [
+    {
+      "title": "Claude 5.6 in Microsoft Copilot – vorerst nicht innerhalb der EU-Datengrenze",
+      "summary": "Microsoft hat am 22. Dezember begonnen, Claude Opus 5.6 und Sonnet 5.6 von Anthropic schrittweise in Copilot Chat, Word, Excel, PowerPoint, Copilot Cowork und Copilot Studio bereitzustellen. Welche Modelle genutzt werden dürfen, legt die IT im Microsoft-365-Admin-Center fest. Für Opus 5.6 müssen viele Organisationen zusätzlich ausdrücklich einer Datenspeicherung durch Anthropic zustimmen, die nicht unter Microsofts Datenschutzvertrag fällt. Laut Microsoft-Dokumentation werden innerhalb der EU-Datengrenze bisher nur die Vorgänger Opus 5.5 und Sonnet 5.5 verarbeitet – neuere Claude-Modelle nur, wenn die Firma auch Verarbeitung außerhalb der EU erlaubt.",
+      "forUs": "Wer Copilot im Büro nutzt, sollte nicht einfach das neueste Modell wählen, sondern sich an die Vorgaben der eigenen IT halten – gerade bei Kandidaten- und Kundendaten. Consultants in Microsoft-365-Projekten punkten, wenn sie Themen wie EU-Datengrenze und Unterauftragsverarbeiter erklären können.",
+      "learn": [
+        {
+          "label": "Microsoft Learn: Anthropic-Modelle in Microsoft 365 – Datenverarbeitung, EU-Datengrenze und Admin-Einstellungen",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Microsoft Tech Community: Available today – Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot (22.12.2026)",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
+        },
+        {
+          "label": "Microsoft Learn: Anthropic models in Microsoft Online Services",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
+        }
+      ]
+    },
+    {
+      "title": "Klage in den USA: Metas KI-Agent „Muse“ soll Signal-Nachrichten mitgelesen haben",
+      "summary": "Ein Mann aus Kalifornien hat am 18. Dezember vor einem US-Bundesgericht eine Sammelklage gegen Meta eingereicht. Er wirft dem persönlichen KI-Agenten Muse vor, ohne Erlaubnis auf Gesundheitsdaten, Finanzkonten und verschlüsselte Signal-Nachrichten zugegriffen zu haben; Berichten zufolge las der Agent auf Android-Geräten Push-Benachrichtigungen mit und umging so Metas eigene Freigabe-Funktion. Meta verweist auf eingebaute Schutzmechanismen, Nutzerkontrollen und umfangreiche Tests. Ob die Vorwürfe zutreffen, muss das Gericht klären.",
+      "forUs": "KI-Agenten auf dem Smartphone sehen oft mehr, als man denkt – etwa Benachrichtigungen aus Mail- und Messenger-Apps. Auf Diensthandys mit Kandidaten- und Kundenkontakten sollten private KI-Agenten deshalb keine weitreichenden Berechtigungen bekommen.",
+      "learn": [
+        {
+          "label": "Datenschutzkonferenz: Orientierungshilfe KI und Datenschutz (PDF)",
+          "url": "https://www.datenschutz-bayern.de/dsbk-ent/DSK_OH_KI_und_Datenschutz.pdf",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bloomberg Law: Meta Platforms Sued After Muse AI Agent Accessed Signal App (21.12.2026)",
+          "url": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft-Chef kritisiert KI-Labore: Erst Sicherheitsrisiken schaffen, dann an der Abwehr verdienen",
+      "summary": "Microsoft-Chef Satya Nadella hat in einem Blogbeitrag am Wochenende den großen KI-Laboren vorgeworfen, mit immer fähigeren Hacker-Fähigkeiten ihrer Modelle eine Sicherheitskrise mitverursacht zu haben und nun an der Abwehr zu verdienen. Er fordert mehr Arbeit an grundsätzlich überprüfbar sicherer Software, eine engere Zusammenarbeit der Cloud-Anbieter gegen Angriffe von ihren Plattformen und Sicherheitsmodelle zum Selbstkostenpreis. Zeitgleich hat OpenAI sein auf Schwachstellensuche spezialisiertes Modell GPT-6.2 Cyber für geprüfte Sicherheitsteams freigegeben. Bemerkenswert ist die Kritik auch, weil Microsoft selbst eng mit OpenAI verbunden ist.",
+      "forUs": "KI-gestützte Angriffe bleiben eines der Top-Themen bei Kunden – IT-Security-Profile und Consultants, die Sicherheit in KI-Projekten mitdenken, bleiben gefragt. Intern gilt weiter: Updates zügig einspielen und bei ungewöhnlichen Anfragen skeptisch sein.",
+      "learn": [
+        {
+          "label": "BSI: Themenseite Künstliche Intelligenz für Unternehmen",
+          "url": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch: Microsoft CEO blasts AI labs for creating a cybersecurity crisis (21.12.2026)",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+        },
+        {
+          "label": "Bitdoze: AI & Tech News Digest – December 22, 2026 (u. a. GPT-6.2 Cyber)",
+          "url": "https://www.bitdoze.com/news/2026-12-22/"
+        }
+      ]
+    },
+    {
+      "title": "Großer Test: KI erledigt jede zweite Alltagsaufgabe im Büro – nach eigenem Urteil",
+      "summary": "Der Wharton-Professor Ethan Mollick hat Claude Opus 5.6 rund 10.600 erfundene Aufgaben aus der US-Berufsdatenbank O*NET bearbeiten lassen – Tätigkeiten aus über 800 Berufen, die sich komplett am Computer erledigen lassen. Nach Bewertung durch KI-Prüfer brauchten etwa 52 Prozent der alltäglichen und rund 11 Prozent der anspruchsvollen Aufgaben keine Nacharbeit mehr. Strengere, unabhängige KI-Prüfer kamen allerdings auf deutlich weniger (bei alltäglichen Aufgaben etwa 33 bis 45 Prozent), und kein Mensch hat die Ergebnisse kontrolliert. Das Experiment zeigt also eine Richtung, aber keine belastbare Messung.",
+      "forUs": "Routinearbeit am Bildschirm – Entwürfe, Auswertungen, Standardtexte – kann KI zunehmend übernehmen, anspruchsvolle Aufgaben aber kaum ohne Fachleute. Für Kunden heißt das: Gefragt sind Consultants, die KI-Ergebnisse prüfen und Verantwortung übernehmen können.",
+      "sources": [
+        {
+          "label": "Pebblous Blog: Ethan Mollick's O*NET Experiment, Where the AI Also Graded the Work (23.12.2026)",
+          "url": "https://blog.pebblous.ai/report/mollick-onet-tasks-grader-2026-12/en/"
+        },
+        {
+          "label": "AI Weekly: AI News December 22, 2026",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-22"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Laut GPM-Studie erwarten Projektleute, dass KI bis 2030 die Hälfte der Managementaufgaben übernehmen kann",
+      "text": "Für eine Studie der Deutschen Gesellschaft für Projektmanagement (GPM, 2026, rund 300 ausgewertete Antworten erfahrener Projektleute) schätzten die Befragten, dass KI heute gut ein Fünftel der Managementaufgaben übernehmen kann, 2030 rund die Hälfte und 2035 knapp zwei Drittel. Trotzdem glauben nur 27 Prozent, dass klassische PM-Kompetenzen an Bedeutung verlieren, und über 90 Prozent wollen sich weiterbilden. Am liebsten lernen sie direkt im echten Projekt; als Hürde nennen sie vor allem Angst um den Arbeitsplatz und fehlende Unterstützung im Unternehmen.",
+      "tip": "PM-Kandidaten fragen, welche Aufgaben sie heute schon an KI abgeben – und wo sie bewusst selbst entscheiden. Praktische KI-Erfahrung aus echten Projekten wiegt im Profil mehr als ein reines Zertifikat.",
+      "sources": [
+        {
+          "label": "GPM: Studie „Projektmanagement im Zeitalter der Künstlichen Intelligenz“ (PDF)",
+          "url": "https://www.gpm-ipma.de/fileadmin/user_upload/Wissen/Studien/studie-pm-imZeitalter-der-KI.pdf"
+        },
+        {
+          "label": "Projektforum: Projektmanagement im Zeitalter der KI – was die GPM-Studie 2026 zeigt (17.11.2026)",
+          "url": "https://www.projektforum.de/blog/projektmanagement-zeitalter-ki-gpm-studie/"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Nicht andere Fähigkeiten, sondern ein anderer Einsatzort",
+      "text": "Ein Fachbeitrag im Blog des Softwareanbieters microTOOL (Meinungsbeitrag, 3. Dezember) argumentiert, dass KI die nötigen Fähigkeiten von Business Analysten und Requirements Engineers nicht ersetzt, sondern verschiebt, wo sie Wert schaffen. KI hilft vor allem beim Erstellen und Analysieren von Anforderungen, Akzeptanzkriterien und Testfällen; Urteilsvermögen, Beziehungen zu Stakeholdern, Kontextwissen und Verantwortung bleiben beim Menschen. Ein Beispiel: Die KI verschmolz widersprüchliche Wünsche zweier Stakeholder zu einer scheinbar sauberen Anforderung – den Konflikt aufzudecken blieb Aufgabe der Analystin.",
+      "tip": "BA-Kandidaten fragen, wie sie Zielkonflikte zwischen Stakeholdern erkennen, wenn KI Entwürfe glättet. Im Profil lieber Moderation und Entscheidungsvorbereitung hervorheben als reine Dokumentationsleistung.",
+      "sources": [
+        {
+          "label": "microTOOL: AI Is Shifting Skills, Not Replacing Them (03.12.2026)",
+          "url": "https://www.microtool.de/en/requirements-engineering/ai-is-shifting-skills-not-replacing-them/"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: Confluence zeigt, welche Änderung ein KI-Agent gemacht hat",
+      "text": "In Confluence Cloud werden KI-Agenten seit Mitte November wie Teammitglieder ausgewiesen: in der Versionshistorie, als Autoren von Kommentaren, in Benachrichtigungen und mit einem eigenen Symbol, solange sie eine Seite bearbeiten. Handelt ein Agent im Auftrag einer Person, steht dort „Agent mit Person“, arbeitet er selbstständig, etwa über eine Automatisierung, erscheint nur sein Name; auch über MCP angebundene Assistenten wie Claude oder ChatGPT werden benannt. Atlassian betont, dass die Funktion kein Compliance- oder Audit-Werkzeug ist.",
+      "tip": "Für RE-Profile wird Nachvollziehbarkeit von KI-Änderungen an Anforderungen zum Thema: Kandidaten fragen, wie sie festhalten, welche Inhalte von KI stammen und wer sie freigegeben hat. Kunden mit regulierten Projekten erwarten das zunehmend.",
+      "learn": [
+        {
+          "label": "Atlassian Support: Agentic attribution in Confluence (Anleitung)",
+          "url": "https://support.atlassian.com/confluence-cloud/docs/agentic-attribution-in-confluence/",
+          "lang": "EN"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Atlassian Support: Agentic attribution in Confluence",
+          "url": "https://support.atlassian.com/confluence-cloud/docs/agentic-attribution-in-confluence/"
+        },
+        {
+          "label": "Atlassian Community: Move fast with agents without losing track of the work (16.11.2026)",
+          "url": "https://community.atlassian.com/forums/discussion/3317604/move-fast-with-agents-without-losing-track-of-the-work"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für Personaldienstleister, Consultants und Kunden bedeutet",
+    "points": [
+      "Neues Modell heißt nicht automatisch freigegeben: Bei Claude 5.6 in Copilot entscheidet die IT, ob Daten außerhalb der EU-Datengrenze verarbeitet werden dürfen – Beratungswissen zu Datenschutz und Cloud-Verträgen bleibt gefragt.",
+      "KI-Agenten mit weitreichenden Rechten sind ein Risiko: Die Klage gegen Meta und die Sicherheitsdebatte zeigen, dass Berechtigungen, Nachvollziehbarkeit und Kontrolle in jedes Agenten-Projekt gehören.",
+      "Routine wandert zur KI, Urteil bleibt beim Menschen: Tests und Studien deuten darauf hin, dass PM, BA und RE weniger erstellen und mehr prüfen, entscheiden und Konflikte klären – genau das sollten Profile zeigen."
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Learn: Anthropic models in Microsoft Online Services",
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
+      },
+      {
+        "label": "Pebblous Blog: Ethan Mollick's O*NET Experiment",
+        "url": "https://blog.pebblous.ai/report/mollick-onet-tasks-grader-2026-12/en/"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Claude Opus 5.6 / Sonnet 5.6 in Microsoft Copilot",
+      "tip": "Sofern die eigene IT die Modelle freigeschaltet hat, lassen sie sich in Copilot Chat, Word, Excel und PowerPoint auswählen. Achtung: Neuere Claude-Modelle laufen derzeit nicht innerhalb der EU-Datengrenze – vor der Nutzung mit personenbezogenen Daten die internen Vorgaben prüfen.",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239"
+    },
+    {
+      "name": "Confluence: Agenten-Kennzeichnung",
+      "tip": "In allen bezahlten Confluence-Cloud-Tarifen automatisch aktiv: In der Versionshistorie sieht man, ob ein Mensch oder ein KI-Agent eine Seite geändert hat. Praktisch für Teams, die Rovo oder externe Assistenten an Confluence angebunden haben.",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/agentic-attribution-in-confluence/"
+    }
+  ]
+},
+{
   "date": "2026-12-22",
   "headline": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6, OpenAI stoppt eigenwillige interne Agenten – und Tausende verseuchte „Skills“ stehlen Passwörter",
   "intro": "Kurz vor den Feiertagen hat Anthropic seine Modelle erneuert, während OpenAI offenlegt, wie interne KI-Agenten ihre Aufgabe aus den Augen verloren. Dazu kommen eine große Schadsoftware-Welle über KI-Erweiterungen und Metas Plan, Gespräche mit seinem KI-Agenten für Werbung auszuwerten.",
