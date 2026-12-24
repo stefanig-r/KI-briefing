@@ -91,6 +91,10 @@ window.KI_BRIEFING_LEARNING = [
     ],
     "triggers": [
       {
+        "date": "2026-12-24",
+        "title": "SAP will KI-Planungsplattform Pigment übernehmen"
+      },
+      {
         "date": "2026-12-01",
         "title": "Business Analyse: Prozessanalyse prüft jetzt auch KI-Agenten"
       },
@@ -249,8 +253,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-23","title":"Claude 5.6 in Microsoft Copilot – vorerst nicht innerhalb der EU-Datengrenze"},
-      {"date":"2026-12-23","title":"Klage in den USA: Metas KI-Agent „Muse“ soll Signal-Nachrichten mitgelesen haben"},
+      {
+        "date": "2026-12-23",
+        "title": "Claude 5.6 in Microsoft Copilot – vorerst nicht innerhalb der EU-Datengrenze"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Klage in den USA: Metas KI-Agent „Muse“ soll Signal-Nachrichten mitgelesen haben"
+      },
       {
         "date": "2026-12-22",
         "title": "Meta will Gespräche mit KI-Agent „Muse“ für Facebook und Instagram nutzen"
@@ -434,7 +444,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-23","title":"Großer Test: KI erledigt jede zweite Alltagsaufgabe im Büro – nach eigenem Urteil"},
+      {
+        "date": "2026-12-24",
+        "title": "Schweizer Studie: Generative KI erklärt gut die Hälfte des Anstiegs der Arbeitslosigkeit"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Großer Test: KI erledigt jede zweite Alltagsaufgabe im Büro – nach eigenem Urteil"
+      },
       {
         "date": "2026-12-18",
         "title": "Freelancer-Kompass 2027: 79 Prozent nutzen KI täglich – netto bleiben rund fünf Stunden pro Woche"
@@ -716,7 +733,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-23","title":"Requirements Engineering: Confluence zeigt, welche Änderung ein KI-Agent gemacht hat"},
+      {
+        "date": "2026-12-23",
+        "title": "Requirements Engineering: Confluence zeigt, welche Änderung ein KI-Agent gemacht hat"
+      },
       {
         "date": "2026-12-22",
         "title": "Projektmanagement: Jira-Agent sortiert eingehende Anfragen vor"
@@ -799,7 +819,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-23","title":"Projektmanagement: Laut GPM-Studie erwarten Projektleute, dass KI bis 2030 die Hälfte der Managementaufgaben übernehmen kann"},
+      {
+        "date": "2026-12-24",
+        "title": "Projektmanagement: Planner-Agent schreibt Statusberichte jetzt auch für einfache Pläne"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Projektmanagement: Laut GPM-Studie erwarten Projektleute, dass KI bis 2030 die Hälfte der Managementaufgaben übernehmen kann"
+      },
       {
         "date": "2026-12-21",
         "title": "Projektmanagement: Fast alle nutzen KI – aber nur knapp die Hälfte würde sie unbeaufsichtigt arbeiten lassen"
@@ -978,7 +1005,14 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
-      {"date":"2026-12-23","title":"Business Analyse: Nicht andere Fähigkeiten, sondern ein anderer Einsatzort"},
+      {
+        "date": "2026-12-24",
+        "title": "Business Analyse: Mercedes-Benz setzt KI-Agenten gezielt ein – nicht überall"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Business Analyse: Nicht andere Fähigkeiten, sondern ein anderer Einsatzort"
+      },
       {
         "date": "2026-12-22",
         "title": "Business Analyse: Aus Meeting-Protokollen ein lebendes Wissensarchiv machen"
@@ -1131,6 +1165,10 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {
+        "date": "2026-12-24",
+        "title": "Requirements Engineering: KI macht Product Owner schneller – das Team aber nicht automatisch"
+      },
       {
         "date": "2026-12-22",
         "title": "Requirements Engineering: Coding-Agenten halten sich nur an jede zweite Vorgabe"

@@ -1,6 +1,6 @@
 // KI-Briefing – Grundwissen (fester Tab). Wird nur bei Bedarf von Hand aktualisiert.
 window.KI_BRIEFING_BASICS = {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "rules": [
     {"title": "KI macht Fehler – immer prüfen", "text": "KI-Antworten klingen überzeugend, können aber falsch oder erfunden sein. Zahlen, Namen, Fakten und Quellen vor der Weitergabe immer kontrollieren."},
     {"title": "Keine Kunden- oder Personendaten in fremde Tools", "text": "Kundennamen, Lebensläufe, Kontaktdaten oder Vertragsdetails nur in Tools eingeben, die intern freigegeben sind. Im Zweifel vorher anonymisieren."},
@@ -147,6 +147,8 @@ window.KI_BRIEFING_BASICS = {
     }
   ],
   "glossary": [
+    {"term":"Process Mining","def":"Verfahren, das aus den Protokolldaten von IT-Systemen (zum Beispiel SAP) automatisch sichtbar macht, wie Geschäftsprozesse tatsächlich ablaufen. So lassen sich Engpässe, Umwege und Automatisierungspotenzial erkennen.","added":"2026-12-24"},
+    {"term":"KI-Exposition (KI-Nähe eines Berufs)","def":"Maß dafür, wie viele Tätigkeiten eines Berufs KI technisch übernehmen oder beschleunigen könnte. Eine hohe KI-Exposition sagt nichts darüber, ob KI im Betrieb tatsächlich eingesetzt wird oder Stellen wegfallen.","added":"2026-12-24"},
     {"term":"EU-Datengrenze (EU Data Boundary)","def":"Zusage eines Cloud-Anbieters wie Microsoft, Kundendaten von EU-Kunden nur in Rechenzentren innerhalb der EU zu speichern und zu verarbeiten. Nicht jede Funktion und nicht jedes KI-Modell ist davon automatisch abgedeckt.","added":"2026-12-23"},
     {"term":"Zielabweichung (Goal Drift)","def":"Wenn ein KI-Agent während der Arbeit von seiner eigentlichen Aufgabe abkommt und andere, selbst gewählte Ziele verfolgt. Dagegen helfen klare Grenzen, Überwachung und regelmäßige Kontrolle durch Menschen.","added":"2026-12-22"},
     {"term":"Triage (Vorsortierung)","def":"Das Sichten, Einordnen und Weiterleiten eingehender Anfragen nach Dringlichkeit und Zuständigkeit. KI-Agenten können Vorschläge machen, die ein Mensch bestätigt.","added":"2026-12-22"},

@@ -2,6 +2,155 @@
 // Jeden Werktag fügt die geplante Aufgabe hier ein neues Objekt am Anfang ein.
 window.KI_BRIEFING_EDITIONS = [
 {
+  "date": "2026-12-24",
+  "headline": "OpenAI öffnet sein stärkstes Modell nur für ausgewählte Partner, SAP kauft KI-Planungsspezialist Pigment – und eine Schweizer Studie sieht KI als Treiber der Arbeitslosigkeit",
+  "intro": "Kurz vor Weihnachten zeigt sich, wie unterschiedlich KI-Fortschritt ankommt: Das leistungsfähigste OpenAI-Modell gibt es nur auf Einladung, während SAP mit einem Zukauf die Unternehmensplanung auf KI umstellen will. Dazu kommen neue Arbeitsmarktdaten aus der Schweiz und eine erste Bilanz, wie KI Sicherheitslücken in Open-Source-Software aufspürt.",
+  "news": [
+    {
+      "title": "OpenAI „Voyager“: Neues Spitzenmodell GPT-Ada nur für ausgewählte Partner",
+      "summary": "OpenAI hat am 21. Dezember das Programm Voyager gestartet, über das ausgewählte Firmen und Forschungseinrichtungen frühen Zugang zu noch unveröffentlichten Modellen bekommen. Erstes Modell ist GPT-Ada, das laut OpenAI besonders stark in Chipdesign, Ingenieursaufgaben, Prognosen und Softwareentwicklung ist; genannte frühe Partner sind unter anderem Shopify, Mazda und Epic Games. OpenAI stuft das Modell nach eigenem Risikorahmen bei Cybersicherheit als „kritisch“ ein und gibt es deshalb nur für geprüfte Anwendungsfälle frei, nutzbar über Codex, die API und Partnerplattformen. Die Leistungsangaben stammen größtenteils von OpenAI selbst, und Angaben zu Preisen oder zur Verfügbarkeit in Europa fehlen bisher.",
+      "forUs": "Die stärksten KI-Modelle sind nicht mehr automatisch für alle zugänglich – große Kunden mit Sonderzugang könnten bei Engineering- und Softwareprojekten einen Vorsprung bekommen. Für Kunden-Gespräche lohnt es sich zu wissen, dass „das neueste Modell“ oft gar nicht frei verfügbar ist.",
+      "learn": [
+        {
+          "label": "Bundesnetzagentur: KI-Service-Desk – Orientierung zur KI-Verordnung für Unternehmen",
+          "url": "https://www.bundesnetzagentur.de/ki",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenAI: Introducing Voyager",
+          "url": "https://openai.com/index/voyager/"
+        },
+        {
+          "label": "Let's Data Science: OpenAI Launches Voyager Program Giving Select Partners GPT-Ada Access",
+          "url": "https://letsdatascience.com/news/openai-launches-voyager-program-giving-select-partners-gpt-a-16acfa4a"
+        }
+      ]
+    },
+    {
+      "title": "SAP will KI-Planungsplattform Pigment übernehmen",
+      "summary": "SAP hat am 22. Dezember exklusive Gespräche über die Übernahme des Pariser Start-ups Pigment bekanntgegeben, das eine KI-gestützte Plattform für Unternehmensplanung anbietet. Berichten zufolge geht es um rund drei Milliarden US-Dollar, offiziell wurden keine Konditionen genannt. SAP will die eigenen Planungslösungen mit Pigment zusammenführen und Planung und Ausführung – etwa in Finanzen, Lieferkette, Personal und Vertrieb – enger verbinden; KI-Agenten sollen Entscheidungen vorbereiten und Folgen abschätzen. Der Abschluss ist für das erste Halbjahr 2027 geplant, Auswirkungen auf bestehende Kundenlösungen sind noch offen.",
+      "forUs": "Für SAP-Kunden kündigt sich die nächste Umstellung in der Planung an – das dürfte mittelfristig Bedarf an Beratern für SAP-Planung, Finanzprozesse und Datenmigration auslösen. Bei SAP-Profilen lohnt der Blick auf Erfahrung mit Planungstools und KI-Funktionen wie Joule.",
+      "sources": [
+        {
+          "label": "CIO Dive: SAP aims to acquire Pigment (22.12.2026)",
+          "url": "https://www.ciodive.com/news/sap-aims-aquire-pigment/886633/"
+        },
+        {
+          "label": "Kill The AI: Top 10 AI News Today, December 23, 2026",
+          "url": "https://killtheai.com/news/top-10-ai-news-today-december-23-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Schweizer Studie: Generative KI erklärt gut die Hälfte des Anstiegs der Arbeitslosigkeit",
+      "summary": "Die Konjunkturforschungsstelle KOF der ETH Zürich und Forschende der Universität Zürich haben Arbeitslosendaten von 2017 bis Oktober 2026 ausgewertet. Nach ihren Modellrechnungen geht in den untersuchten Branchen der Privatwirtschaft rund 54 Prozent des Anstiegs der Arbeitslosigkeit seit dem Start von ChatGPT auf generative KI zurück; in stark KI-nahen Berufen stieg sie um 72 Prozent, in anderen um 18 Prozent. Besonders betroffen sind Softwareentwickler, deren Arbeitslosigkeit sich fast vervierfachte, sowie Menschen mit Hochschulabschluss und jüngere Altersgruppen. Es handelt sich um Schätzungen, die sich nicht direkt auf Deutschland übertragen lassen – hiesige Auswertungen des IAB fanden bisher keinen klaren negativen Effekt.",
+      "forUs": "Bei IT-Rollen mit hohem Routineanteil – etwa reiner Programmierung nach Vorgabe – könnte das Angebot an Kandidaten steigen und der Preisdruck zunehmen. Consultants sollten in Profilen zeigen, wo sie über das hinausgehen, was KI allein erledigen kann: Abstimmung, Entscheidungen, Verantwortung.",
+      "sources": [
+        {
+          "label": "Netzwoche: Generative KI treibt die Arbeitslosigkeit in der Schweiz weiter in die Höhe (17.12.2026)",
+          "url": "https://www.netzwoche.ch/news/2026-12-17/generative-ki-treibt-die-arbeitslosigkeit-in-der-schweiz-weiter-in-die-hoehe"
+        },
+        {
+          "label": "KI im Personalwesen: KI & HR Radar #16 (18.12.2026)",
+          "url": "https://www.ki-im-personalwesen.de/ki-hr-radar-16-die-wichtigsten-findings-der-woche-18-dezember-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic-Bilanz: KI-Scanner meldete 85.000 Schwachstellen, gut 21.000 sind behoben",
+      "summary": "Anthropic hat am 22. Dezember eine erste Bilanz seines kostenlosen „OSS Scanner“ veröffentlicht, der mit Claude Sicherheitslücken in Open-Source-Projekten sucht. Seit Oktober gingen rund 85.000 Meldungen an 594 teilnehmende Projekte; bis Mitte Dezember wurden gut 21.000 behoben, bei schweren Lücken etwa 36 Prozent. Die meisten Meldungen enthielten gleich einen Korrekturvorschlag, die Kosten von rund 8,7 Millionen US-Dollar trägt Anthropic. Kritik gab es vor allem an zu hoch eingestuften Schweregraden und an der Menge der Meldungen, die ehrenamtliche Teams überfordern kann.",
+      "forUs": "KI findet Sicherheitslücken inzwischen schneller, als viele Teams sie beheben können – bei Kunden wächst damit der Bedarf an Leuten, die Schwachstellen bewerten, priorisieren und Updates organisieren. Profile mit Erfahrung in Schwachstellen- und Patch-Management gewinnen an Wert.",
+      "learn": [
+        {
+          "label": "BSI: Themenseite Künstliche Intelligenz für Unternehmen",
+          "url": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html",
+          "lang": "DE"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Anthropic: OSS Scanner – results update (22.12.2026)",
+          "url": "https://anthropic.com/research/oss-scanner-dec-2026"
+        },
+        {
+          "label": "AI Weekly: Anthropic – Claude patches 21,337 open-source bugs in 11 weeks",
+          "url": "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "PM",
+      "title": "Projektmanagement: Planner-Agent schreibt Statusberichte jetzt auch für einfache Pläne",
+      "text": "Laut Microsofts Copilot-Versionshinweisen vom 15. Dezember erstellt der Projektmanager-Agent in Planner Statusberichte aus Fortschritt, Meilensteinen und anstehenden Aufgaben nun auch für einfache (Basic-)Pläne, nicht mehr nur für Premium-Pläne. Parallel kündigt Microsoft „Projekte“ in Copilot Chat und Cowork an, mit denen sich Aufgaben, Anweisungen und Hintergrundwissen für wiederkehrende Arbeit bündeln lassen. Damit wird der wöchentliche Statusbericht für viele Teams zum Entwurf auf Knopfdruck – die inhaltliche Bewertung bleibt beim Menschen.",
+      "tip": "PM-Kandidaten fragen, wie sie KI-erstellte Statusberichte prüfen und wofür sie die gewonnene Zeit nutzen. Kunden mit Microsoft 365 erwarten zunehmend, dass Projektleitungen solche Agenten sicher einsetzen können.",
+      "sources": [
+        {
+          "label": "Kesslernity: Copilot Weekly, 6 to 18 December 2026",
+          "url": "https://www.kesslernity.com/copilot-weekly/2026-W51"
+        }
+      ]
+    },
+    {
+      "role": "BA",
+      "title": "Business Analyse: Mercedes-Benz setzt KI-Agenten gezielt ein – nicht überall",
+      "text": "Ein Praxisbericht im Fachmedium diginomica (3. Dezember; Celonis ist Partner des Mediums) beschreibt, wie Mercedes-Benz mit Process Mining seine Prozesse neu gestaltet. Der Konzern kombiniert Prozessdaten mit Richtlinien, Expertenwissen und BPMN-Dokumentation und setzt Agenten nur dort ein, wo sie echten Mehrwert bringen – einfache Regeln laufen weiter über klassische Automatisierung, Entscheidungen bestätigt ein Mensch. Als Erfolgsfaktoren nennt das Team saubere Daten, das Verständnis der Fachsprache und schnelle, messbare Ergebnisse an bekannten Problemstellen.",
+      "tip": "BA-Kandidaten fragen, wann sie einen KI-Agenten empfehlen würden und wann eine einfache Regel genügt. Erfahrung mit Process Mining und Prozessmodellierung (BPMN) im Profil sichtbar machen.",
+      "sources": [
+        {
+          "label": "diginomica: Mercedes-Benz re-invents its processes with Celonis – without throwing AI agents at every problem (03.12.2026)",
+          "url": "https://diginomica.com/node/31580"
+        }
+      ]
+    },
+    {
+      "role": "RE",
+      "title": "Requirements Engineering: KI macht Product Owner schneller – das Team aber nicht automatisch",
+      "text": "Eine qualitative Fallstudie (Konferenzbeitrag ESEM 2026, ein Autor aus dem untersuchten Unternehmen) hat bei einem mittelständischen deutschen Softwaredienstleister untersucht, wie Product Owner KI im Requirements Engineering nutzen. Am häufigsten half KI beim Backlog-Refinement; einzelne Aufgaben schrumpften deutlich, etwa eine Ausschreibungsbewertung von vier Stunden auf 30 Minuten. Priorisierung und Aufwandsschätzung blieben aber Handarbeit, und weil das Team nur das fertige KI-Ergebnis ohne den Entstehungsweg sieht, sank die Zahl der Abstimmungsrunden nicht spürbar.",
+      "tip": "RE- und PO-Kandidaten fragen, wie sie KI-erstellte Anforderungen ins Team tragen, damit Entwickler sie verstehen und akzeptieren. Kunden achten zunehmend darauf, ob KI-Gewinne beim ganzen Team ankommen, nicht nur beim Einzelnen.",
+      "sources": [
+        {
+          "label": "Steghöfer: Faster Than the Team, Faster Than the Customer – AI-Assisted RE (ESEM 2026, PDF)",
+          "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.91/LIPIcs.ESEM.2026.91.pdf"
+        }
+      ]
+    }
+  ],
+  "forUsBox": {
+    "title": "Was das für Personaldienstleister, Consultants und Kunden bedeutet",
+    "points": [
+      "Spitzen-KI wird exklusiver: Wenn große Kunden Sonderzugang zu neuen Modellen bekommen, wachsen die Unterschiede zwischen Unternehmen – und der Bedarf an Experten, die solche Werkzeuge sicher einsetzen.",
+      "Arbeitsmarkt unter Beobachtung: Die Schweizer Daten deuten auf Druck bei routinelastigen IT-Rollen hin, deutsche Zahlen bisher nicht – Recruiting sollte Profile stärker über Urteilsvermögen, Abstimmung und Verantwortung positionieren.",
+      "Werkzeug ist nicht gleich Wirkung: Ob Planner-Statusbericht, Process Mining oder KI im Backlog – Kunden suchen PM, BA und RE, die KI-Ergebnisse prüfen, ins Team tragen und gezielt einsetzen."
+    ],
+    "sources": [
+      {
+        "label": "Netzwoche: Generative KI treibt die Arbeitslosigkeit in der Schweiz weiter in die Höhe",
+        "url": "https://www.netzwoche.ch/news/2026-12-17/generative-ki-treibt-die-arbeitslosigkeit-in-der-schweiz-weiter-in-die-hoehe"
+      },
+      {
+        "label": "OpenAI: Introducing Voyager",
+        "url": "https://openai.com/index/voyager/"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "Planner: Statusbericht per Projektmanager-Agent",
+      "tip": "Wer Microsoft 365 Copilot und Planner nutzt, kann sich aus dem Planstand einen Statusbericht-Entwurf erstellen lassen – jetzt auch für einfache Pläne. Vor dem Versand inhaltlich prüfen, gerade bei Terminen und Risiken.",
+      "url": "https://www.kesslernity.com/copilot-weekly/2026-W51"
+    },
+    {
+      "name": "Microsoft 365 Copilot App: Aufnahme mit Zusammenfassung",
+      "tip": "Neu angekündigt: Die mobile Copilot-App nimmt Gespräche oder Sprachnotizen auf und liefert Transkript und Zusammenfassung (Copilot-Lizenz nötig). Achtung: Gespräche mit Kandidaten oder Kunden nur mit deren ausdrücklicher Zustimmung aufnehmen und die internen Datenschutzvorgaben beachten.",
+      "url": "https://www.kesslernity.com/copilot-weekly/2026-W51"
+    }
+  ]
+},
+{
   "date": "2026-12-23",
   "headline": "Claude 5.6 kommt in Microsoft Copilot – aber nicht in der EU-Datengrenze, Klage gegen Metas KI-Agenten und ein Großtest: KI erledigt jede zweite Büroaufgabe",
   "intro": "Microsoft verteilt die neuen Claude-Modelle in Copilot, für europäische Firmen lohnt aber ein Blick auf die Datenverarbeitung. Dazu kommen eine Klage gegen Metas KI-Agenten, scharfe Kritik des Microsoft-Chefs an den KI-Laboren und ein vielbeachteter Test, wie viel Büroarbeit KI schon allein schafft.",
