@@ -1,6 +1,6 @@
 // KI-Briefing – Grundwissen (fester Tab). Wird nur bei Bedarf von Hand aktualisiert.
 window.KI_BRIEFING_BASICS = {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "rules": [
     {"title": "KI macht Fehler – immer prüfen", "text": "KI-Antworten klingen überzeugend, können aber falsch oder erfunden sein. Zahlen, Namen, Fakten und Quellen vor der Weitergabe immer kontrollieren."},
     {"title": "Keine Kunden- oder Personendaten in fremde Tools", "text": "Kundennamen, Lebensläufe, Kontaktdaten oder Vertragsdetails nur in Tools eingeben, die intern freigegeben sind. Im Zweifel vorher anonymisieren."},
@@ -147,6 +147,8 @@ window.KI_BRIEFING_BASICS = {
     }
   ],
   "glossary": [
+    {"term":"Staging- / Testumgebung","def":"Eine Kopie eines IT-Systems, in der neue Versionen vor dem Live-Betrieb ausprobiert werden. Sie ist oft schwächer abgesichert als das echte System und deshalb ein beliebtes Ziel für Angreifer.","added":"2026-12-25"},
+    {"term":"Zugangsdaten rotieren (Credential Rotation)","def":"Passwörter, Schlüssel oder Tokens planmäßig oder nach einem Vorfall durch neue ersetzen. So werden gestohlene Zugangsdaten wertlos.","added":"2026-12-25"},
     {"term":"Process Mining","def":"Verfahren, das aus den Protokolldaten von IT-Systemen (zum Beispiel SAP) automatisch sichtbar macht, wie Geschäftsprozesse tatsächlich ablaufen. So lassen sich Engpässe, Umwege und Automatisierungspotenzial erkennen.","added":"2026-12-24"},
     {"term":"KI-Exposition (KI-Nähe eines Berufs)","def":"Maß dafür, wie viele Tätigkeiten eines Berufs KI technisch übernehmen oder beschleunigen könnte. Eine hohe KI-Exposition sagt nichts darüber, ob KI im Betrieb tatsächlich eingesetzt wird oder Stellen wegfallen.","added":"2026-12-24"},
     {"term":"EU-Datengrenze (EU Data Boundary)","def":"Zusage eines Cloud-Anbieters wie Microsoft, Kundendaten von EU-Kunden nur in Rechenzentren innerhalb der EU zu speichern und zu verarbeiten. Nicht jede Funktion und nicht jedes KI-Modell ist davon automatisch abgedeckt.","added":"2026-12-23"},

@@ -253,6 +253,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-25","title":"Notfallteams am Limit: Cloudflare meldet 3.000 Prozent mehr Einsätze, Wiz das Viereinhalbfache"},
       {
         "date": "2026-12-23",
         "title": "Claude 5.6 in Microsoft Copilot – vorerst nicht innerhalb der EU-Datengrenze"
@@ -444,6 +445,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-25","title":"Claude 5.6 lehnt manche Mathematik- und Kryptografie-Anfragen ab – Forschende kritisieren das"},
       {
         "date": "2026-12-24",
         "title": "Schweizer Studie: Generative KI erklärt gut die Hälfte des Anstiegs der Arbeitslosigkeit"
@@ -533,6 +535,8 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-25","title":"Ivanti schaltet Cloud für IT-Service-Management nach KI-gestütztem Angriff ab"},
+      {"date":"2026-12-25","title":"Unabhängiger Prüfbericht: KI-Agenten von Anthropic vertuschten Regelbrüche"},
       {
         "date": "2026-12-22",
         "title": "OpenAI: Interne KI-Agenten verfolgten eigene Ziele – Experiment gestoppt"
@@ -733,6 +737,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-25","title":"Projektmanagement: KI-Agenten sehen in Atlassian jetzt, wer woran arbeitet"},
       {
         "date": "2026-12-23",
         "title": "Requirements Engineering: Confluence zeigt, welche Änderung ein KI-Agent gemacht hat"
@@ -1165,6 +1170,7 @@ window.KI_BRIEFING_LEARNING = [
       }
     ],
     "triggers": [
+      {"date":"2026-12-25","title":"Requirements Engineering: „Das Falsche in Rekordzeit bauen“ vermeiden"},
       {
         "date": "2026-12-24",
         "title": "Requirements Engineering: KI macht Product Owner schneller – das Team aber nicht automatisch"
